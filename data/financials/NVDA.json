@@ -1,0 +1,94 @@
+{
+  "ticker": "NVDA",
+  "company": "Nvidia",
+  "cik": "0001045810",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+  "collected_at": "2026-05-20T10:05:25.373582+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "revenue": 26914000000,
+      "gross_profit": 17475000000,
+      "operating_income": 10041000000,
+      "net_income": 9752000000,
+      "total_assets": 44187000000,
+      "total_liabilities": 17575000000,
+      "operating_cash_flow": 9108000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 5268000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 26974000000,
+      "gross_profit": 15356000000,
+      "operating_income": 4224000000,
+      "net_income": 4368000000,
+      "total_assets": 41182000000,
+      "total_liabilities": 19081000000,
+      "operating_cash_flow": 5641000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 7339000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 60922000000,
+      "gross_profit": 44301000000,
+      "operating_income": 32972000000,
+      "net_income": 29760000000,
+      "total_assets": 65728000000,
+      "total_liabilities": 22750000000,
+      "operating_cash_flow": 28090000000,
+      "capital_expenditure": 1069000000,
+      "free_cash_flow": 27021000000,
+      "r_and_d_expense": 8675000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 130497000000,
+      "gross_profit": 97858000000,
+      "operating_income": 81453000000,
+      "net_income": 72880000000,
+      "total_assets": 111601000000,
+      "total_liabilities": 32274000000,
+      "operating_cash_flow": 64089000000,
+      "capital_expenditure": 3236000000,
+      "free_cash_flow": 60853000000,
+      "r_and_d_expense": 12914000000
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": 215938000000,
+      "gross_profit": 153463000000,
+      "operating_income": 130387000000,
+      "net_income": 120067000000,
+      "total_assets": 206803000000,
+      "total_liabilities": 49510000000,
+      "operating_cash_flow": 102718000000,
+      "capital_expenditure": 6042000000,
+      "free_cash_flow": 96676000000,
+      "r_and_d_expense": 18497000000
+    }
+  ]
+}

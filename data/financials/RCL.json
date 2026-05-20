@@ -1,0 +1,94 @@
+{
+  "ticker": "RCL",
+  "company": "Royal Caribbean Group",
+  "cik": "0000884887",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000884887.json",
+  "collected_at": "2026-05-20T10:06:10.170342+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000884887.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1532133000,
+      "gross_profit": null,
+      "operating_income": -3870334000,
+      "net_income": -5260499000,
+      "total_assets": 32258355000,
+      "total_liabilities": 27172799000,
+      "operating_cash_flow": -1877815000,
+      "capital_expenditure": 2229704000,
+      "free_cash_flow": -4107519000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8840540000,
+      "gross_profit": null,
+      "operating_income": -763976000,
+      "net_income": -2155962000,
+      "total_assets": 33776361000,
+      "total_liabilities": 30907549000,
+      "operating_cash_flow": 481857000,
+      "capital_expenditure": 2710063000,
+      "free_cash_flow": -2228206000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13900000000,
+      "gross_profit": null,
+      "operating_income": 2878000000,
+      "net_income": 1697000000,
+      "total_assets": 35131000000,
+      "total_liabilities": 30232000000,
+      "operating_cash_flow": 4477000000,
+      "capital_expenditure": 3897000000,
+      "free_cash_flow": 580000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 16484000000,
+      "gross_profit": null,
+      "operating_income": 4106000000,
+      "net_income": 2877000000,
+      "total_assets": 37070000000,
+      "total_liabilities": 29335000000,
+      "operating_cash_flow": 5265000000,
+      "capital_expenditure": 3268000000,
+      "free_cash_flow": 1997000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17935000000,
+      "gross_profit": null,
+      "operating_income": 4910000000,
+      "net_income": 4268000000,
+      "total_assets": 41619000000,
+      "total_liabilities": 31374000000,
+      "operating_cash_flow": 6465000000,
+      "capital_expenditure": 5229000000,
+      "free_cash_flow": 1236000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

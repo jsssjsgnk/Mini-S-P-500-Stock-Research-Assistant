@@ -1,0 +1,94 @@
+{
+  "ticker": "JKHY",
+  "company": "Jack Henry & Associates",
+  "cik": "0000779152",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000779152.json",
+  "collected_at": "2026-05-20T10:04:25.697877+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000779152.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1758225000,
+      "gross_profit": null,
+      "operating_income": 398719000,
+      "net_income": 311469000,
+      "total_assets": 2336156000,
+      "total_liabilities": 1016864000,
+      "operating_cash_flow": 462129000,
+      "capital_expenditure": 22988000,
+      "free_cash_flow": 439141000,
+      "r_and_d_expense": 109047000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1942884000,
+      "gross_profit": null,
+      "operating_income": 474619000,
+      "net_income": 362916000,
+      "total_assets": 2455564000,
+      "total_liabilities": 1073941000,
+      "operating_cash_flow": 504631000,
+      "capital_expenditure": 34659000,
+      "free_cash_flow": 469972000,
+      "r_and_d_expense": 121355000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2077702000,
+      "gross_profit": null,
+      "operating_income": 480688000,
+      "net_income": 366646000,
+      "total_assets": 2773826000,
+      "total_liabilities": 1165316000,
+      "operating_cash_flow": 381559000,
+      "capital_expenditure": 39179000,
+      "free_cash_flow": 342380000,
+      "r_and_d_expense": 142678000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2215543000,
+      "gross_profit": null,
+      "operating_income": 489391000,
+      "net_income": 381816000,
+      "total_assets": 2924481000,
+      "total_liabilities": 1082117000,
+      "operating_cash_flow": 568041000,
+      "capital_expenditure": 58118000,
+      "free_cash_flow": 509923000,
+      "r_and_d_expense": 148256000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2375288000,
+      "gross_profit": null,
+      "operating_income": 568715000,
+      "net_income": 455748000,
+      "total_assets": 3043970000,
+      "total_liabilities": 913138000,
+      "operating_cash_flow": 641504000,
+      "capital_expenditure": 53358000,
+      "free_cash_flow": 588146000,
+      "r_and_d_expense": 162771000
+    }
+  ]
+}

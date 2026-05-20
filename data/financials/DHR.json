@@ -1,0 +1,94 @@
+{
+  "ticker": "DHR",
+  "company": "Danaher Corporation",
+  "cik": "0000313616",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000313616.json",
+  "collected_at": "2026-05-20T10:02:58.347317+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000313616.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 29453000000,
+      "gross_profit": 17952000000,
+      "operating_income": 7465000000,
+      "net_income": 6433000000,
+      "total_assets": 83184000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8358000000,
+      "capital_expenditure": 1294000000,
+      "free_cash_flow": 7064000000,
+      "r_and_d_expense": 1742000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 31471000000,
+      "gross_profit": 18949000000,
+      "operating_income": 8688000000,
+      "net_income": 7209000000,
+      "total_assets": 84350000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8519000000,
+      "capital_expenditure": 1152000000,
+      "free_cash_flow": 7367000000,
+      "r_and_d_expense": 1745000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6405000000,
+      "gross_profit": 3779000000,
+      "operating_income": 1337000000,
+      "net_income": 4764000000,
+      "total_assets": 84488000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7164000000,
+      "capital_expenditure": 1383000000,
+      "free_cash_flow": 5781000000,
+      "r_and_d_expense": 1503000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 23875000000,
+      "gross_profit": 14206000000,
+      "operating_income": 4863000000,
+      "net_income": 3899000000,
+      "total_assets": 77542000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6688000000,
+      "capital_expenditure": 1392000000,
+      "free_cash_flow": 5296000000,
+      "r_and_d_expense": 1584000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 24568000000,
+      "gross_profit": 14523000000,
+      "operating_income": 4690000000,
+      "net_income": 3614000000,
+      "total_assets": 83464000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6416000000,
+      "capital_expenditure": 1156000000,
+      "free_cash_flow": 5260000000,
+      "r_and_d_expense": 1598000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CTVA",
+  "company": "Corteva",
+  "cik": "0001755672",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001755672.json",
+  "collected_at": "2026-05-20T10:02:51.121977+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001755672.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 15655000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1759000000,
+      "total_assets": 42344000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2727000000,
+      "capital_expenditure": 1163000000,
+      "free_cash_flow": 1564000000,
+      "r_and_d_expense": 1187000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17455000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1147000000,
+      "total_assets": 42618000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 872000000,
+      "capital_expenditure": 605000000,
+      "free_cash_flow": 267000000,
+      "r_and_d_expense": 1216000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 17226000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 735000000,
+      "total_assets": 42996000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1769000000,
+      "capital_expenditure": 595000000,
+      "free_cash_flow": 1174000000,
+      "r_and_d_expense": 1337000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 16908000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 907000000,
+      "total_assets": 40825000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2145000000,
+      "capital_expenditure": 597000000,
+      "free_cash_flow": 1548000000,
+      "r_and_d_expense": 1402000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17401000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1094000000,
+      "total_assets": 42845000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3406000000,
+      "capital_expenditure": 591000000,
+      "free_cash_flow": 2815000000,
+      "r_and_d_expense": 1474000000
+    }
+  ]
+}

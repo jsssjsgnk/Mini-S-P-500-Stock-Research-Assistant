@@ -1,0 +1,41 @@
+{
+  "ticker": "SMCI",
+  "safe_ticker": "SMCI",
+  "company": "Supermicro",
+  "cik": "0001375365",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-08-28",
+  "report_date": "2025-06-30",
+  "accession": "0001375365-25-000027",
+  "primary_document": "smci-20250630.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000027/smci-20250630.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/SMCI/filing.html",
+  "text_path": "data/filings_10k/SMCI/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/SMCI/sections/item_1_business.txt",
+      "characters": 43529
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/SMCI/sections/item_1a_risk_factors.txt",
+      "characters": 120742
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/SMCI/sections/item_7_mda.txt",
+      "characters": 178250
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:30:21.415918+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

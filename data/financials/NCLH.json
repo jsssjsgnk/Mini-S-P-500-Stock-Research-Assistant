@@ -1,0 +1,94 @@
+{
+  "ticker": "NCLH",
+  "company": "Norwegian Cruise Line Holdings",
+  "cik": "0001513761",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513761.json",
+  "collected_at": "2026-05-20T10:05:22.678146+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513761.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": -686872000,
+      "net_income": -1572721000,
+      "total_assets": 18729837000,
+      "total_liabilities": 16297187000,
+      "operating_cash_flow": -2468009000,
+      "capital_expenditure": 752843000,
+      "free_cash_flow": -3220852000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": -1551757000,
+      "net_income": -2269909000,
+      "total_assets": 18557694000,
+      "total_liabilities": 18489103000,
+      "operating_cash_flow": 210020000,
+      "capital_expenditure": 1783857000,
+      "free_cash_flow": -1573837000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 930911000,
+      "net_income": 166178000,
+      "total_assets": 19492990000,
+      "total_liabilities": 19192183000,
+      "operating_cash_flow": 2005714000,
+      "capital_expenditure": 2750362000,
+      "free_cash_flow": -744648000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1465906000,
+      "net_income": 910257000,
+      "total_assets": 19969811000,
+      "total_liabilities": 18544372000,
+      "operating_cash_flow": 2049823000,
+      "capital_expenditure": 1210952000,
+      "free_cash_flow": 838871000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1560868000,
+      "net_income": 423246000,
+      "total_assets": 22541401000,
+      "total_liabilities": 20331513000,
+      "operating_cash_flow": 2089746000,
+      "capital_expenditure": 3259606000,
+      "free_cash_flow": -1169860000,
+      "r_and_d_expense": null
+    }
+  ]
+}

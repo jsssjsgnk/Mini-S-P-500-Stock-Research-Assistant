@@ -1,0 +1,94 @@
+{
+  "ticker": "RJF",
+  "company": "Raymond James Financial",
+  "cik": "0000720005",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000720005.json",
+  "collected_at": "2026-05-20T10:05:58.066934+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000720005.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 9910000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1403000000,
+      "total_assets": 61891000000,
+      "total_liabilities": 53588000000,
+      "operating_cash_flow": 6625000000,
+      "capital_expenditure": 74000000,
+      "free_cash_flow": 6551000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 11308000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1509000000,
+      "total_assets": 80951000000,
+      "total_liabilities": 71519000000,
+      "operating_cash_flow": 72000000,
+      "capital_expenditure": 91000000,
+      "free_cash_flow": -19000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12992000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1739000000,
+      "total_assets": 78360000000,
+      "total_liabilities": 68173000000,
+      "operating_cash_flow": -3514000000,
+      "capital_expenditure": 173000000,
+      "free_cash_flow": -3687000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 14923000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2068000000,
+      "total_assets": 82992000000,
+      "total_liabilities": 71325000000,
+      "operating_cash_flow": 2155000000,
+      "capital_expenditure": 205000000,
+      "free_cash_flow": 1950000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 15912000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2135000000,
+      "total_assets": 88230000000,
+      "total_liabilities": 75726000000,
+      "operating_cash_flow": 2434000000,
+      "capital_expenditure": 188000000,
+      "free_cash_flow": 2246000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CAG",
+  "company": "Conagra Brands",
+  "cik": "0000023217",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000023217.json",
+  "collected_at": "2026-05-20T10:02:43.831978+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000023217.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11184700000,
+      "gross_profit": null,
+      "operating_income": 2141000000,
+      "net_income": 1298800000,
+      "total_assets": 22195600000,
+      "total_liabilities": 13564200000,
+      "operating_cash_flow": 1468100000,
+      "capital_expenditure": 506400000,
+      "free_cash_flow": 961700000,
+      "r_and_d_expense": 51300000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 11535900000,
+      "gross_profit": null,
+      "operating_income": 1587600000,
+      "net_income": 888200000,
+      "total_assets": 22435100000,
+      "total_liabilities": 13572900000,
+      "operating_cash_flow": 1177300000,
+      "capital_expenditure": 464400000,
+      "free_cash_flow": 712900000,
+      "r_and_d_expense": 53400000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12277000000,
+      "gross_profit": null,
+      "operating_income": 1464200000,
+      "net_income": 683600000,
+      "total_assets": 22052600000,
+      "total_liabilities": 13245300000,
+      "operating_cash_flow": 995400000,
+      "capital_expenditure": 362200000,
+      "free_cash_flow": 633200000,
+      "r_and_d_expense": 57700000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 12050900000,
+      "gross_profit": null,
+      "operating_income": 1175000000,
+      "net_income": 347200000,
+      "total_assets": 20862300000,
+      "total_liabilities": 12351000000,
+      "operating_cash_flow": 2015600000,
+      "capital_expenditure": 388100000,
+      "free_cash_flow": 1627500000,
+      "r_and_d_expense": 61400000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 11612800000,
+      "gross_profit": 3003500000,
+      "operating_income": 1364600000,
+      "net_income": 1152400000,
+      "total_assets": 20933900000,
+      "total_liabilities": 12001200000,
+      "operating_cash_flow": 1691900000,
+      "capital_expenditure": 389300000,
+      "free_cash_flow": 1302600000,
+      "r_and_d_expense": 60800000
+    }
+  ]
+}

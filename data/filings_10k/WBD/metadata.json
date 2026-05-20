@@ -1,0 +1,41 @@
+{
+  "ticker": "WBD",
+  "safe_ticker": "WBD",
+  "company": "Warner Bros. Discovery",
+  "cik": "0001437107",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-27",
+  "report_date": "2025-12-31",
+  "accession": "0001437107-26-000020",
+  "primary_document": "wbd-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000020/wbd-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/WBD/filing.html",
+  "text_path": "data/filings_10k/WBD/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/WBD/sections/item_1_business.txt",
+      "characters": 43796
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/WBD/sections/item_1a_risk_factors.txt",
+      "characters": 83673
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/WBD/sections/item_7_mda.txt",
+      "characters": 233134
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:31:27.177133+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

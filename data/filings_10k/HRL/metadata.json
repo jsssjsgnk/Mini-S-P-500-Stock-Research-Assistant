@@ -1,0 +1,41 @@
+{
+  "ticker": "HRL",
+  "safe_ticker": "HRL",
+  "company": "Hormel Foods",
+  "cik": "0000048465",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-12-05",
+  "report_date": "2025-10-26",
+  "accession": "0000048465-25-000059",
+  "primary_document": "hrl-20251026.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846525000059/hrl-20251026.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/HRL/filing.html",
+  "text_path": "data/filings_10k/HRL/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/HRL/sections/item_1_business.txt",
+      "characters": 17476
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/HRL/sections/item_1a_risk_factors.txt",
+      "characters": 44463
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/HRL/sections/item_7_mda.txt",
+      "characters": 119041
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:26:25.042602+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

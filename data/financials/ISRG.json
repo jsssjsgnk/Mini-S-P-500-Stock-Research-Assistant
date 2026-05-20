@@ -1,0 +1,94 @@
+{
+  "ticker": "ISRG",
+  "company": "Intuitive Surgical",
+  "cik": "0001035267",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035267.json",
+  "collected_at": "2026-05-20T10:04:21.216500+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035267.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1550700000,
+      "gross_profit": 1060800000,
+      "operating_income": 1821000000,
+      "net_income": 380600000,
+      "total_assets": 13555000000,
+      "total_liabilities": 1603500000,
+      "operating_cash_flow": 2089400000,
+      "capital_expenditure": 353500000,
+      "free_cash_flow": 1735900000,
+      "r_and_d_expense": 671000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6222200000,
+      "gross_profit": 4196000000,
+      "operating_income": 1577100000,
+      "net_income": 1322300000,
+      "total_assets": 12974000000,
+      "total_liabilities": 1861400000,
+      "operating_cash_flow": 1490800000,
+      "capital_expenditure": 532400000,
+      "free_cash_flow": 958400000,
+      "r_and_d_expense": 879000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7124100000,
+      "gross_profit": 4729500000,
+      "operating_income": 1766800000,
+      "net_income": 1798000000,
+      "total_assets": 15441500000,
+      "total_liabilities": 2044200000,
+      "operating_cash_flow": 1813800000,
+      "capital_expenditure": 1064200000,
+      "free_cash_flow": 749600000,
+      "r_and_d_expense": 998800000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8352100000,
+      "gross_profit": 5634200000,
+      "operating_income": 2348900000,
+      "net_income": 2322600000,
+      "total_assets": 18743200000,
+      "total_liabilities": 2213600000,
+      "operating_cash_flow": 2415000000,
+      "capital_expenditure": 1111200000,
+      "free_cash_flow": 1303800000,
+      "r_and_d_expense": 1145300000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 10064700000,
+      "gross_profit": 6642300000,
+      "operating_income": 2945500000,
+      "net_income": 2856000000,
+      "total_assets": 20458700000,
+      "total_liabilities": 2517000000,
+      "operating_cash_flow": 3030500000,
+      "capital_expenditure": 539800000,
+      "free_cash_flow": 2490700000,
+      "r_and_d_expense": 1311800000
+    }
+  ]
+}

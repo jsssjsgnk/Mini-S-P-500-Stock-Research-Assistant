@@ -1,0 +1,94 @@
+{
+  "ticker": "GLW",
+  "company": "Corning Inc.",
+  "cik": "0000024741",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000024741.json",
+  "collected_at": "2026-05-20T10:02:49.527645+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000024741.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 14082000000,
+      "gross_profit": 5063000000,
+      "operating_income": 2112000000,
+      "net_income": 1906000000,
+      "total_assets": 30154000000,
+      "total_liabilities": 17609000000,
+      "operating_cash_flow": 3412000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 800000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 14189000000,
+      "gross_profit": 4506000000,
+      "operating_income": 1438000000,
+      "net_income": 1316000000,
+      "total_assets": 29499000000,
+      "total_liabilities": 17224000000,
+      "operating_cash_flow": 2615000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 900000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12588000000,
+      "gross_profit": 3931000000,
+      "operating_income": 890000000,
+      "net_income": 581000000,
+      "total_assets": 28500000000,
+      "total_liabilities": 16632000000,
+      "operating_cash_flow": 2005000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 900000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13118000000,
+      "gross_profit": 4276000000,
+      "operating_income": 1135000000,
+      "net_income": 506000000,
+      "total_assets": 27735000000,
+      "total_liabilities": 16665000000,
+      "operating_cash_flow": 1939000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 800000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 15629000000,
+      "gross_profit": 5621000000,
+      "operating_income": 2279000000,
+      "net_income": 1596000000,
+      "total_assets": 30976000000,
+      "total_liabilities": 18669000000,
+      "operating_cash_flow": 2695000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 800000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "GNRC",
+  "company": "Generac",
+  "cik": "0001474735",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001474735.json",
+  "collected_at": "2026-05-20T10:03:51.551965+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001474735.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1067071000,
+      "gross_profit": 362539000,
+      "operating_income": 175481000,
+      "net_income": 142895000,
+      "total_assets": 4877780000,
+      "total_liabilities": 2605643000,
+      "operating_cash_flow": 411156000,
+      "capital_expenditure": 109992000,
+      "free_cash_flow": 301164000,
+      "r_and_d_expense": 104303000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1049232000,
+      "gross_profit": 343167000,
+      "operating_income": 107228000,
+      "net_income": 71015000,
+      "total_assets": 5169462000,
+      "total_liabilities": 2799736000,
+      "operating_cash_flow": 58516000,
+      "capital_expenditure": 86188000,
+      "free_cash_flow": -27672000,
+      "r_and_d_expense": 159774000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1063670000,
+      "gross_profit": 388724000,
+      "operating_income": 150968000,
+      "net_income": 96601000,
+      "total_assets": 5093312000,
+      "total_liabilities": 2743693000,
+      "operating_cash_flow": 521670000,
+      "capital_expenditure": 129060000,
+      "free_cash_flow": 392610000,
+      "r_and_d_expense": 173443000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4295834000,
+      "gross_profit": 1665626000,
+      "operating_income": 536742000,
+      "net_income": 316315000,
+      "total_assets": 5109331000,
+      "total_liabilities": 2611888000,
+      "operating_cash_flow": 741301000,
+      "capital_expenditure": 136733000,
+      "free_cash_flow": 604568000,
+      "r_and_d_expense": 219600000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4209147000,
+      "gross_profit": 1611737000,
+      "operating_income": 289191000,
+      "net_income": 159554000,
+      "total_assets": 5573679000,
+      "total_liabilities": 2934633000,
+      "operating_cash_flow": 437978000,
+      "capital_expenditure": 169850000,
+      "free_cash_flow": 268128000,
+      "r_and_d_expense": 243470000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "PTC",
+  "company": "PTC Inc.",
+  "cik": "0000857005",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000857005.json",
+  "collected_at": "2026-05-20T10:05:51.488389+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000857005.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1807159000,
+      "gross_profit": 1436057000,
+      "operating_income": 380748000,
+      "net_income": 476923000,
+      "total_assets": 4507560000,
+      "total_liabilities": 2469092000,
+      "operating_cash_flow": 368809000,
+      "capital_expenditure": 24713000,
+      "free_cash_flow": 344096000,
+      "r_and_d_expense": 299917000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1933347000,
+      "gross_profit": 1547367000,
+      "operating_income": 447362000,
+      "net_income": 313081000,
+      "total_assets": 4687268000,
+      "total_liabilities": 2391234000,
+      "operating_cash_flow": 435326000,
+      "capital_expenditure": 19496000,
+      "free_cash_flow": 415830000,
+      "r_and_d_expense": 338822000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2097053000,
+      "gross_profit": 1656047000,
+      "operating_income": 458474000,
+      "net_income": 245540000,
+      "total_assets": 6288842000,
+      "total_liabilities": 3611552000,
+      "operating_cash_flow": 610861000,
+      "capital_expenditure": 23814000,
+      "free_cash_flow": 587047000,
+      "r_and_d_expense": 394370000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2298472000,
+      "gross_profit": 1853656000,
+      "operating_income": 588062000,
+      "net_income": 376333000,
+      "total_assets": 6383542000,
+      "total_liabilities": 3169144000,
+      "operating_cash_flow": 749984000,
+      "capital_expenditure": 14378000,
+      "free_cash_flow": 735606000,
+      "r_and_d_expense": 433047000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2739226000,
+      "gross_profit": 2294243000,
+      "operating_income": 982385000,
+      "net_income": 733997000,
+      "total_assets": 6617172000,
+      "total_liabilities": 2790943000,
+      "operating_cash_flow": 867696000,
+      "capital_expenditure": 11008000,
+      "free_cash_flow": 856688000,
+      "r_and_d_expense": 457693000
+    }
+  ]
+}

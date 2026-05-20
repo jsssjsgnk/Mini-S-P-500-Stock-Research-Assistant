@@ -1,0 +1,94 @@
+{
+  "ticker": "SBAC",
+  "company": "SBA Communications",
+  "cik": "0001034054",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001034054.json",
+  "collected_at": "2026-05-20T10:06:12.706343+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001034054.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 204747000,
+      "gross_profit": 1763350000,
+      "operating_income": 197376000,
+      "net_income": 48902000,
+      "total_assets": 9801699000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1189896000,
+      "capital_expenditure": 133694000,
+      "free_cash_flow": 1056202000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 296879000,
+      "gross_profit": 1964804000,
+      "operating_income": 234664000,
+      "net_income": 103281000,
+      "total_assets": 10585041000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1285700000,
+      "capital_expenditure": 214443000,
+      "free_cash_flow": 1071257000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 194649000,
+      "gross_profit": 2098962000,
+      "operating_income": 209687000,
+      "net_income": 109528000,
+      "total_assets": 10178441000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1544393000,
+      "capital_expenditure": 236698000,
+      "free_cash_flow": 1307695000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 152869000,
+      "gross_profit": 2097907000,
+      "operating_income": 382339000,
+      "net_income": 173629000,
+      "total_assets": 11417336000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1334866000,
+      "capital_expenditure": 228149000,
+      "free_cash_flow": 1106717000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 244498000,
+      "gross_profit": 2124167000,
+      "operating_income": 298926000,
+      "net_income": 370290000,
+      "total_assets": 11575012000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1291328000,
+      "capital_expenditure": 224819000,
+      "free_cash_flow": 1066509000,
+      "r_and_d_expense": null
+    }
+  ]
+}

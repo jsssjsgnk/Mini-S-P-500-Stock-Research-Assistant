@@ -1,0 +1,94 @@
+{
+  "ticker": "DD",
+  "company": "DuPont",
+  "cik": "0001666700",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001666700.json",
+  "collected_at": "2026-05-20T10:03:14.554089+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001666700.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16653000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6467000000,
+      "total_assets": 45707000000,
+      "total_liabilities": 18657000000,
+      "operating_cash_flow": 2281000000,
+      "capital_expenditure": 891000000,
+      "free_cash_flow": 1390000000,
+      "r_and_d_expense": 618000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 13017000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5868000000,
+      "total_assets": 41355000000,
+      "total_liabilities": 14338000000,
+      "operating_cash_flow": 588000000,
+      "capital_expenditure": 743000000,
+      "free_cash_flow": -155000000,
+      "r_and_d_expense": 536000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12068000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 423000000,
+      "total_assets": 38552000000,
+      "total_liabilities": 13827000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 619000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 508000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 12386000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 703000000,
+      "total_assets": 36636000000,
+      "total_liabilities": 12843000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 579000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 531000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1693000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -126000000,
+      "total_assets": 21575000000,
+      "total_liabilities": 7472000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 333000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 193000000
+    }
+  ]
+}

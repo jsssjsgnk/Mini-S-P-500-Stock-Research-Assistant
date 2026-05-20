@@ -1,0 +1,94 @@
+{
+  "ticker": "IR",
+  "company": "Ingersoll Rand",
+  "cik": "0001699150",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001699150.json",
+  "collected_at": "2026-05-20T10:04:15.750193+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001699150.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5152400000,
+      "gross_profit": 1988500000,
+      "operating_income": 565700000,
+      "net_income": 562500000,
+      "total_assets": 15154500000,
+      "total_liabilities": 6083300000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 64100000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 74000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5916300000,
+      "gross_profit": 2325600000,
+      "operating_income": 817300000,
+      "net_income": 604700000,
+      "total_assets": 14765900000,
+      "total_liabilities": 5508700000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 94600000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 91000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6876100000,
+      "gross_profit": 2882200000,
+      "operating_income": 1164300000,
+      "net_income": 778700000,
+      "total_assets": 15563500000,
+      "total_liabilities": 5716800000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 105400000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 108000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7235000000,
+      "gross_profit": 3170000000,
+      "operating_income": 1300100000,
+      "net_income": 838600000,
+      "total_assets": 18009800000,
+      "total_liabilities": 7764500000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 149100000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 116600000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 7650900000,
+      "gross_profit": 3336300000,
+      "operating_income": 1144600000,
+      "net_income": 581400000,
+      "total_assets": 18297200000,
+      "total_liabilities": 8143200000,
+      "operating_cash_flow": 1355700000,
+      "capital_expenditure": 135600000,
+      "free_cash_flow": 1220100000,
+      "r_and_d_expense": 114300000
+    }
+  ]
+}

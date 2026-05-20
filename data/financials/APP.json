@@ -1,0 +1,94 @@
+{
+  "ticker": "APP",
+  "company": "AppLovin",
+  "cik": "0001751008",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751008.json",
+  "collected_at": "2026-05-20T10:01:43.968754+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751008.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2793104000,
+      "gross_profit": null,
+      "operating_income": 150016000,
+      "net_income": 35446000,
+      "total_assets": 6163579000,
+      "total_liabilities": 4025288000,
+      "operating_cash_flow": 361851000,
+      "capital_expenditure": 1390000,
+      "free_cash_flow": 360461000,
+      "r_and_d_expense": 366402000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 2817058000,
+      "gross_profit": null,
+      "operating_income": -47791000,
+      "net_income": -192746000,
+      "total_assets": 5847846000,
+      "total_liabilities": 3945169000,
+      "operating_cash_flow": 412773000,
+      "capital_expenditure": 662000,
+      "free_cash_flow": 412111000,
+      "r_and_d_expense": 507607000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3283087000,
+      "gross_profit": null,
+      "operating_income": 648207000,
+      "net_income": 356711000,
+      "total_assets": 5359187000,
+      "total_liabilities": 4102858000,
+      "operating_cash_flow": 1061510000,
+      "capital_expenditure": 4246000,
+      "free_cash_flow": 1057264000,
+      "r_and_d_expense": 592386000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4709248000,
+      "gross_profit": null,
+      "operating_income": 1873459000,
+      "net_income": 1579776000,
+      "total_assets": 5869259000,
+      "total_liabilities": 4779441000,
+      "operating_cash_flow": 2099011000,
+      "capital_expenditure": 4776000,
+      "free_cash_flow": 2094235000,
+      "r_and_d_expense": 638689000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5480717000,
+      "gross_profit": null,
+      "operating_income": 4151914000,
+      "net_income": 3333751000,
+      "total_assets": 7259610000,
+      "total_liabilities": 5124939000,
+      "operating_cash_flow": 3971094000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 226510000
+    }
+  ]
+}

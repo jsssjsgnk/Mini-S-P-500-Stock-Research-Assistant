@@ -1,0 +1,94 @@
+{
+  "ticker": "WDAY",
+  "company": "Workday, Inc.",
+  "cik": "0001327811",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327811.json",
+  "collected_at": "2026-05-20T10:07:13.888905+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327811.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "revenue": 5138798000,
+      "gross_profit": null,
+      "operating_income": -116450000,
+      "net_income": 29373000,
+      "total_assets": 10498505000,
+      "total_liabilities": 5963423000,
+      "operating_cash_flow": 1650704000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1879220000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6215818000,
+      "gross_profit": null,
+      "operating_income": -222200000,
+      "net_income": -366749000,
+      "total_assets": 13486238000,
+      "total_liabilities": 7900670000,
+      "operating_cash_flow": 1657195000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 2270660000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7259000000,
+      "gross_profit": null,
+      "operating_income": 183000000,
+      "net_income": 1381000000,
+      "total_assets": 16452000000,
+      "total_liabilities": 8370000000,
+      "operating_cash_flow": 2149000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 2464000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8446000000,
+      "gross_profit": null,
+      "operating_income": 415000000,
+      "net_income": 526000000,
+      "total_assets": 17977000000,
+      "total_liabilities": 8943000000,
+      "operating_cash_flow": 2461000000,
+      "capital_expenditure": 269000000,
+      "free_cash_flow": 2192000000,
+      "r_and_d_expense": 2626000000
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": 9552000000,
+      "gross_profit": null,
+      "operating_income": 721000000,
+      "net_income": 693000000,
+      "total_assets": 18074000000,
+      "total_liabilities": 10269000000,
+      "operating_cash_flow": 2939000000,
+      "capital_expenditure": 162000000,
+      "free_cash_flow": 2777000000,
+      "r_and_d_expense": 2679000000
+    }
+  ]
+}

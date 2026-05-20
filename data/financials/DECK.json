@@ -1,0 +1,94 @@
+{
+  "ticker": "DECK",
+  "company": "Deckers Brands",
+  "cik": "0000910521",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000910521.json",
+  "collected_at": "2026-05-20T10:03:00.760712+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000910521.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 561188000,
+      "gross_profit": 298650000,
+      "operating_income": 54645000,
+      "net_income": 33458000,
+      "total_assets": 2167705000,
+      "total_liabilities": null,
+      "operating_cash_flow": 596217000,
+      "capital_expenditure": 32218000,
+      "free_cash_flow": 563999000,
+      "r_and_d_expense": 28626000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 736007000,
+      "gross_profit": 358739000,
+      "operating_income": 81298000,
+      "net_income": 68819000,
+      "total_assets": 2332250000,
+      "total_liabilities": null,
+      "operating_cash_flow": 172353000,
+      "capital_expenditure": 51017000,
+      "free_cash_flow": 121336000,
+      "r_and_d_expense": 33344000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 791571000,
+      "gross_profit": 396168000,
+      "operating_income": 105919000,
+      "net_income": 91787000,
+      "total_assets": 2556203000,
+      "total_liabilities": null,
+      "operating_cash_flow": 537422000,
+      "capital_expenditure": 81025000,
+      "free_cash_flow": 456397000,
+      "r_and_d_expense": 38657000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 959758000,
+      "gross_profit": 539476000,
+      "operating_income": 144262000,
+      "net_income": 127545000,
+      "total_assets": 3135579000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1033184000,
+      "capital_expenditure": 89365000,
+      "free_cash_flow": 943819000,
+      "r_and_d_expense": 49171000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4985612000,
+      "gross_profit": 2885663000,
+      "operating_income": 1179092000,
+      "net_income": 966091000,
+      "total_assets": 3570252000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1044523000,
+      "capital_expenditure": 86171000,
+      "free_cash_flow": 958352000,
+      "r_and_d_expense": 56676000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "BRK.B",
+  "company": "Berkshire Hathaway",
+  "cik": "0001067983",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+  "collected_at": "2026-05-20T10:02:00.256439+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 191252000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 89795000000,
+      "total_assets": 958784000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 39421000000,
+      "capital_expenditure": 13276000000,
+      "free_cash_flow": 26145000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 207771000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -22819000000,
+      "total_assets": 948452000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 37224000000,
+      "capital_expenditure": 15464000000,
+      "free_cash_flow": 21760000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 254906000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 96223000000,
+      "total_assets": 1069978000000,
+      "total_liabilities": 499208000000,
+      "operating_cash_flow": 49196000000,
+      "capital_expenditure": 19409000000,
+      "free_cash_flow": 29787000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 249714000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 88995000000,
+      "total_assets": 1153881000000,
+      "total_liabilities": 502226000000,
+      "operating_cash_flow": 30592000000,
+      "capital_expenditure": 18976000000,
+      "free_cash_flow": 11616000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 247244000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 66968000000,
+      "total_assets": 1222176000000,
+      "total_liabilities": 502473000000,
+      "operating_cash_flow": 45969000000,
+      "capital_expenditure": 20927000000,
+      "free_cash_flow": 25042000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "ELV",
+  "company": "Elevance Health",
+  "cik": "0001156039",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156039.json",
+  "collected_at": "2026-05-20T10:03:19.922600+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156039.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 138639000000,
+      "gross_profit": null,
+      "operating_income": 7489000000,
+      "net_income": 6104000000,
+      "total_assets": 97460000000,
+      "total_liabilities": 61332000000,
+      "operating_cash_flow": 8364000000,
+      "capital_expenditure": 1087000000,
+      "free_cash_flow": 7277000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 156595000000,
+      "gross_profit": null,
+      "operating_income": 8452000000,
+      "net_income": 6025000000,
+      "total_assets": 102772000000,
+      "total_liabilities": 66378000000,
+      "operating_cash_flow": 8399000000,
+      "capital_expenditure": 1152000000,
+      "free_cash_flow": 7247000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 171340000000,
+      "gross_profit": null,
+      "operating_income": 8499000000,
+      "net_income": 5987000000,
+      "total_assets": 108928000000,
+      "total_liabilities": 69523000000,
+      "operating_cash_flow": 8061000000,
+      "capital_expenditure": 1296000000,
+      "free_cash_flow": 6765000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 177011000000,
+      "gross_profit": null,
+      "operating_income": 7862000000,
+      "net_income": 5980000000,
+      "total_assets": 116889000000,
+      "total_liabilities": 75463000000,
+      "operating_cash_flow": 5808000000,
+      "capital_expenditure": 1256000000,
+      "free_cash_flow": 4552000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 199125000000,
+      "gross_profit": null,
+      "operating_income": 7199000000,
+      "net_income": 5662000000,
+      "total_assets": 121494000000,
+      "total_liabilities": 77468000000,
+      "operating_cash_flow": 4290000000,
+      "capital_expenditure": 1116000000,
+      "free_cash_flow": 3174000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

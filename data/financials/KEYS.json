@@ -1,0 +1,94 @@
+{
+  "ticker": "KEYS",
+  "company": "Keysight Technologies",
+  "cik": "0001601046",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001601046.json",
+  "collected_at": "2026-05-20T10:04:31.465734+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001601046.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4941000000,
+      "gross_profit": null,
+      "operating_income": 1080000000,
+      "net_income": 894000000,
+      "total_assets": 7781000000,
+      "total_liabilities": 3997000000,
+      "operating_cash_flow": 1322000000,
+      "capital_expenditure": 174000000,
+      "free_cash_flow": 1148000000,
+      "r_and_d_expense": 811000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5420000000,
+      "gross_profit": null,
+      "operating_income": 1334000000,
+      "net_income": 1124000000,
+      "total_assets": 8098000000,
+      "total_liabilities": 3937000000,
+      "operating_cash_flow": 1144000000,
+      "capital_expenditure": 185000000,
+      "free_cash_flow": 959000000,
+      "r_and_d_expense": 841000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5464000000,
+      "gross_profit": null,
+      "operating_income": 1358000000,
+      "net_income": 1057000000,
+      "total_assets": 8683000000,
+      "total_liabilities": 4029000000,
+      "operating_cash_flow": 1408000000,
+      "capital_expenditure": 196000000,
+      "free_cash_flow": 1212000000,
+      "r_and_d_expense": 882000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4979000000,
+      "gross_profit": null,
+      "operating_income": 833000000,
+      "net_income": 614000000,
+      "total_assets": 9269000000,
+      "total_liabilities": 4164000000,
+      "operating_cash_flow": 1052000000,
+      "capital_expenditure": 154000000,
+      "free_cash_flow": 898000000,
+      "r_and_d_expense": 919000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5375000000,
+      "gross_profit": null,
+      "operating_income": 876000000,
+      "net_income": 850000000,
+      "total_assets": 11301000000,
+      "total_liabilities": 5420000000,
+      "operating_cash_flow": 1409000000,
+      "capital_expenditure": 128000000,
+      "free_cash_flow": 1281000000,
+      "r_and_d_expense": 1007000000
+    }
+  ]
+}

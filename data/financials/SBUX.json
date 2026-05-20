@@ -1,0 +1,94 @@
+{
+  "ticker": "SBUX",
+  "company": "Starbucks",
+  "cik": "0000829224",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000829224.json",
+  "collected_at": "2026-05-20T10:06:22.666057+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000829224.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 29060600000,
+      "gross_profit": null,
+      "operating_income": 4872100000,
+      "net_income": 4199300000,
+      "total_assets": 31392600000,
+      "total_liabilities": 36707100000,
+      "operating_cash_flow": 5989100000,
+      "capital_expenditure": 1470000000,
+      "free_cash_flow": 4519100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 32250300000,
+      "gross_profit": null,
+      "operating_income": 4617800000,
+      "net_income": 3281600000,
+      "total_assets": 27978400000,
+      "total_liabilities": 36677100000,
+      "operating_cash_flow": 4397300000,
+      "capital_expenditure": 1841300000,
+      "free_cash_flow": 2556000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 35975600000,
+      "gross_profit": null,
+      "operating_income": 5870800000,
+      "net_income": 4124500000,
+      "total_assets": 29445500000,
+      "total_liabilities": 37433300000,
+      "operating_cash_flow": 6008700000,
+      "capital_expenditure": 2333600000,
+      "free_cash_flow": 3675100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 36176200000,
+      "gross_profit": null,
+      "operating_income": 5408800000,
+      "net_income": 3760900000,
+      "total_assets": 31339300000,
+      "total_liabilities": 38780900000,
+      "operating_cash_flow": 6095600000,
+      "capital_expenditure": 2777500000,
+      "free_cash_flow": 3318100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 37184400000,
+      "gross_profit": null,
+      "operating_income": 2936600000,
+      "net_income": 1856400000,
+      "total_assets": 32019700000,
+      "total_liabilities": 40108900000,
+      "operating_cash_flow": 4747500000,
+      "capital_expenditure": 2305500000,
+      "free_cash_flow": 2442000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

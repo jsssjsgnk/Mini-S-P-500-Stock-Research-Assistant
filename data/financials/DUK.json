@@ -1,0 +1,94 @@
+{
+  "ticker": "DUK",
+  "company": "Duke Energy",
+  "cik": "0001326160",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326160.json",
+  "collected_at": "2026-05-20T10:03:13.811837+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326160.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 5373000000,
+      "net_income": 3908000000,
+      "total_assets": 169587000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8290000000,
+      "capital_expenditure": 9715000000,
+      "free_cash_flow": -1425000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1194000000,
+      "net_income": 2550000000,
+      "total_assets": 178086000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5927000000,
+      "capital_expenditure": 11367000000,
+      "free_cash_flow": -5440000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1855000000,
+      "net_income": 2841000000,
+      "total_assets": 176893000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9878000000,
+      "capital_expenditure": 12604000000,
+      "free_cash_flow": -2726000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 7926000000,
+      "net_income": 4524000000,
+      "total_assets": 186343000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 12328000000,
+      "capital_expenditure": 12280000000,
+      "free_cash_flow": 48000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 8626000000,
+      "net_income": 4968000000,
+      "total_assets": 195736000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 12330000000,
+      "capital_expenditure": 14024000000,
+      "free_cash_flow": -1694000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

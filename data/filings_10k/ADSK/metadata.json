@@ -1,0 +1,41 @@
+{
+  "ticker": "ADSK",
+  "safe_ticker": "ADSK",
+  "company": "Autodesk",
+  "cik": "0000769397",
+  "form": "10-K",
+  "filing_year": 2026,
+  "filing_date": "2026-03-03",
+  "report_date": "2026-01-31",
+  "accession": "0000769397-26-000015",
+  "primary_document": "adsk-20260131.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/ADSK/filing.html",
+  "text_path": "data/filings_10k/ADSK/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/ADSK/sections/item_1_business.txt",
+      "characters": 48179
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/ADSK/sections/item_1a_risk_factors.txt",
+      "characters": 103873
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/ADSK/sections/item_7_mda.txt",
+      "characters": 233791
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:22:41.939279+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CMS",
+  "company": "CMS Energy",
+  "cik": "0000811156",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000811156.json",
+  "collected_at": "2026-05-20T10:02:37.587604+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000811156.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7075000000,
+      "gross_profit": null,
+      "operating_income": 204000000,
+      "net_income": 639000000,
+      "total_assets": 28753000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1819000000,
+      "capital_expenditure": 2076000000,
+      "free_cash_flow": -257000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8320000000,
+      "gross_profit": null,
+      "operating_income": 1224000000,
+      "net_income": 837000000,
+      "total_assets": 31353000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 855000000,
+      "capital_expenditure": 2374000000,
+      "free_cash_flow": -1519000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7261000000,
+      "gross_profit": null,
+      "operating_income": 1235000000,
+      "net_income": 887000000,
+      "total_assets": 33517000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2309000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7320000000,
+      "gross_profit": null,
+      "operating_income": 1487000000,
+      "net_income": 1003000000,
+      "total_assets": 35920000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2370000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8305000000,
+      "gross_profit": null,
+      "operating_income": 1727000000,
+      "net_income": 1071000000,
+      "total_assets": 39941000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2235000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

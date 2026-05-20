@@ -1,0 +1,41 @@
+{
+  "ticker": "TECH",
+  "safe_ticker": "TECH",
+  "company": "Bio-Techne",
+  "cik": "0000842023",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-08-22",
+  "report_date": "2025-06-30",
+  "accession": "0001558370-25-011716",
+  "primary_document": "tech-20250630x10k.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/842023/000155837025011716/tech-20250630x10k.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/TECH/filing.html",
+  "text_path": "data/filings_10k/TECH/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/TECH/sections/item_1_business.txt",
+      "characters": 15355
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/TECH/sections/item_1a_risk_factors.txt",
+      "characters": 106589
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/TECH/sections/item_7_mda.txt",
+      "characters": 39844
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:22:56.848757+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

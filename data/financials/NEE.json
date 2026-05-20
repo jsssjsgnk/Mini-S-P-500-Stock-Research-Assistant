@@ -1,0 +1,94 @@
+{
+  "ticker": "NEE",
+  "company": "NextEra Energy",
+  "cik": "0000753308",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json",
+  "collected_at": "2026-05-20T10:05:18.331365+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 2913000000,
+      "net_income": 3573000000,
+      "total_assets": 140912000000,
+      "total_liabilities": 95243000000,
+      "operating_cash_flow": 7553000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 4081000000,
+      "net_income": 4147000000,
+      "total_assets": 158935000000,
+      "total_liabilities": 109499000000,
+      "operating_cash_flow": 8262000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 10237000000,
+      "net_income": 7310000000,
+      "total_assets": 177489000000,
+      "total_liabilities": 118465000000,
+      "operating_cash_flow": 11301000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 7479000000,
+      "net_income": 6946000000,
+      "total_assets": 190144000000,
+      "total_liabilities": 129283000000,
+      "operating_cash_flow": 13260000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 8280000000,
+      "net_income": 6835000000,
+      "total_assets": 212721000000,
+      "total_liabilities": 146242000000,
+      "operating_cash_flow": 12485000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

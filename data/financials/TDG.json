@@ -1,0 +1,94 @@
+{
+  "ticker": "TDG",
+  "company": "TransDigm Group",
+  "cik": "0001260221",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001260221.json",
+  "collected_at": "2026-05-20T10:06:40.751710+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001260221.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4798000000,
+      "gross_profit": 2513000000,
+      "operating_income": 1691000000,
+      "net_income": 680000000,
+      "total_assets": 19315000000,
+      "total_liabilities": 22225000000,
+      "operating_cash_flow": 913000000,
+      "capital_expenditure": 105000000,
+      "free_cash_flow": 808000000,
+      "r_and_d_expense": 105600000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5429000000,
+      "gross_profit": 3099000000,
+      "operating_income": 2215000000,
+      "net_income": 866000000,
+      "total_assets": 18107000000,
+      "total_liabilities": 21873000000,
+      "operating_cash_flow": 948000000,
+      "capital_expenditure": 119000000,
+      "free_cash_flow": 829000000,
+      "r_and_d_expense": 94900000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6585000000,
+      "gross_profit": 3842000000,
+      "operating_income": 2923000000,
+      "net_income": 1298000000,
+      "total_assets": 19970000000,
+      "total_liabilities": 21948000000,
+      "operating_cash_flow": 1375000000,
+      "capital_expenditure": 139000000,
+      "free_cash_flow": 1236000000,
+      "r_and_d_expense": 105000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7940000000,
+      "gross_profit": 4672000000,
+      "operating_income": 3531000000,
+      "net_income": 1714000000,
+      "total_assets": 25586000000,
+      "total_liabilities": 31869000000,
+      "operating_cash_flow": 2045000000,
+      "capital_expenditure": 165000000,
+      "free_cash_flow": 1880000000,
+      "r_and_d_expense": 107000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8831000000,
+      "gross_profit": 5311000000,
+      "operating_income": 4165000000,
+      "net_income": 2074000000,
+      "total_assets": 22909000000,
+      "total_liabilities": 32588000000,
+      "operating_cash_flow": 2038000000,
+      "capital_expenditure": 222000000,
+      "free_cash_flow": 1816000000,
+      "r_and_d_expense": 118000000
+    }
+  ]
+}

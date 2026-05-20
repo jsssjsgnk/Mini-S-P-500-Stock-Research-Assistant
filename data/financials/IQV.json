@@ -1,0 +1,94 @@
+{
+  "ticker": "IQV",
+  "company": "IQVIA",
+  "cik": "0001478242",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001478242.json",
+  "collected_at": "2026-05-20T10:04:23.138792+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001478242.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 13874000000,
+      "gross_profit": null,
+      "operating_income": 1393000000,
+      "net_income": 966000000,
+      "total_assets": 24689000000,
+      "total_liabilities": 18647000000,
+      "operating_cash_flow": 2942000000,
+      "capital_expenditure": 640000000,
+      "free_cash_flow": 2302000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 14410000000,
+      "gross_profit": null,
+      "operating_income": 1799000000,
+      "net_income": 1091000000,
+      "total_assets": 25337000000,
+      "total_liabilities": 19572000000,
+      "operating_cash_flow": 2260000000,
+      "capital_expenditure": 674000000,
+      "free_cash_flow": 1586000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 14984000000,
+      "gross_profit": null,
+      "operating_income": 1977000000,
+      "net_income": 1358000000,
+      "total_assets": 26681000000,
+      "total_liabilities": 20569000000,
+      "operating_cash_flow": 2149000000,
+      "capital_expenditure": 649000000,
+      "free_cash_flow": 1500000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15405000000,
+      "gross_profit": null,
+      "operating_income": 2202000000,
+      "net_income": 1373000000,
+      "total_assets": 26899000000,
+      "total_liabilities": 20832000000,
+      "operating_cash_flow": 2716000000,
+      "capital_expenditure": 602000000,
+      "free_cash_flow": 2114000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 16310000000,
+      "gross_profit": null,
+      "operating_income": 2182000000,
+      "net_income": 1360000000,
+      "total_assets": 29944000000,
+      "total_liabilities": 23314000000,
+      "operating_cash_flow": 2654000000,
+      "capital_expenditure": 603000000,
+      "free_cash_flow": 2051000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

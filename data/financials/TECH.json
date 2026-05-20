@@ -1,0 +1,94 @@
+{
+  "ticker": "TECH",
+  "company": "Bio-Techne",
+  "cik": "0000842023",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000842023.json",
+  "collected_at": "2026-05-20T10:02:01.647486+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000842023.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 931032000,
+      "gross_profit": 632850000,
+      "operating_income": 237296000,
+      "net_income": 140410000,
+      "total_assets": 2262957000,
+      "total_liabilities": null,
+      "operating_cash_flow": 352164000,
+      "capital_expenditure": 44301000,
+      "free_cash_flow": 307863000,
+      "r_and_d_expense": 70603000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1105599000,
+      "gross_profit": 756496000,
+      "operating_income": 296590000,
+      "net_income": 272051000,
+      "total_assets": 2294805000,
+      "total_liabilities": null,
+      "operating_cash_flow": 325272000,
+      "capital_expenditure": 44908000,
+      "free_cash_flow": 280364000,
+      "r_and_d_expense": 87140000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1136702000,
+      "gross_profit": 769815000,
+      "operating_income": 298944000,
+      "net_income": 285263000,
+      "total_assets": 2638692000,
+      "total_liabilities": null,
+      "operating_cash_flow": 254393000,
+      "capital_expenditure": 38244000,
+      "free_cash_flow": 216149000,
+      "r_and_d_expense": 92493000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1159060000,
+      "gross_profit": 769725000,
+      "operating_income": 206686000,
+      "net_income": 168105000,
+      "total_assets": 2703867000,
+      "total_liabilities": null,
+      "operating_cash_flow": 298981000,
+      "capital_expenditure": 62877000,
+      "free_cash_flow": 236104000,
+      "r_and_d_expense": 96664000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1219635000,
+      "gross_profit": 790272000,
+      "operating_income": 102255000,
+      "net_income": 73400000,
+      "total_assets": 2557868000,
+      "total_liabilities": null,
+      "operating_cash_flow": 287556000,
+      "capital_expenditure": 31006000,
+      "free_cash_flow": 256550000,
+      "r_and_d_expense": 99496000
+    }
+  ]
+}

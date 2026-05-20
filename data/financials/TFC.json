@@ -1,0 +1,94 @@
+{
+  "ticker": "TFC",
+  "company": "Truist Financial",
+  "cik": "0000092230",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092230.json",
+  "collected_at": "2026-05-20T10:06:43.059773+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092230.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6437000000,
+      "total_assets": 541241000000,
+      "total_liabilities": 471970000000,
+      "operating_cash_flow": 7892000000,
+      "capital_expenditure": 442000000,
+      "free_cash_flow": 7450000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6267000000,
+      "total_assets": 555255000000,
+      "total_liabilities": 494718000000,
+      "operating_cash_flow": 11081000000,
+      "capital_expenditure": 564000000,
+      "free_cash_flow": 10517000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -1047000000,
+      "total_assets": 535349000000,
+      "total_liabilities": 476096000000,
+      "operating_cash_flow": 8631000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4840000000,
+      "total_assets": 531176000000,
+      "total_liabilities": 467497000000,
+      "operating_cash_flow": 2164000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5307000000,
+      "total_assets": 547538000000,
+      "total_liabilities": 482349000000,
+      "operating_cash_flow": 5739000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

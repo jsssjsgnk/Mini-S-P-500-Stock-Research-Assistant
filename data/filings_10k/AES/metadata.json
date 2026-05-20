@@ -1,0 +1,41 @@
+{
+  "ticker": "AES",
+  "safe_ticker": "AES",
+  "company": "AES Corporation",
+  "cik": "0000874761",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-03-02",
+  "report_date": "2025-12-31",
+  "accession": "0000874761-26-000063",
+  "primary_document": "aes-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000063/aes-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/AES/filing.html",
+  "text_path": "data/filings_10k/AES/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/AES/sections/item_1_business.txt",
+      "characters": 169671
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/AES/sections/item_1a_risk_factors.txt",
+      "characters": 90915
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/AES/sections/item_7_mda.txt",
+      "characters": 334627
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:21:44.334388+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

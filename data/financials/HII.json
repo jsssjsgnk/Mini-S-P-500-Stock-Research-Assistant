@@ -1,0 +1,94 @@
+{
+  "ticker": "HII",
+  "company": "Huntington Ingalls Industries",
+  "cik": "0001501585",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001501585.json",
+  "collected_at": "2026-05-20T10:04:10.944945+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001501585.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 9524000000,
+      "gross_profit": null,
+      "operating_income": 513000000,
+      "net_income": 544000000,
+      "total_assets": 10627000000,
+      "total_liabilities": 7819000000,
+      "operating_cash_flow": 760000000,
+      "capital_expenditure": 331000000,
+      "free_cash_flow": 429000000,
+      "r_and_d_expense": 34000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 10676000000,
+      "gross_profit": null,
+      "operating_income": 565000000,
+      "net_income": 579000000,
+      "total_assets": 10857000000,
+      "total_liabilities": 7368000000,
+      "operating_cash_flow": 766000000,
+      "capital_expenditure": 284000000,
+      "free_cash_flow": 482000000,
+      "r_and_d_expense": 40000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 11454000000,
+      "gross_profit": null,
+      "operating_income": 781000000,
+      "net_income": 681000000,
+      "total_assets": 11215000000,
+      "total_liabilities": 7122000000,
+      "operating_cash_flow": 970000000,
+      "capital_expenditure": 292000000,
+      "free_cash_flow": 678000000,
+      "r_and_d_expense": 35000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11535000000,
+      "gross_profit": null,
+      "operating_income": 535000000,
+      "net_income": 550000000,
+      "total_assets": 12141000000,
+      "total_liabilities": 7475000000,
+      "operating_cash_flow": 393000000,
+      "capital_expenditure": 367000000,
+      "free_cash_flow": 26000000,
+      "r_and_d_expense": 27000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12484000000,
+      "gross_profit": null,
+      "operating_income": 657000000,
+      "net_income": 605000000,
+      "total_assets": 12749000000,
+      "total_liabilities": 7676000000,
+      "operating_cash_flow": 1196000000,
+      "capital_expenditure": 402000000,
+      "free_cash_flow": 794000000,
+      "r_and_d_expense": 26000000
+    }
+  ]
+}

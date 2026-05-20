@@ -1,0 +1,94 @@
+{
+  "ticker": "PH",
+  "company": "Parker Hannifin",
+  "cik": "0000076334",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000076334.json",
+  "collected_at": "2026-05-20T10:05:36.410663+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000076334.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 14347640000,
+      "gross_profit": null,
+      "operating_income": 2459941000,
+      "net_income": 1746100000,
+      "total_assets": 20341200000,
+      "total_liabilities": 11927530000,
+      "operating_cash_flow": 2575001000,
+      "capital_expenditure": 209957000,
+      "free_cash_flow": 2365044000,
+      "r_and_d_expense": 259039000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 15861608000,
+      "gross_profit": null,
+      "operating_income": 2975035000,
+      "net_income": 1315605000,
+      "total_assets": 25943943000,
+      "total_liabilities": 17084023000,
+      "operating_cash_flow": 2441730000,
+      "capital_expenditure": 230044000,
+      "free_cash_flow": 2211686000,
+      "r_and_d_expense": 191000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 19065194000,
+      "gross_profit": null,
+      "operating_income": 3404177000,
+      "net_income": 2082936000,
+      "total_assets": 29964472000,
+      "total_liabilities": 19626193000,
+      "operating_cash_flow": 2979930000,
+      "capital_expenditure": 380747000,
+      "free_cash_flow": 2599183000,
+      "r_and_d_expense": 258000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 19929606000,
+      "gross_profit": null,
+      "operating_income": 4068818000,
+      "net_income": 2844215000,
+      "total_assets": 29297842000,
+      "total_liabilities": 17216949000,
+      "operating_cash_flow": 3384329000,
+      "capital_expenditure": 400112000,
+      "free_cash_flow": 2984217000,
+      "r_and_d_expense": 253000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 19850000000,
+      "gross_profit": null,
+      "operating_income": 4347000000,
+      "net_income": 3532000000,
+      "total_assets": 29494000000,
+      "total_liabilities": 15803000000,
+      "operating_cash_flow": 3776000000,
+      "capital_expenditure": 435000000,
+      "free_cash_flow": 3341000000,
+      "r_and_d_expense": 240000000
+    }
+  ]
+}

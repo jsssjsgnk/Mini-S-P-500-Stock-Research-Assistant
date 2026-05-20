@@ -1,0 +1,94 @@
+{
+  "ticker": "KLAC",
+  "company": "KLA Corporation",
+  "cik": "0000319201",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000319201.json",
+  "collected_at": "2026-05-20T10:04:35.557403+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000319201.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1925471000,
+      "gross_profit": 1153230000,
+      "operating_income": null,
+      "net_income": 632978000,
+      "total_assets": 10271124000,
+      "total_liabilities": 6895482000,
+      "operating_cash_flow": 2185026000,
+      "capital_expenditure": 231628000,
+      "free_cash_flow": 1953398000,
+      "r_and_d_expense": 928487000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 9211883000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3321807000,
+      "total_assets": 12597088000,
+      "total_liabilities": 11197998000,
+      "operating_cash_flow": 3312702000,
+      "capital_expenditure": 307320000,
+      "free_cash_flow": 3005382000,
+      "r_and_d_expense": 1105254000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 10496056000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3387277000,
+      "total_assets": 14072357000,
+      "total_liabilities": 11152604000,
+      "operating_cash_flow": 3669805000,
+      "capital_expenditure": 341591000,
+      "free_cash_flow": 3328214000,
+      "r_and_d_expense": 1296727000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 9812247000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2761896000,
+      "total_assets": 15433566000,
+      "total_liabilities": 12065238000,
+      "operating_cash_flow": 3308575000,
+      "capital_expenditure": 277384000,
+      "free_cash_flow": 3031191000,
+      "r_and_d_expense": 1278981000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12156162000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4061643000,
+      "total_assets": 16067926000,
+      "total_liabilities": 11375473000,
+      "operating_cash_flow": 4081903000,
+      "capital_expenditure": 335259000,
+      "free_cash_flow": 3746644000,
+      "r_and_d_expense": 1360334000
+    }
+  ]
+}

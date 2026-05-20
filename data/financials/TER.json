@@ -1,0 +1,94 @@
+{
+  "ticker": "TER",
+  "company": "Teradyne",
+  "cik": "0000097210",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097210.json",
+  "collected_at": "2026-05-20T10:06:33.321607+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097210.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3702881000,
+      "gross_profit": 2206656000,
+      "operating_income": 1200720000,
+      "net_income": 1014589000,
+      "total_assets": 3809425000,
+      "total_liabilities": 1245469000,
+      "operating_cash_flow": 1098366000,
+      "capital_expenditure": 132472000,
+      "free_cash_flow": 965894000,
+      "r_and_d_expense": 427609000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3155045000,
+      "gross_profit": 1867151000,
+      "operating_income": 831939000,
+      "net_income": 715501000,
+      "total_assets": 3501252000,
+      "total_liabilities": 1049958000,
+      "operating_cash_flow": 577923000,
+      "capital_expenditure": 163249000,
+      "free_cash_flow": 414674000,
+      "r_and_d_expense": 440591000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2676298000,
+      "gross_profit": 1536748000,
+      "operating_income": 501068000,
+      "net_income": 448752000,
+      "total_assets": 3486824000,
+      "total_liabilities": 960927000,
+      "operating_cash_flow": 585231000,
+      "capital_expenditure": 159642000,
+      "free_cash_flow": 425589000,
+      "r_and_d_expense": 418089000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2819880000,
+      "gross_profit": 1648927000,
+      "operating_income": 593788000,
+      "net_income": 542372000,
+      "total_assets": 3708714000,
+      "total_liabilities": 889420000,
+      "operating_cash_flow": 672176000,
+      "capital_expenditure": 198095000,
+      "free_cash_flow": 474081000,
+      "r_and_d_expense": 460876000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3190024000,
+      "gross_profit": 1857345000,
+      "operating_income": 650051000,
+      "net_income": 554047000,
+      "total_assets": 4183599000,
+      "total_liabilities": 1387847000,
+      "operating_cash_flow": 674415000,
+      "capital_expenditure": 224009000,
+      "free_cash_flow": 450406000,
+      "r_and_d_expense": 504596000
+    }
+  ]
+}

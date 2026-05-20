@@ -1,0 +1,94 @@
+{
+  "ticker": "INVH",
+  "company": "Invitation Homes",
+  "cik": "0001687229",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001687229.json",
+  "collected_at": "2026-05-20T10:04:22.451617+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001687229.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1996615000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 261425000,
+      "total_assets": 18537846000,
+      "total_liabilities": 8699042000,
+      "operating_cash_flow": 907660000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 2238121000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 383329000,
+      "total_assets": 18536708000,
+      "total_liabilities": 8213077000,
+      "operating_cash_flow": 1023587000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2432278000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 519470000,
+      "total_assets": 19220967000,
+      "total_liabilities": 9030532000,
+      "operating_cash_flow": 1107088000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2618942000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 453917000,
+      "total_assets": 18700951000,
+      "total_liabilities": 8908442000,
+      "operating_cash_flow": 1081805000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2729296000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 587924000,
+      "total_assets": 18680290000,
+      "total_liabilities": 9112398000,
+      "operating_cash_flow": 1206230000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

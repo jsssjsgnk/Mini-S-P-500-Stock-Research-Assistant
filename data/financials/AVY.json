@@ -1,0 +1,94 @@
+{
+  "ticker": "AVY",
+  "company": "Avery Dennison",
+  "cik": "0000008818",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000008818.json",
+  "collected_at": "2026-05-20T10:01:54.760031+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000008818.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 8408300000,
+      "gross_profit": 2312800000,
+      "operating_income": null,
+      "net_income": 740100000,
+      "total_assets": 7971600000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1046800000,
+      "capital_expenditure": 255000000,
+      "free_cash_flow": 791800000,
+      "r_and_d_expense": 136600000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 9039300000,
+      "gross_profit": 2404200000,
+      "operating_income": null,
+      "net_income": 757100000,
+      "total_assets": 7950500000,
+      "total_liabilities": null,
+      "operating_cash_flow": 961000000,
+      "capital_expenditure": 278100000,
+      "free_cash_flow": 682900000,
+      "r_and_d_expense": 136100000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8364300000,
+      "gross_profit": 2277500000,
+      "operating_income": null,
+      "net_income": 503000000,
+      "total_assets": 8209800000,
+      "total_liabilities": null,
+      "operating_cash_flow": 826000000,
+      "capital_expenditure": 265300000,
+      "free_cash_flow": 560700000,
+      "r_and_d_expense": 135800000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8755700000,
+      "gross_profit": 2530700000,
+      "operating_income": null,
+      "net_income": 704900000,
+      "total_assets": 8404200000,
+      "total_liabilities": null,
+      "operating_cash_flow": 938800000,
+      "capital_expenditure": 208800000,
+      "free_cash_flow": 730000000,
+      "r_and_d_expense": 137800000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8855500000,
+      "gross_profit": 2546300000,
+      "operating_income": null,
+      "net_income": 688000000,
+      "total_assets": 8801700000,
+      "total_liabilities": null,
+      "operating_cash_flow": 881400000,
+      "capital_expenditure": 169000000,
+      "free_cash_flow": 712400000,
+      "r_and_d_expense": 136600000
+    }
+  ]
+}

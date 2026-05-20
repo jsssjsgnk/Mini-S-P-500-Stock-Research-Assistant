@@ -1,0 +1,94 @@
+{
+  "ticker": "LDOS",
+  "company": "Leidos",
+  "cik": "0001336920",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001336920.json",
+  "collected_at": "2026-05-20T10:04:40.903818+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001336920.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 13617000000,
+      "gross_profit": null,
+      "operating_income": 1152000000,
+      "net_income": 753000000,
+      "total_assets": 13261000000,
+      "total_liabilities": 8917000000,
+      "operating_cash_flow": 1031000000,
+      "capital_expenditure": 104000000,
+      "free_cash_flow": 927000000,
+      "r_and_d_expense": 109000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 14287000000,
+      "gross_profit": null,
+      "operating_income": 1088000000,
+      "net_income": 685000000,
+      "total_assets": 13071000000,
+      "total_liabilities": 8718000000,
+      "operating_cash_flow": 986000000,
+      "capital_expenditure": 129000000,
+      "free_cash_flow": 857000000,
+      "r_and_d_expense": 116000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 15339000000,
+      "gross_profit": null,
+      "operating_income": 621000000,
+      "net_income": 199000000,
+      "total_assets": 12695000000,
+      "total_liabilities": 8437000000,
+      "operating_cash_flow": 1165000000,
+      "capital_expenditure": 207000000,
+      "free_cash_flow": 958000000,
+      "r_and_d_expense": 128000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 16576000000,
+      "gross_profit": null,
+      "operating_income": 1827000000,
+      "net_income": 1254000000,
+      "total_assets": 13104000000,
+      "total_liabilities": 8644000000,
+      "operating_cash_flow": 1392000000,
+      "capital_expenditure": 149000000,
+      "free_cash_flow": 1243000000,
+      "r_and_d_expense": 150000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17107000000,
+      "gross_profit": null,
+      "operating_income": 2109000000,
+      "net_income": 1448000000,
+      "total_assets": 13493000000,
+      "total_liabilities": 8531000000,
+      "operating_cash_flow": 1750000000,
+      "capital_expenditure": 125000000,
+      "free_cash_flow": 1625000000,
+      "r_and_d_expense": 187000000
+    }
+  ]
+}

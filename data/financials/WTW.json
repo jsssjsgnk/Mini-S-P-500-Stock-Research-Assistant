@@ -1,0 +1,94 @@
+{
+  "ticker": "WTW",
+  "company": "Willis Towers Watson",
+  "cik": "0001140536",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001140536.json",
+  "collected_at": "2026-05-20T10:07:13.329577+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001140536.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2019,
+      "revenue": 8941000000,
+      "gross_profit": null,
+      "operating_income": 687000000,
+      "net_income": 544000000,
+      "total_assets": 35426000000,
+      "total_liabilities": 25057000000,
+      "operating_cash_flow": 1081000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2020,
+      "revenue": 9286000000,
+      "gross_profit": null,
+      "operating_income": 1183000000,
+      "net_income": 996000000,
+      "total_assets": 38531000000,
+      "total_liabilities": 27599000000,
+      "operating_cash_flow": 1774000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue": 9304000000,
+      "gross_profit": null,
+      "operating_income": 1365000000,
+      "net_income": 1055000000,
+      "total_assets": 29090000000,
+      "total_liabilities": 19497000000,
+      "operating_cash_flow": 1345000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 9739000000,
+      "gross_profit": null,
+      "operating_income": 627000000,
+      "net_income": -98000000,
+      "total_assets": 27681000000,
+      "total_liabilities": 19664000000,
+      "operating_cash_flow": 1512000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9516000000,
+      "gross_profit": null,
+      "operating_income": 2234000000,
+      "net_income": 1605000000,
+      "total_assets": 29530000000,
+      "total_liabilities": 21478000000,
+      "operating_cash_flow": 1775000000,
+      "capital_expenditure": 229000000,
+      "free_cash_flow": 1546000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "BSX",
+  "company": "Boston Scientific",
+  "cik": "0000885725",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885725.json",
+  "collected_at": "2026-05-20T10:02:06.928770+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885725.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11888000000,
+      "gross_profit": 8177000000,
+      "operating_income": 1199000000,
+      "net_income": 1041000000,
+      "total_assets": 32229000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1870000000,
+      "capital_expenditure": 554000000,
+      "free_cash_flow": 1316000000,
+      "r_and_d_expense": 1204000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12682000000,
+      "gross_profit": 8727000000,
+      "operating_income": 1649000000,
+      "net_income": 698000000,
+      "total_assets": 32469000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1526000000,
+      "capital_expenditure": 588000000,
+      "free_cash_flow": 938000000,
+      "r_and_d_expense": 1323000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 14240000000,
+      "gross_profit": 9896000000,
+      "operating_income": 2343000000,
+      "net_income": 1592000000,
+      "total_assets": 35136000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2503000000,
+      "capital_expenditure": 711000000,
+      "free_cash_flow": 1792000000,
+      "r_and_d_expense": 1414000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 16747000000,
+      "gross_profit": 11490000000,
+      "operating_income": 2603000000,
+      "net_income": 1846000000,
+      "total_assets": 39395000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3435000000,
+      "capital_expenditure": 790000000,
+      "free_cash_flow": 2645000000,
+      "r_and_d_expense": 1615000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 20074000000,
+      "gross_profit": 13854000000,
+      "operating_income": 3613000000,
+      "net_income": 2892000000,
+      "total_assets": 43673000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4534000000,
+      "capital_expenditure": 876000000,
+      "free_cash_flow": 3658000000,
+      "r_and_d_expense": 2052000000
+    }
+  ]
+}

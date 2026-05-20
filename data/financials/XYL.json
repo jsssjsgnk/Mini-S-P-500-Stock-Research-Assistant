@@ -1,0 +1,94 @@
+{
+  "ticker": "XYL",
+  "company": "Xylem Inc.",
+  "cik": "0001524472",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001524472.json",
+  "collected_at": "2026-05-20T10:07:16.121849+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001524472.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5195000000,
+      "gross_profit": 1975000000,
+      "operating_income": 585000000,
+      "net_income": 427000000,
+      "total_assets": 8276000000,
+      "total_liabilities": 5050000000,
+      "operating_cash_flow": 538000000,
+      "capital_expenditure": 208000000,
+      "free_cash_flow": 330000000,
+      "r_and_d_expense": 204000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5522000000,
+      "gross_profit": 2084000000,
+      "operating_income": 622000000,
+      "net_income": 355000000,
+      "total_assets": 7952000000,
+      "total_liabilities": 4449000000,
+      "operating_cash_flow": 596000000,
+      "capital_expenditure": 208000000,
+      "free_cash_flow": 388000000,
+      "r_and_d_expense": 206000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7364000000,
+      "gross_profit": 2717000000,
+      "operating_income": 652000000,
+      "net_income": 609000000,
+      "total_assets": 16112000000,
+      "total_liabilities": 5936000000,
+      "operating_cash_flow": 837000000,
+      "capital_expenditure": 271000000,
+      "free_cash_flow": 566000000,
+      "r_and_d_expense": 232000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8562000000,
+      "gross_profit": 3212000000,
+      "operating_income": 1009000000,
+      "net_income": 890000000,
+      "total_assets": 16493000000,
+      "total_liabilities": 5611000000,
+      "operating_cash_flow": 1263000000,
+      "capital_expenditure": 321000000,
+      "free_cash_flow": 942000000,
+      "r_and_d_expense": 230000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9035000000,
+      "gross_profit": 3475000000,
+      "operating_income": 1223000000,
+      "net_income": 957000000,
+      "total_assets": 17634000000,
+      "total_liabilities": 5885000000,
+      "operating_cash_flow": 1241000000,
+      "capital_expenditure": 331000000,
+      "free_cash_flow": 910000000,
+      "r_and_d_expense": 226000000
+    }
+  ]
+}

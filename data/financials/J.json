@@ -1,0 +1,94 @@
+{
+  "ticker": "J",
+  "company": "Jacobs Solutions",
+  "cik": "0000052988",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000052988.json",
+  "collected_at": "2026-05-20T10:04:26.317361+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000052988.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": 3043772000,
+      "operating_income": 688089000,
+      "net_income": 477030000,
+      "total_assets": 14632609000,
+      "total_liabilities": null,
+      "operating_cash_flow": 726276000,
+      "capital_expenditure": 92814000,
+      "free_cash_flow": 633462000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": 3327040000,
+      "operating_income": 917850000,
+      "net_income": 644039000,
+      "total_assets": 14660419000,
+      "total_liabilities": null,
+      "operating_cash_flow": 474709000,
+      "capital_expenditure": 127615000,
+      "free_cash_flow": 347094000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": 3473315000,
+      "operating_income": 1075237000,
+      "net_income": 665777000,
+      "total_assets": 14617109000,
+      "total_liabilities": null,
+      "operating_cash_flow": 974763000,
+      "capital_expenditure": 137486000,
+      "free_cash_flow": 837277000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": 2832756000,
+      "operating_income": 196205000,
+      "net_income": 325437000,
+      "total_assets": 11759005000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1054673000,
+      "capital_expenditure": 121114000,
+      "free_cash_flow": 933559000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": 2984934000,
+      "operating_income": 863634000,
+      "net_income": 289336000,
+      "total_assets": 11252535000,
+      "total_liabilities": null,
+      "operating_cash_flow": 686704000,
+      "capital_expenditure": 79232000,
+      "free_cash_flow": 607472000,
+      "r_and_d_expense": null
+    }
+  ]
+}

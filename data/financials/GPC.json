@@ -1,0 +1,94 @@
+{
+  "ticker": "GPC",
+  "company": "Genuine Parts Company",
+  "cik": "0000040987",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040987.json",
+  "collected_at": "2026-05-20T10:03:54.546166+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040987.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4803209000,
+      "gross_profit": 1693449000,
+      "operating_income": null,
+      "net_income": 255999000,
+      "total_assets": 14352102000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 266136000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 22095973000,
+      "gross_profit": 7740104000,
+      "operating_income": null,
+      "net_income": 1182701000,
+      "total_assets": 16495379000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 339632000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 23090610000,
+      "gross_profit": 8290672000,
+      "operating_income": null,
+      "net_income": 1316524000,
+      "total_assets": 17968454000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1435610000,
+      "capital_expenditure": 512675000,
+      "free_cash_flow": 922935000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 23486569000,
+      "gross_profit": 8523615000,
+      "operating_income": null,
+      "net_income": 904076000,
+      "total_assets": 19282705000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1251251000,
+      "capital_expenditure": 567339000,
+      "free_cash_flow": 683912000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 24300141000,
+      "gross_profit": 8940698000,
+      "operating_income": null,
+      "net_income": 65945000,
+      "total_assets": 20795540000,
+      "total_liabilities": null,
+      "operating_cash_flow": 890762000,
+      "capital_expenditure": 469838000,
+      "free_cash_flow": 420924000,
+      "r_and_d_expense": null
+    }
+  ]
+}

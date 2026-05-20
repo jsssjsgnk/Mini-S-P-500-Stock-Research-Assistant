@@ -1,0 +1,94 @@
+{
+  "ticker": "MTD",
+  "company": "Mettler Toledo",
+  "cik": "0001037646",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037646.json",
+  "collected_at": "2026-05-20T10:05:03.195085+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037646.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3717930000,
+      "gross_profit": 2171553000,
+      "operating_income": null,
+      "net_income": 768985000,
+      "total_assets": 3326798000,
+      "total_liabilities": 3155377000,
+      "operating_cash_flow": 908825000,
+      "capital_expenditure": 107580000,
+      "free_cash_flow": 801245000,
+      "r_and_d_expense": 169766000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3919709000,
+      "gross_profit": 2308042000,
+      "operating_income": null,
+      "net_income": 872502000,
+      "total_assets": 3492395000,
+      "total_liabilities": 3467602000,
+      "operating_cash_flow": 859067000,
+      "capital_expenditure": 121241000,
+      "free_cash_flow": 737826000,
+      "r_and_d_expense": 177122000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3788309000,
+      "gross_profit": 2241286000,
+      "operating_income": null,
+      "net_income": 788778000,
+      "total_assets": 3355555000,
+      "total_liabilities": 3505493000,
+      "operating_cash_flow": 965874000,
+      "capital_expenditure": 105323000,
+      "free_cash_flow": 860551000,
+      "r_and_d_expense": 185284000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3872361000,
+      "gross_profit": 2325583000,
+      "operating_income": null,
+      "net_income": 863140000,
+      "total_assets": 3239999000,
+      "total_liabilities": 3366889000,
+      "operating_cash_flow": 968346000,
+      "capital_expenditure": 103898000,
+      "free_cash_flow": 864448000,
+      "r_and_d_expense": 189357000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4026399000,
+      "gross_profit": 2390646000,
+      "operating_income": null,
+      "net_income": 869193000,
+      "total_assets": 3712646000,
+      "total_liabilities": 3736282000,
+      "operating_cash_flow": 955772000,
+      "capital_expenditure": 107124000,
+      "free_cash_flow": 848648000,
+      "r_and_d_expense": 199373000
+    }
+  ]
+}

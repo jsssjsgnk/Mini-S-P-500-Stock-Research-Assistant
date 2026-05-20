@@ -1,0 +1,41 @@
+{
+  "ticker": "CNC",
+  "safe_ticker": "CNC",
+  "company": "Centene Corporation",
+  "cik": "0001071739",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-17",
+  "report_date": "2025-12-31",
+  "accession": "0001071739-26-000049",
+  "primary_document": "cnc-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173926000049/cnc-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/CNC/filing.html",
+  "text_path": "data/filings_10k/CNC/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/CNC/sections/item_1_business.txt",
+      "characters": 81553
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/CNC/sections/item_1a_risk_factors.txt",
+      "characters": 107070
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/CNC/sections/item_7_mda.txt",
+      "characters": 298593
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:23:33.913693+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

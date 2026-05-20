@@ -1,0 +1,94 @@
+{
+  "ticker": "CPB",
+  "company": "Campbell's Company (The)",
+  "cik": "0000016732",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000016732.json",
+  "collected_at": "2026-05-20T10:02:14.506051+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000016732.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 8476000000,
+      "gross_profit": null,
+      "operating_income": 1545000000,
+      "net_income": 1002000000,
+      "total_assets": 11734000000,
+      "total_liabilities": 8580000000,
+      "operating_cash_flow": 1035000000,
+      "capital_expenditure": 275000000,
+      "free_cash_flow": 760000000,
+      "r_and_d_expense": 84000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8562000000,
+      "gross_profit": null,
+      "operating_income": 1163000000,
+      "net_income": 757000000,
+      "total_assets": 11892000000,
+      "total_liabilities": 8559000000,
+      "operating_cash_flow": 1181000000,
+      "capital_expenditure": 242000000,
+      "free_cash_flow": 939000000,
+      "r_and_d_expense": 87000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9357000000,
+      "gross_profit": null,
+      "operating_income": 1312000000,
+      "net_income": 858000000,
+      "total_assets": 12058000000,
+      "total_liabilities": 8395000000,
+      "operating_cash_flow": 1143000000,
+      "capital_expenditure": 370000000,
+      "free_cash_flow": 773000000,
+      "r_and_d_expense": 92000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 9636000000,
+      "gross_profit": null,
+      "operating_income": 1000000000,
+      "net_income": 567000000,
+      "total_assets": 15235000000,
+      "total_liabilities": 11439000000,
+      "operating_cash_flow": 1185000000,
+      "capital_expenditure": 517000000,
+      "free_cash_flow": 668000000,
+      "r_and_d_expense": 102000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 10253000000,
+      "gross_profit": null,
+      "operating_income": 1124000000,
+      "net_income": 602000000,
+      "total_assets": 14896000000,
+      "total_liabilities": 10992000000,
+      "operating_cash_flow": 1131000000,
+      "capital_expenditure": 426000000,
+      "free_cash_flow": 705000000,
+      "r_and_d_expense": 100000000
+    }
+  ]
+}

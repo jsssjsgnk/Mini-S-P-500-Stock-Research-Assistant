@@ -1,0 +1,94 @@
+{
+  "ticker": "SLB",
+  "company": "Schlumberger",
+  "cik": "0000087347",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000087347.json",
+  "collected_at": "2026-05-20T10:06:13.368882+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000087347.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 22929000000,
+      "gross_profit": null,
+      "operating_income": 3365000000,
+      "net_income": 1881000000,
+      "total_assets": 41511000000,
+      "total_liabilities": 26225000000,
+      "operating_cash_flow": 4651000000,
+      "capital_expenditure": 1141000000,
+      "free_cash_flow": 3510000000,
+      "r_and_d_expense": 554000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 28091000000,
+      "gross_profit": null,
+      "operating_income": 5011000000,
+      "net_income": 3441000000,
+      "total_assets": 43135000000,
+      "total_liabilities": 25146000000,
+      "operating_cash_flow": 3720000000,
+      "capital_expenditure": 1618000000,
+      "free_cash_flow": 2102000000,
+      "r_and_d_expense": 634000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 33135000000,
+      "gross_profit": null,
+      "operating_income": 6523000000,
+      "net_income": 4203000000,
+      "total_assets": 47957000000,
+      "total_liabilities": 26598000000,
+      "operating_cash_flow": 6637000000,
+      "capital_expenditure": 1939000000,
+      "free_cash_flow": 4698000000,
+      "r_and_d_expense": 711000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 36289000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4461000000,
+      "total_assets": 48935000000,
+      "total_liabilities": 26585000000,
+      "operating_cash_flow": 6602000000,
+      "capital_expenditure": 1931000000,
+      "free_cash_flow": 4671000000,
+      "r_and_d_expense": 749000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 35708000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3374000000,
+      "total_assets": 54868000000,
+      "total_liabilities": 27577000000,
+      "operating_cash_flow": 6489000000,
+      "capital_expenditure": 1694000000,
+      "free_cash_flow": 4795000000,
+      "r_and_d_expense": 709000000
+    }
+  ]
+}

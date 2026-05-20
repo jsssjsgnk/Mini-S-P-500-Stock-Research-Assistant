@@ -1,0 +1,94 @@
+{
+  "ticker": "TYL",
+  "company": "Tyler Technologies",
+  "cik": "0000860731",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000860731.json",
+  "collected_at": "2026-05-20T10:06:43.652588+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000860731.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1592287000,
+      "gross_profit": 709644000,
+      "operating_income": 180735000,
+      "net_income": 161458000,
+      "total_assets": 4732161000,
+      "total_liabilities": 2408129000,
+      "operating_cash_flow": 371753000,
+      "capital_expenditure": 33919000,
+      "free_cash_flow": 337834000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1850204000,
+      "gross_profit": 783863000,
+      "operating_income": 214249000,
+      "net_income": 164240000,
+      "total_assets": 4687417000,
+      "total_liabilities": 2063028000,
+      "operating_cash_flow": 381455000,
+      "capital_expenditure": 22529000,
+      "free_cash_flow": 358926000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1951751000,
+      "gross_profit": 861099000,
+      "operating_income": 218537000,
+      "net_income": 165919000,
+      "total_assets": 4676663000,
+      "total_liabilities": 1738668000,
+      "operating_cash_flow": 380440000,
+      "capital_expenditure": 20519000,
+      "free_cash_flow": 359921000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2137803000,
+      "gross_profit": 935761000,
+      "operating_income": 299526000,
+      "net_income": 263026000,
+      "total_assets": 5180015000,
+      "total_liabilities": 1791593000,
+      "operating_cash_flow": 624633000,
+      "capital_expenditure": 20535000,
+      "free_cash_flow": 604098000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2332340000,
+      "gross_profit": 1083700000,
+      "operating_income": 357676000,
+      "net_income": 315603000,
+      "total_assets": 5638908000,
+      "total_liabilities": 1936119000,
+      "operating_cash_flow": 653543000,
+      "capital_expenditure": 16015000,
+      "free_cash_flow": 637528000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "PPL",
+  "company": "PPL Corporation",
+  "cik": "0000922224",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000922224.json",
+  "collected_at": "2026-05-20T10:05:46.773205+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000922224.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2021,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2017,
+      "revenue": 1926000000,
+      "gross_profit": null,
+      "operating_income": 793000000,
+      "net_income": 78000000,
+      "total_assets": 41479000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2461000000,
+      "capital_expenditure": 3133000000,
+      "free_cash_flow": -672000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2018,
+      "revenue": 7779000000,
+      "gross_profit": null,
+      "operating_income": 657000000,
+      "net_income": 415000000,
+      "total_assets": 43396000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2821000000,
+      "capital_expenditure": 3238000000,
+      "free_cash_flow": -417000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2019,
+      "revenue": 7556000000,
+      "gross_profit": null,
+      "operating_income": 2803000000,
+      "net_income": 1469000000,
+      "total_assets": 48116000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2746000000,
+      "capital_expenditure": 3249000000,
+      "free_cash_flow": -503000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue": 8444000000,
+      "gross_profit": null,
+      "operating_income": 1740000000,
+      "net_income": 888000000,
+      "total_assets": 41069000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2340000000,
+      "capital_expenditure": 2805000000,
+      "free_cash_flow": -465000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9170000000,
+      "gross_profit": null,
+      "operating_income": 2129000000,
+      "net_income": 1181000000,
+      "total_assets": 45244000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2629000000,
+      "capital_expenditure": 4030000000,
+      "free_cash_flow": -1401000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

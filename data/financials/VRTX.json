@@ -1,0 +1,94 @@
+{
+  "ticker": "VRTX",
+  "company": "Vertex Pharmaceuticals",
+  "cik": "0000875320",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000875320.json",
+  "collected_at": "2026-05-20T10:06:57.703395+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000875320.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7574400000,
+      "gross_profit": null,
+      "operating_income": 2782100000,
+      "net_income": 2342100000,
+      "total_assets": 13432500000,
+      "total_liabilities": 3332500000,
+      "operating_cash_flow": 2643500000,
+      "capital_expenditure": 235000000,
+      "free_cash_flow": 2408500000,
+      "r_and_d_expense": 3051100000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8930700000,
+      "gross_profit": null,
+      "operating_income": 4307400000,
+      "net_income": 3322000000,
+      "total_assets": 18150900000,
+      "total_liabilities": 4238200000,
+      "operating_cash_flow": 4129900000,
+      "capital_expenditure": 204700000,
+      "free_cash_flow": 3925200000,
+      "r_and_d_expense": 2540300000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9869200000,
+      "gross_profit": null,
+      "operating_income": 3832000000,
+      "net_income": 3619600000,
+      "total_assets": 22730200000,
+      "total_liabilities": 5149800000,
+      "operating_cash_flow": 3537300000,
+      "capital_expenditure": 200400000,
+      "free_cash_flow": 3336900000,
+      "r_and_d_expense": 3162900000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11020100000,
+      "gross_profit": null,
+      "operating_income": -232900000,
+      "net_income": -535600000,
+      "total_assets": 22533200000,
+      "total_liabilities": 6123600000,
+      "operating_cash_flow": -492600000,
+      "capital_expenditure": 297700000,
+      "free_cash_flow": -790300000,
+      "r_and_d_expense": 3630300000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12001300000,
+      "gross_profit": null,
+      "operating_income": 4173300000,
+      "net_income": 3953200000,
+      "total_assets": 25643000000,
+      "total_liabilities": 6977200000,
+      "operating_cash_flow": 3631400000,
+      "capital_expenditure": 437600000,
+      "free_cash_flow": 3193800000,
+      "r_and_d_expense": 3909500000
+    }
+  ]
+}

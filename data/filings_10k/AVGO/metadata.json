@@ -1,0 +1,41 @@
+{
+  "ticker": "AVGO",
+  "safe_ticker": "AVGO",
+  "company": "Broadcom",
+  "cik": "0001730168",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-12-18",
+  "report_date": "2025-11-02",
+  "accession": "0001730168-25-000121",
+  "primary_document": "avgo-20251102.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/AVGO/filing.html",
+  "text_path": "data/filings_10k/AVGO/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/AVGO/sections/item_1_business.txt",
+      "characters": 41136
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/AVGO/sections/item_1a_risk_factors.txt",
+      "characters": 154991
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/AVGO/sections/item_7_mda.txt",
+      "characters": 193448
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:23:09.068384+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

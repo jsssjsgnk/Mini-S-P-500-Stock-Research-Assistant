@@ -1,0 +1,41 @@
+{
+  "ticker": "DPZ",
+  "safe_ticker": "DPZ",
+  "company": "Domino's",
+  "cik": "0001286681",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-23",
+  "report_date": "2025-12-28",
+  "accession": "0001193125-26-062321",
+  "primary_document": "dpz-20251228.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/DPZ/filing.html",
+  "text_path": "data/filings_10k/DPZ/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/DPZ/sections/item_1_business.txt",
+      "characters": 171256
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/DPZ/sections/item_1a_risk_factors.txt",
+      "characters": 131634
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/DPZ/sections/item_7_mda.txt",
+      "characters": 147939
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:24:44.290645+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

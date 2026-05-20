@@ -1,0 +1,94 @@
+{
+  "ticker": "EXPD",
+  "company": "Expeditors International",
+  "cik": "0000746515",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000746515.json",
+  "collected_at": "2026-05-20T10:03:33.008651+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000746515.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16523517000,
+      "gross_profit": null,
+      "operating_income": 1909326000,
+      "net_income": 1415492000,
+      "total_assets": 7609929000,
+      "total_liabilities": null,
+      "operating_cash_flow": 868494000,
+      "capital_expenditure": 36247000,
+      "free_cash_flow": 832247000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17071284000,
+      "gross_profit": null,
+      "operating_income": 1824371000,
+      "net_income": 1357399000,
+      "total_assets": 5590434000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2129675000,
+      "capital_expenditure": 86824000,
+      "free_cash_flow": 2042851000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9300110000,
+      "gross_profit": null,
+      "operating_income": 939933000,
+      "net_income": 752883000,
+      "total_assets": 4523809000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1053191000,
+      "capital_expenditure": 39314000,
+      "free_cash_flow": 1013877000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 10600515000,
+      "gross_profit": null,
+      "operating_income": 1041323000,
+      "net_income": 810073000,
+      "total_assets": 4754458000,
+      "total_liabilities": null,
+      "operating_cash_flow": 723361000,
+      "capital_expenditure": 40466000,
+      "free_cash_flow": 682895000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 11069009000,
+      "gross_profit": null,
+      "operating_income": 1052546000,
+      "net_income": 810332000,
+      "total_assets": 4893638000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1006501000,
+      "capital_expenditure": 53101000,
+      "free_cash_flow": 953400000,
+      "r_and_d_expense": null
+    }
+  ]
+}

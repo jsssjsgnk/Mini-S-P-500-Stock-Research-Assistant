@@ -1,0 +1,94 @@
+{
+  "ticker": "BALL",
+  "company": "Ball Corporation",
+  "cik": "0000009389",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000009389.json",
+  "collected_at": "2026-05-20T10:01:56.662073+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000009389.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1291000000,
+      "net_income": 878000000,
+      "total_assets": 19714000000,
+      "total_liabilities": 16029000000,
+      "operating_cash_flow": 1760000000,
+      "capital_expenditure": 1726000000,
+      "free_cash_flow": 34000000,
+      "r_and_d_expense": 56000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1214000000,
+      "net_income": 732000000,
+      "total_assets": 19909000000,
+      "total_liabilities": 16382000000,
+      "operating_cash_flow": 301000000,
+      "capital_expenditure": 1651000000,
+      "free_cash_flow": -1350000000,
+      "r_and_d_expense": 55000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1273000000,
+      "net_income": 711000000,
+      "total_assets": 19303000000,
+      "total_liabilities": 15466000000,
+      "operating_cash_flow": 1863000000,
+      "capital_expenditure": 1045000000,
+      "free_cash_flow": 818000000,
+      "r_and_d_expense": 55000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": 480000000,
+      "operating_income": null,
+      "net_income": -30000000,
+      "total_assets": 17628000000,
+      "total_liabilities": 11698000000,
+      "operating_cash_flow": 115000000,
+      "capital_expenditure": 484000000,
+      "free_cash_flow": -369000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 915000000,
+      "total_assets": 19524000000,
+      "total_liabilities": 14103000000,
+      "operating_cash_flow": 1262000000,
+      "capital_expenditure": 474000000,
+      "free_cash_flow": 788000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

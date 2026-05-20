@@ -1,0 +1,94 @@
+{
+  "ticker": "MDLZ",
+  "company": "Mondelez International",
+  "cik": "0001103982",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json",
+  "collected_at": "2026-05-20T10:05:08.144866+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 28720000000,
+      "gross_profit": 11254000000,
+      "operating_income": 4653000000,
+      "net_income": 4300000000,
+      "total_assets": 67092000000,
+      "total_liabilities": 38769000000,
+      "operating_cash_flow": 4141000000,
+      "capital_expenditure": 965000000,
+      "free_cash_flow": 3176000000,
+      "r_and_d_expense": 347000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 31496000000,
+      "gross_profit": 11312000000,
+      "operating_income": 3534000000,
+      "net_income": 2717000000,
+      "total_assets": 71161000000,
+      "total_liabilities": 44241000000,
+      "operating_cash_flow": 3908000000,
+      "capital_expenditure": 906000000,
+      "free_cash_flow": 3002000000,
+      "r_and_d_expense": 346000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 36016000000,
+      "gross_profit": 13764000000,
+      "operating_income": 5502000000,
+      "net_income": 4959000000,
+      "total_assets": 71391000000,
+      "total_liabilities": 43025000000,
+      "operating_cash_flow": 4714000000,
+      "capital_expenditure": 1112000000,
+      "free_cash_flow": 3602000000,
+      "r_and_d_expense": 380000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 36441000000,
+      "gross_profit": 14257000000,
+      "operating_income": 6345000000,
+      "net_income": 4611000000,
+      "total_assets": 68497000000,
+      "total_liabilities": 41539000000,
+      "operating_cash_flow": 4910000000,
+      "capital_expenditure": 1387000000,
+      "free_cash_flow": 3523000000,
+      "r_and_d_expense": 400000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 38537000000,
+      "gross_profit": 10935000000,
+      "operating_income": 3548000000,
+      "net_income": 2451000000,
+      "total_assets": 71487000000,
+      "total_liabilities": 45596000000,
+      "operating_cash_flow": 4514000000,
+      "capital_expenditure": 1279000000,
+      "free_cash_flow": 3235000000,
+      "r_and_d_expense": 400000000
+    }
+  ]
+}

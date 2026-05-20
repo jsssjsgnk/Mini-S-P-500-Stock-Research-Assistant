@@ -1,0 +1,94 @@
+{
+  "ticker": "LNT",
+  "company": "Alliant Energy",
+  "cik": "0000352541",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000352541.json",
+  "collected_at": "2026-05-20T10:01:28.254266+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000352541.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3669000000,
+      "gross_profit": null,
+      "operating_income": 795000000,
+      "net_income": 674000000,
+      "total_assets": 18553000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 582000000,
+      "capital_expenditure": 1169000000,
+      "free_cash_flow": -587000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4205000000,
+      "gross_profit": null,
+      "operating_income": 928000000,
+      "net_income": 686000000,
+      "total_assets": 20163000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 486000000,
+      "capital_expenditure": 1484000000,
+      "free_cash_flow": -998000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4027000000,
+      "gross_profit": null,
+      "operating_income": 943000000,
+      "net_income": 703000000,
+      "total_assets": 21237000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 867000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3981000000,
+      "gross_profit": null,
+      "operating_income": 886000000,
+      "net_income": 690000000,
+      "total_assets": 22714000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1167000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4362000000,
+      "gross_profit": null,
+      "operating_income": 1025000000,
+      "net_income": 810000000,
+      "total_assets": 24991000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1169000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "DVN",
+  "company": "Devon Energy",
+  "cik": "0001090012",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090012.json",
+  "collected_at": "2026-05-20T10:03:03.507334+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090012.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 13750000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2813000000,
+      "total_assets": 21025000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 1989000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 19827000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6015000000,
+      "total_assets": 23721000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 2542000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 15140000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3747000000,
+      "total_assets": 24490000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6544000000,
+      "capital_expenditure": 3883000000,
+      "free_cash_flow": 2661000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15919000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2891000000,
+      "total_assets": 30489000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6600000000,
+      "capital_expenditure": 3645000000,
+      "free_cash_flow": 2955000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 16786000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2642000000,
+      "total_assets": 31599000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6711000000,
+      "capital_expenditure": 3592000000,
+      "free_cash_flow": 3119000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

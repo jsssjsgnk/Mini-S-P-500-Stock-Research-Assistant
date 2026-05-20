@@ -1,0 +1,94 @@
+{
+  "ticker": "STE",
+  "company": "Steris",
+  "cik": "0001757898",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001757898.json",
+  "collected_at": "2026-05-20T10:06:24.516746+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001757898.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 873531000,
+      "gross_profit": 379818000,
+      "operating_income": 548368000,
+      "net_income": 87443000,
+      "total_assets": 6574471000,
+      "total_liabilities": 2683003000,
+      "operating_cash_flow": 689640000,
+      "capital_expenditure": 239262000,
+      "free_cash_flow": 450378000,
+      "r_and_d_expense": 66326000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1210686000,
+      "gross_profit": 571622000,
+      "operating_income": 425618000,
+      "net_income": 52261000,
+      "total_assets": 11423594000,
+      "total_liabilities": 4878957000,
+      "operating_cash_flow": 684811000,
+      "capital_expenditure": 287563000,
+      "free_cash_flow": 397248000,
+      "r_and_d_expense": 87944000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4957839000,
+      "gross_profit": 2159692000,
+      "operating_income": 268185000,
+      "net_income": 107030000,
+      "total_assets": 10821839000,
+      "total_liabilities": 4734667000,
+      "operating_cash_flow": 756947000,
+      "capital_expenditure": 361969000,
+      "free_cash_flow": 394978000,
+      "r_and_d_expense": 101581000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1419387000,
+      "gross_profit": 582902000,
+      "operating_income": 836118000,
+      "net_income": -1377000,
+      "total_assets": 11063697000,
+      "total_liabilities": 4748351000,
+      "operating_cash_flow": 973274000,
+      "capital_expenditure": 360326000,
+      "free_cash_flow": 612948000,
+      "r_and_d_expense": 103679000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5459515000,
+      "gross_profit": 2402764000,
+      "operating_income": 866641000,
+      "net_income": 614641000,
+      "total_assets": 10146811000,
+      "total_liabilities": 3531054000,
+      "operating_cash_flow": 1148087000,
+      "capital_expenditure": 370091000,
+      "free_cash_flow": 777996000,
+      "r_and_d_expense": 107648000
+    }
+  ]
+}

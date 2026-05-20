@@ -1,0 +1,94 @@
+{
+  "ticker": "ROST",
+  "company": "Ross Stores",
+  "cik": "0000745732",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json",
+  "collected_at": "2026-05-20T10:06:09.576305+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 18916244000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1722589000,
+      "total_assets": 13640256000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1738849000,
+      "capital_expenditure": 557840000,
+      "free_cash_flow": 1181009000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 18695829000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1512041000,
+      "total_assets": 13416463000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1689373000,
+      "capital_expenditure": 654070000,
+      "free_cash_flow": 1035303000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 20376941000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1874520000,
+      "total_assets": 14300109000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2514490000,
+      "capital_expenditure": 762812000,
+      "free_cash_flow": 1751678000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 21129219000,
+      "gross_profit": null,
+      "operating_income": 2585586000,
+      "net_income": 2090730000,
+      "total_assets": 14905332000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2356988000,
+      "capital_expenditure": 720104000,
+      "free_cash_flow": 1636884000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 22750559000,
+      "gross_profit": null,
+      "operating_income": 2707357000,
+      "net_income": 2145044000,
+      "total_assets": 15548737000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3026883000,
+      "capital_expenditure": 819275000,
+      "free_cash_flow": 2207608000,
+      "r_and_d_expense": null
+    }
+  ]
+}

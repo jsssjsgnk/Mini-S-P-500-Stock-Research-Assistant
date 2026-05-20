@@ -1,0 +1,94 @@
+{
+  "ticker": "MSFT",
+  "company": "Microsoft",
+  "cik": "0000789019",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+  "collected_at": "2026-05-20T10:05:05.895810+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 168088000000,
+      "gross_profit": 115856000000,
+      "operating_income": 69916000000,
+      "net_income": 61271000000,
+      "total_assets": 333779000000,
+      "total_liabilities": 191791000000,
+      "operating_cash_flow": 76740000000,
+      "capital_expenditure": 20622000000,
+      "free_cash_flow": 56118000000,
+      "r_and_d_expense": 20716000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 198270000000,
+      "gross_profit": 135620000000,
+      "operating_income": 83383000000,
+      "net_income": 72738000000,
+      "total_assets": 364840000000,
+      "total_liabilities": 198298000000,
+      "operating_cash_flow": 89035000000,
+      "capital_expenditure": 23886000000,
+      "free_cash_flow": 65149000000,
+      "r_and_d_expense": 24512000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 211915000000,
+      "gross_profit": 146052000000,
+      "operating_income": 88523000000,
+      "net_income": 72361000000,
+      "total_assets": 411976000000,
+      "total_liabilities": 205753000000,
+      "operating_cash_flow": 87582000000,
+      "capital_expenditure": 28107000000,
+      "free_cash_flow": 59475000000,
+      "r_and_d_expense": 27195000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 245122000000,
+      "gross_profit": 171008000000,
+      "operating_income": 109433000000,
+      "net_income": 88136000000,
+      "total_assets": 512163000000,
+      "total_liabilities": 243686000000,
+      "operating_cash_flow": 118548000000,
+      "capital_expenditure": 44477000000,
+      "free_cash_flow": 74071000000,
+      "r_and_d_expense": 29510000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 281724000000,
+      "gross_profit": 193893000000,
+      "operating_income": 128528000000,
+      "net_income": 101832000000,
+      "total_assets": 619003000000,
+      "total_liabilities": 275524000000,
+      "operating_cash_flow": 136162000000,
+      "capital_expenditure": 64551000000,
+      "free_cash_flow": 71611000000,
+      "r_and_d_expense": 32488000000
+    }
+  ]
+}

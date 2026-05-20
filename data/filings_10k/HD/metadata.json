@@ -1,0 +1,41 @@
+{
+  "ticker": "HD",
+  "safe_ticker": "HD",
+  "company": "Home Depot (The)",
+  "cik": "0000354950",
+  "form": "10-K",
+  "filing_year": 2026,
+  "filing_date": "2026-03-18",
+  "report_date": "2026-02-01",
+  "accession": "0001628280-26-019436",
+  "primary_document": "hd-20260201.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/HD/filing.html",
+  "text_path": "data/filings_10k/HD/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/HD/sections/item_1_business.txt",
+      "characters": 42476
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/HD/sections/item_1a_risk_factors.txt",
+      "characters": 118437
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/HD/sections/item_7_mda.txt",
+      "characters": 162312
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:26:22.681028+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

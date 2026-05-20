@@ -1,0 +1,94 @@
+{
+  "ticker": "DASH",
+  "company": "DoorDash",
+  "cik": "0001792789",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792789.json",
+  "collected_at": "2026-05-20T10:03:09.190763+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792789.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4888000000,
+      "gross_profit": null,
+      "operating_income": -452000000,
+      "net_income": -468000000,
+      "total_assets": 6809000000,
+      "total_liabilities": 2142000000,
+      "operating_cash_flow": 692000000,
+      "capital_expenditure": 129000000,
+      "free_cash_flow": 563000000,
+      "r_and_d_expense": 430000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6583000000,
+      "gross_profit": null,
+      "operating_income": -1124000000,
+      "net_income": -1365000000,
+      "total_assets": 9789000000,
+      "total_liabilities": 3021000000,
+      "operating_cash_flow": 367000000,
+      "capital_expenditure": 176000000,
+      "free_cash_flow": 191000000,
+      "r_and_d_expense": 829000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8635000000,
+      "gross_profit": null,
+      "operating_income": -579000000,
+      "net_income": -558000000,
+      "total_assets": 10839000000,
+      "total_liabilities": 4026000000,
+      "operating_cash_flow": 1673000000,
+      "capital_expenditure": 123000000,
+      "free_cash_flow": 1550000000,
+      "r_and_d_expense": 1003000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 10722000000,
+      "gross_profit": null,
+      "operating_income": -38000000,
+      "net_income": 123000000,
+      "total_assets": 12845000000,
+      "total_liabilities": 5035000000,
+      "operating_cash_flow": 2132000000,
+      "capital_expenditure": 104000000,
+      "free_cash_flow": 2028000000,
+      "r_and_d_expense": 1168000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 13717000000,
+      "gross_profit": null,
+      "operating_income": 723000000,
+      "net_income": 935000000,
+      "total_assets": 19659000000,
+      "total_liabilities": 9613000000,
+      "operating_cash_flow": 2431000000,
+      "capital_expenditure": 257000000,
+      "free_cash_flow": 2174000000,
+      "r_and_d_expense": 1431000000
+    }
+  ]
+}

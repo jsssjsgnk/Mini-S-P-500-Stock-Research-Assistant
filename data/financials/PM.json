@@ -1,0 +1,94 @@
+{
+  "ticker": "PM",
+  "company": "Philip Morris International",
+  "cik": "0001413329",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001413329.json",
+  "collected_at": "2026-05-20T10:05:41.992724+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001413329.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 31405000000,
+      "gross_profit": 21375000000,
+      "operating_income": 12975000000,
+      "net_income": 9109000000,
+      "total_assets": 41290000000,
+      "total_liabilities": 49498000000,
+      "operating_cash_flow": 11967000000,
+      "capital_expenditure": 748000000,
+      "free_cash_flow": 11219000000,
+      "r_and_d_expense": 617000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 31762000000,
+      "gross_profit": 20360000000,
+      "operating_income": 12246000000,
+      "net_income": 9048000000,
+      "total_assets": 61681000000,
+      "total_liabilities": 67992000000,
+      "operating_cash_flow": 10803000000,
+      "capital_expenditure": 1077000000,
+      "free_cash_flow": 9726000000,
+      "r_and_d_expense": 642000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 35174000000,
+      "gross_profit": 22281000000,
+      "operating_income": 11556000000,
+      "net_income": 7813000000,
+      "total_assets": 65304000000,
+      "total_liabilities": 74750000000,
+      "operating_cash_flow": 9204000000,
+      "capital_expenditure": 1321000000,
+      "free_cash_flow": 7883000000,
+      "r_and_d_expense": 709000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 37878000000,
+      "gross_profit": 24549000000,
+      "operating_income": 13402000000,
+      "net_income": 7057000000,
+      "total_assets": 61784000000,
+      "total_liabilities": 71654000000,
+      "operating_cash_flow": 12217000000,
+      "capital_expenditure": 1444000000,
+      "free_cash_flow": 10773000000,
+      "r_and_d_expense": 759000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 40648000000,
+      "gross_profit": 27282000000,
+      "operating_income": 14892000000,
+      "net_income": 11348000000,
+      "total_assets": 69185000000,
+      "total_liabilities": 77213000000,
+      "operating_cash_flow": 12233000000,
+      "capital_expenditure": 1569000000,
+      "free_cash_flow": 10664000000,
+      "r_and_d_expense": 756000000
+    }
+  ]
+}

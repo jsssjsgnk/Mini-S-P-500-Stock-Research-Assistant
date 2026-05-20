@@ -1,0 +1,94 @@
+{
+  "ticker": "CTAS",
+  "company": "Cintas",
+  "cik": "0000723254",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json",
+  "collected_at": "2026-05-20T10:02:32.286035+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7116340000,
+      "gross_profit": 3314651000,
+      "operating_income": 1385492000,
+      "net_income": 1110968000,
+      "total_assets": 8236823000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1360740000,
+      "capital_expenditure": 143470000,
+      "free_cash_flow": 1217270000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 7854459000,
+      "gross_profit": 3632246000,
+      "operating_income": 1587370000,
+      "net_income": 1235757000,
+      "total_assets": 8147256000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1537625000,
+      "capital_expenditure": 240672000,
+      "free_cash_flow": 1296953000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8815769000,
+      "gross_profit": 4173368000,
+      "operating_income": 1802664000,
+      "net_income": 1348010000,
+      "total_assets": 8546356000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1597814000,
+      "capital_expenditure": 331109000,
+      "free_cash_flow": 1266705000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 9596615000,
+      "gross_profit": 4686416000,
+      "operating_income": 2068633000,
+      "net_income": 1571592000,
+      "total_assets": 9168817000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2079781000,
+      "capital_expenditure": 409469000,
+      "free_cash_flow": 1670312000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 10340181000,
+      "gross_profit": 5174164000,
+      "operating_income": 2359726000,
+      "net_income": 1812281000,
+      "total_assets": 9825241000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2165905000,
+      "capital_expenditure": 408884000,
+      "free_cash_flow": 1757021000,
+      "r_and_d_expense": null
+    }
+  ]
+}

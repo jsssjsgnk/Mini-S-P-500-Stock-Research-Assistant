@@ -1,0 +1,94 @@
+{
+  "ticker": "PNW",
+  "company": "Pinnacle West Capital",
+  "cik": "0000764622",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764622.json",
+  "collected_at": "2026-05-20T10:05:43.313764+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764622.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3803835000,
+      "gross_profit": null,
+      "operating_income": 805310000,
+      "net_income": 635944000,
+      "total_assets": 22003222000,
+      "total_liabilities": null,
+      "operating_cash_flow": 860014000,
+      "capital_expenditure": 1473475000,
+      "free_cash_flow": -613461000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4324385000,
+      "gross_profit": null,
+      "operating_income": 731911000,
+      "net_income": 500826000,
+      "total_assets": 22723405000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1241441000,
+      "capital_expenditure": 1707490000,
+      "free_cash_flow": -466049000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4695991000,
+      "gross_profit": null,
+      "operating_income": 824640000,
+      "net_income": 518781000,
+      "total_assets": 24661153000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1207697000,
+      "capital_expenditure": 1846370000,
+      "free_cash_flow": -638673000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 5124915000,
+      "gross_profit": null,
+      "operating_income": 1012063000,
+      "net_income": 626030000,
+      "total_assets": 26102760000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1609823000,
+      "capital_expenditure": 2249195000,
+      "free_cash_flow": -639372000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5339939000,
+      "gross_profit": null,
+      "operating_income": 1067630000,
+      "net_income": 631643000,
+      "total_assets": 30031599000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1805095000,
+      "capital_expenditure": 2624618000,
+      "free_cash_flow": -819523000,
+      "r_and_d_expense": null
+    }
+  ]
+}

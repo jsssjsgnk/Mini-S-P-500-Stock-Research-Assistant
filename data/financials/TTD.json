@@ -1,0 +1,94 @@
+{
+  "ticker": "TTD",
+  "company": "Trade Desk (The)",
+  "cik": "0001671933",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001671933.json",
+  "collected_at": "2026-05-20T10:06:38.406889+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001671933.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1196467000,
+      "gross_profit": null,
+      "operating_income": 124817000,
+      "net_income": 137762000,
+      "total_assets": 3577340000,
+      "total_liabilities": 2050034000,
+      "operating_cash_flow": 378513000,
+      "capital_expenditure": 54804000,
+      "free_cash_flow": 323709000,
+      "r_and_d_expense": 226137000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1577795000,
+      "gross_profit": null,
+      "operating_income": 113654000,
+      "net_income": 53385000,
+      "total_assets": 4380679000,
+      "total_liabilities": 2265340000,
+      "operating_cash_flow": 548734000,
+      "capital_expenditure": 84160000,
+      "free_cash_flow": 464574000,
+      "r_and_d_expense": 319876000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1946120000,
+      "gross_profit": null,
+      "operating_income": 200480000,
+      "net_income": 178940000,
+      "total_assets": 4888687000,
+      "total_liabilities": 2724468000,
+      "operating_cash_flow": 598322000,
+      "capital_expenditure": 46790000,
+      "free_cash_flow": 551532000,
+      "r_and_d_expense": 411794000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2444831000,
+      "gross_profit": null,
+      "operating_income": 427167000,
+      "net_income": 393076000,
+      "total_assets": 6111951000,
+      "total_liabilities": 3162806000,
+      "operating_cash_flow": 739456000,
+      "capital_expenditure": 98238000,
+      "free_cash_flow": 641218000,
+      "r_and_d_expense": 463319000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2896284000,
+      "gross_profit": null,
+      "operating_income": 589321000,
+      "net_income": 443304000,
+      "total_assets": 6153220000,
+      "total_liabilities": 3668829000,
+      "operating_cash_flow": 992721000,
+      "capital_expenditure": 197011000,
+      "free_cash_flow": 795710000,
+      "r_and_d_expense": 525141000
+    }
+  ]
+}

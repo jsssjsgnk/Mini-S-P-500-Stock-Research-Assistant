@@ -1,0 +1,94 @@
+{
+  "ticker": "FIS",
+  "company": "Fidelity National Information Services",
+  "cik": "0001136893",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001136893.json",
+  "collected_at": "2026-05-20T10:03:39.269913+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001136893.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 13877000000,
+      "gross_profit": 5195000000,
+      "operating_income": 1055000000,
+      "net_income": 417000000,
+      "total_assets": 82931000000,
+      "total_liabilities": 35399000000,
+      "operating_cash_flow": 4810000000,
+      "capital_expenditure": 320000000,
+      "free_cash_flow": 4490000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 14528000000,
+      "gross_profit": 5708000000,
+      "operating_income": -16119000000,
+      "net_income": -16720000000,
+      "total_assets": 63278000000,
+      "total_liabilities": 35872000000,
+      "operating_cash_flow": 3939000000,
+      "capital_expenditure": 268000000,
+      "free_cash_flow": 3671000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2510000000,
+      "gross_profit": 975000000,
+      "operating_income": 331000000,
+      "net_income": 251000000,
+      "total_assets": 55105000000,
+      "total_liabilities": 36006000000,
+      "operating_cash_flow": 4335000000,
+      "capital_expenditure": 142000000,
+      "free_cash_flow": 4193000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2599000000,
+      "gross_profit": 977000000,
+      "operating_income": 494000000,
+      "net_income": 281000000,
+      "total_assets": 33784000000,
+      "total_liabilities": 18084000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 97000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2812000000,
+      "gross_profit": 1076000000,
+      "operating_income": 529000000,
+      "net_income": 511000000,
+      "total_assets": 33488000000,
+      "total_liabilities": 19586000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 154000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "AMD",
+  "company": "Advanced Micro Devices",
+  "cik": "0000002488",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+  "collected_at": "2026-05-20T10:01:20.632208+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16434000000,
+      "gross_profit": 7929000000,
+      "operating_income": 3648000000,
+      "net_income": 3162000000,
+      "total_assets": 12419000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3521000000,
+      "capital_expenditure": 301000000,
+      "free_cash_flow": 3220000000,
+      "r_and_d_expense": 2845000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 23601000000,
+      "gross_profit": 10603000000,
+      "operating_income": 1264000000,
+      "net_income": 1320000000,
+      "total_assets": 67580000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3565000000,
+      "capital_expenditure": 450000000,
+      "free_cash_flow": 3115000000,
+      "r_and_d_expense": 5005000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 22680000000,
+      "gross_profit": 10460000000,
+      "operating_income": 401000000,
+      "net_income": 854000000,
+      "total_assets": 67885000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1667000000,
+      "capital_expenditure": 546000000,
+      "free_cash_flow": 1121000000,
+      "r_and_d_expense": 5872000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 25785000000,
+      "gross_profit": 12725000000,
+      "operating_income": 1900000000,
+      "net_income": 1641000000,
+      "total_assets": 69226000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3041000000,
+      "capital_expenditure": 636000000,
+      "free_cash_flow": 2405000000,
+      "r_and_d_expense": 6456000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 34639000000,
+      "gross_profit": 17152000000,
+      "operating_income": 3694000000,
+      "net_income": 4335000000,
+      "total_assets": 76926000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7709000000,
+      "capital_expenditure": 974000000,
+      "free_cash_flow": 6735000000,
+      "r_and_d_expense": 8091000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "ZBRA",
+  "company": "Zebra Technologies",
+  "cik": "0000877212",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000877212.json",
+  "collected_at": "2026-05-20T10:07:18.066725+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000877212.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5627000000,
+      "gross_profit": 2628000000,
+      "operating_income": 979000000,
+      "net_income": 837000000,
+      "total_assets": 6215000000,
+      "total_liabilities": 3231000000,
+      "operating_cash_flow": 1069000000,
+      "capital_expenditure": 59000000,
+      "free_cash_flow": 1010000000,
+      "r_and_d_expense": 567000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5781000000,
+      "gross_profit": 2624000000,
+      "operating_income": 529000000,
+      "net_income": 463000000,
+      "total_assets": 7529000000,
+      "total_liabilities": 4796000000,
+      "operating_cash_flow": 488000000,
+      "capital_expenditure": 75000000,
+      "free_cash_flow": 413000000,
+      "r_and_d_expense": 570000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4584000000,
+      "gross_profit": 2123000000,
+      "operating_income": 481000000,
+      "net_income": 296000000,
+      "total_assets": 7306000000,
+      "total_liabilities": 4270000000,
+      "operating_cash_flow": -4000000,
+      "capital_expenditure": 87000000,
+      "free_cash_flow": -91000000,
+      "r_and_d_expense": 519000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4981000000,
+      "gross_profit": 2413000000,
+      "operating_income": 742000000,
+      "net_income": 528000000,
+      "total_assets": 7968000000,
+      "total_liabilities": 4382000000,
+      "operating_cash_flow": 1013000000,
+      "capital_expenditure": 59000000,
+      "free_cash_flow": 954000000,
+      "r_and_d_expense": 563000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5396000000,
+      "gross_profit": 2593000000,
+      "operating_income": 700000000,
+      "net_income": 419000000,
+      "total_assets": 8502000000,
+      "total_liabilities": 4914000000,
+      "operating_cash_flow": 917000000,
+      "capital_expenditure": 86000000,
+      "free_cash_flow": 831000000,
+      "r_and_d_expense": 593000000
+    }
+  ]
+}

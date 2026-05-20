@@ -1,0 +1,41 @@
+{
+  "ticker": "SLB",
+  "safe_ticker": "SLB",
+  "company": "Schlumberger",
+  "cik": "0000087347",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-01-23",
+  "report_date": "2025-12-31",
+  "accession": "0001193125-26-021017",
+  "primary_document": "slb-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/slb-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/SLB/filing.html",
+  "text_path": "data/filings_10k/SLB/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/SLB/sections/item_1_business.txt",
+      "characters": 3952
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/SLB/sections/item_1a_risk_factors.txt",
+      "characters": 105236
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/SLB/sections/item_7_mda.txt",
+      "characters": 36478
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:29:53.721231+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

@@ -1,0 +1,41 @@
+{
+  "ticker": "GS",
+  "safe_ticker": "GS",
+  "company": "Goldman Sachs",
+  "cik": "0000886982",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-25",
+  "report_date": "2025-12-31",
+  "accession": "0000886982-26-000091",
+  "primary_document": "gs-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/GS/filing.html",
+  "text_path": "data/filings_10k/GS/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/GS/sections/item_1_business.txt",
+      "characters": 150967
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/GS/sections/item_1a_risk_factors.txt",
+      "characters": 140902
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/GS/sections/item_7_mda.txt",
+      "characters": 549553
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:26:10.522826+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CAT",
+  "company": "Caterpillar Inc.",
+  "cik": "0000018230",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000018230.json",
+  "collected_at": "2026-05-20T10:02:20.108271+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000018230.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 50971000000,
+      "gross_profit": null,
+      "operating_income": 6878000000,
+      "net_income": 6493000000,
+      "total_assets": 82793000000,
+      "total_liabilities": 66277000000,
+      "operating_cash_flow": 7198000000,
+      "capital_expenditure": 1093000000,
+      "free_cash_flow": 6105000000,
+      "r_and_d_expense": 1686000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 59427000000,
+      "gross_profit": null,
+      "operating_income": 7904000000,
+      "net_income": 6704000000,
+      "total_assets": 81943000000,
+      "total_liabilities": 66052000000,
+      "operating_cash_flow": 7766000000,
+      "capital_expenditure": 1296000000,
+      "free_cash_flow": 6470000000,
+      "r_and_d_expense": 1814000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 67060000000,
+      "gross_profit": null,
+      "operating_income": 12966000000,
+      "net_income": 10332000000,
+      "total_assets": 87476000000,
+      "total_liabilities": 67973000000,
+      "operating_cash_flow": 12885000000,
+      "capital_expenditure": 1597000000,
+      "free_cash_flow": 11288000000,
+      "r_and_d_expense": 2108000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 64809000000,
+      "gross_profit": null,
+      "operating_income": 13072000000,
+      "net_income": 10788000000,
+      "total_assets": 87764000000,
+      "total_liabilities": 68270000000,
+      "operating_cash_flow": 12035000000,
+      "capital_expenditure": 1988000000,
+      "free_cash_flow": 10047000000,
+      "r_and_d_expense": 2107000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 67589000000,
+      "gross_profit": null,
+      "operating_income": 11151000000,
+      "net_income": 8882000000,
+      "total_assets": 98585000000,
+      "total_liabilities": 77267000000,
+      "operating_cash_flow": 11739000000,
+      "capital_expenditure": 2821000000,
+      "free_cash_flow": 8918000000,
+      "r_and_d_expense": 2148000000
+    }
+  ]
+}

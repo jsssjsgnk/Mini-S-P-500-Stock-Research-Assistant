@@ -1,0 +1,94 @@
+{
+  "ticker": "AVGO",
+  "company": "Broadcom",
+  "cik": "0001730168",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+  "collected_at": "2026-05-20T10:02:08.164634+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 27450000000,
+      "gross_profit": 16844000000,
+      "operating_income": 8519000000,
+      "net_income": 6736000000,
+      "total_assets": 75570000000,
+      "total_liabilities": 50581000000,
+      "operating_cash_flow": 13764000000,
+      "capital_expenditure": 443000000,
+      "free_cash_flow": 13321000000,
+      "r_and_d_expense": 4854000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 33203000000,
+      "gross_profit": 22095000000,
+      "operating_income": 14225000000,
+      "net_income": 11495000000,
+      "total_assets": 73249000000,
+      "total_liabilities": 50540000000,
+      "operating_cash_flow": 16736000000,
+      "capital_expenditure": 424000000,
+      "free_cash_flow": 16312000000,
+      "r_and_d_expense": 4919000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 35819000000,
+      "gross_profit": 24690000000,
+      "operating_income": 16207000000,
+      "net_income": 14082000000,
+      "total_assets": 72861000000,
+      "total_liabilities": 48873000000,
+      "operating_cash_flow": 18085000000,
+      "capital_expenditure": 452000000,
+      "free_cash_flow": 17633000000,
+      "r_and_d_expense": 5253000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 51574000000,
+      "gross_profit": 32509000000,
+      "operating_income": 13463000000,
+      "net_income": 5895000000,
+      "total_assets": 165645000000,
+      "total_liabilities": 97967000000,
+      "operating_cash_flow": 19962000000,
+      "capital_expenditure": 548000000,
+      "free_cash_flow": 19414000000,
+      "r_and_d_expense": 9310000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 63887000000,
+      "gross_profit": 43294000000,
+      "operating_income": 25484000000,
+      "net_income": 23126000000,
+      "total_assets": 171092000000,
+      "total_liabilities": 89800000000,
+      "operating_cash_flow": 27537000000,
+      "capital_expenditure": 623000000,
+      "free_cash_flow": 26914000000,
+      "r_and_d_expense": 10977000000
+    }
+  ]
+}

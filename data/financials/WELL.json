@@ -1,0 +1,94 @@
+{
+  "ticker": "WELL",
+  "company": "Welltower",
+  "cik": "0000766704",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000766704.json",
+  "collected_at": "2026-05-20T10:07:09.514716+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000766704.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4742115000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 374479000,
+      "total_assets": 34910325000,
+      "total_liabilities": 15912452000,
+      "operating_cash_flow": 1275325000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5860615000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 160568000,
+      "total_assets": 37893233000,
+      "total_liabilities": 16499237000,
+      "operating_cash_flow": 1328708000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4753804000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 358139000,
+      "total_assets": 44012166000,
+      "total_liabilities": 17640439000,
+      "operating_cash_flow": 1601861000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6027149000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 972857000,
+      "total_assets": 51044308000,
+      "total_liabilities": 18471722000,
+      "operating_cash_flow": 2256421000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8452996000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 961837000,
+      "total_assets": 67303047000,
+      "total_liabilities": 24100108000,
+      "operating_cash_flow": 2881677000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

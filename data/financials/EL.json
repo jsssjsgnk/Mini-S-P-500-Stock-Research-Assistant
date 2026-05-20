@@ -1,0 +1,94 @@
+{
+  "ticker": "EL",
+  "company": "Estée Lauder Companies (The)",
+  "cik": "0001001250",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001001250.json",
+  "collected_at": "2026-05-20T10:03:27.452446+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001001250.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16215000000,
+      "gross_profit": 12381000000,
+      "operating_income": 2618000000,
+      "net_income": 2875000000,
+      "total_assets": 21971000000,
+      "total_liabilities": 8745000000,
+      "operating_cash_flow": 3631000000,
+      "capital_expenditure": 637000000,
+      "free_cash_flow": 2994000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17737000000,
+      "gross_profit": 13432000000,
+      "operating_income": 3170000000,
+      "net_income": 2408000000,
+      "total_assets": 20910000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3040000000,
+      "capital_expenditure": 1040000000,
+      "free_cash_flow": 2000000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 15910000000,
+      "gross_profit": 11346000000,
+      "operating_income": 1509000000,
+      "net_income": 1010000000,
+      "total_assets": 23415000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1731000000,
+      "capital_expenditure": 1003000000,
+      "free_cash_flow": 728000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15608000000,
+      "gross_profit": 11184000000,
+      "operating_income": 970000000,
+      "net_income": 409000000,
+      "total_assets": 21677000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2360000000,
+      "capital_expenditure": 919000000,
+      "free_cash_flow": 1441000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 14326000000,
+      "gross_profit": 10597000000,
+      "operating_income": -785000000,
+      "net_income": -1133000000,
+      "total_assets": 19892000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1272000000,
+      "capital_expenditure": 602000000,
+      "free_cash_flow": 670000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

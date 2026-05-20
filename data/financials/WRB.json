@@ -1,0 +1,94 @@
+{
+  "ticker": "WRB",
+  "company": "W. R. Berkley Corporation",
+  "cik": "0000011544",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000011544.json",
+  "collected_at": "2026-05-20T10:07:02.282830+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000011544.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2019,
+      "revenue": 1976074000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 119306000,
+      "total_assets": 26643428000,
+      "total_liabilities": 20525086000,
+      "operating_cash_flow": 1143793000,
+      "capital_expenditure": 60457000,
+      "free_cash_flow": 1083336000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2020,
+      "revenue": 11166499000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1381062000,
+      "total_assets": 33861099000,
+      "total_liabilities": 27092938000,
+      "operating_cash_flow": 2568604000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12142938000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1381359000,
+      "total_assets": 37202015000,
+      "total_liabilities": 29732778000,
+      "operating_cash_flow": 2929238000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13638752000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1756115000,
+      "total_assets": 40567268000,
+      "total_liabilities": 32159829000,
+      "operating_cash_flow": 3678368000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 14707856000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1779403000,
+      "total_assets": 44071071000,
+      "total_liabilities": 34359177000,
+      "operating_cash_flow": 3582616000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

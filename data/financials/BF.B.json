@@ -1,0 +1,94 @@
+{
+  "ticker": "BF.B",
+  "company": "Brown–Forman",
+  "cik": "0000014693",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000014693.json",
+  "collected_at": "2026-05-20T10:02:09.872323+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000014693.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3461000000,
+      "gross_profit": 2094000000,
+      "operating_income": 1166000000,
+      "net_income": 903000000,
+      "total_assets": 6522000000,
+      "total_liabilities": 3866000000,
+      "operating_cash_flow": 817000000,
+      "capital_expenditure": 62000000,
+      "free_cash_flow": 755000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3933000000,
+      "gross_profit": 2391000000,
+      "operating_income": 1204000000,
+      "net_income": 838000000,
+      "total_assets": 6373000000,
+      "total_liabilities": 3636000000,
+      "operating_cash_flow": 936000000,
+      "capital_expenditure": 138000000,
+      "free_cash_flow": 798000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4228000000,
+      "gross_profit": 2494000000,
+      "operating_income": 1127000000,
+      "net_income": 783000000,
+      "total_assets": 7777000000,
+      "total_liabilities": 4509000000,
+      "operating_cash_flow": 640000000,
+      "capital_expenditure": 183000000,
+      "free_cash_flow": 457000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4178000000,
+      "gross_profit": 2526000000,
+      "operating_income": 1414000000,
+      "net_income": 1024000000,
+      "total_assets": 8166000000,
+      "total_liabilities": 4649000000,
+      "operating_cash_flow": 647000000,
+      "capital_expenditure": 228000000,
+      "free_cash_flow": 419000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3975000000,
+      "gross_profit": 2343000000,
+      "operating_income": 1107000000,
+      "net_income": 869000000,
+      "total_assets": 8086000000,
+      "total_liabilities": 4093000000,
+      "operating_cash_flow": 598000000,
+      "capital_expenditure": 167000000,
+      "free_cash_flow": 431000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

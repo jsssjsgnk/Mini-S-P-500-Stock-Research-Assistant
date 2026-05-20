@@ -1,0 +1,94 @@
+{
+  "ticker": "KKR",
+  "company": "KKR & Co.",
+  "cik": "0001404912",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001404912.json",
+  "collected_at": "2026-05-20T10:04:34.883839+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001404912.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16236148000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4666476000,
+      "total_assets": null,
+      "total_liabilities": null,
+      "operating_cash_flow": -7176708000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5721195000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -841130000,
+      "total_assets": null,
+      "total_liabilities": null,
+      "operating_cash_flow": -5279259000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 14499312000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3732261000,
+      "total_assets": 317294194000,
+      "total_liabilities": 258915282000,
+      "operating_cash_flow": -1493812000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 21878698000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3076245000,
+      "total_assets": 360099411000,
+      "total_liabilities": 298114719000,
+      "operating_cash_flow": 6649878000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 19464307000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2370463000,
+      "total_assets": 410144072000,
+      "total_liabilities": 328512161000,
+      "operating_cash_flow": 477760000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

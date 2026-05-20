@@ -1,0 +1,94 @@
+{
+  "ticker": "HIG",
+  "company": "Hartford (The)",
+  "cik": "0000874766",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874766.json",
+  "collected_at": "2026-05-20T10:03:59.334474+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874766.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1569000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2365000000,
+      "total_assets": 76578000000,
+      "total_liabilities": 58735000000,
+      "operating_cash_flow": 4093000000,
+      "capital_expenditure": 133000000,
+      "free_cash_flow": 3960000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1423000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1815000000,
+      "total_assets": 73022000000,
+      "total_liabilities": 59391000000,
+      "operating_cash_flow": 4008000000,
+      "capital_expenditure": 175000000,
+      "free_cash_flow": 3833000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1382000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 771000000,
+      "total_assets": 76780000000,
+      "total_liabilities": 61453000000,
+      "operating_cash_flow": 4220000000,
+      "capital_expenditure": 215000000,
+      "free_cash_flow": 4005000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1458000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3111000000,
+      "total_assets": 80917000000,
+      "total_liabilities": 64470000000,
+      "operating_cash_flow": 5909000000,
+      "capital_expenditure": 145000000,
+      "free_cash_flow": 5764000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1506000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3836000000,
+      "total_assets": 85997000000,
+      "total_liabilities": 67018000000,
+      "operating_cash_flow": 5922000000,
+      "capital_expenditure": 169000000,
+      "free_cash_flow": 5753000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

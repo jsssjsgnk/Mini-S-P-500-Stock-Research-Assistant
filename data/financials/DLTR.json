@@ -1,0 +1,94 @@
+{
+  "ticker": "DLTR",
+  "company": "Dollar Tree",
+  "cik": "0000935703",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000935703.json",
+  "collected_at": "2026-05-20T10:03:07.057197+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000935703.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 26309800000,
+      "gross_profit": 7725900000,
+      "operating_income": 1811400000,
+      "net_income": 1327900000,
+      "total_assets": 21721800000,
+      "total_liabilities": 14003300000,
+      "operating_cash_flow": 1431500000,
+      "capital_expenditure": 1021200000,
+      "free_cash_flow": 410300000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 28318200000,
+      "gross_profit": 8921900000,
+      "operating_income": 2236300000,
+      "net_income": 1615400000,
+      "total_assets": 23022100000,
+      "total_liabilities": 14270600000,
+      "operating_cash_flow": 1614800000,
+      "capital_expenditure": 1248800000,
+      "free_cash_flow": 366000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 30581600000,
+      "gross_profit": 9309600000,
+      "operating_income": -881800000,
+      "net_income": -998400000,
+      "total_assets": 22023500000,
+      "total_liabilities": 14710400000,
+      "operating_cash_flow": 2684500000,
+      "capital_expenditure": 2101300000,
+      "free_cash_flow": 583200000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4996700000,
+      "gross_profit": 1879800000,
+      "operating_income": 1462000000,
+      "net_income": -3695900000,
+      "total_assets": 18644000000,
+      "total_liabilities": 14666600000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 1300500000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 19395700000,
+      "gross_profit": 7050700000,
+      "operating_income": 1653100000,
+      "net_income": 1282500000,
+      "total_assets": 13466200000,
+      "total_liabilities": 9711300000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 1134000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

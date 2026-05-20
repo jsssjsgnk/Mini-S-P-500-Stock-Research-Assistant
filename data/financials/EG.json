@@ -1,0 +1,94 @@
+{
+  "ticker": "EG",
+  "company": "Everest Group",
+  "cik": "0001095073",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001095073.json",
+  "collected_at": "2026-05-20T10:03:28.397382+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001095073.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11866263000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1379083000,
+      "total_assets": 38185283000,
+      "total_liabilities": 28046103000,
+      "operating_cash_flow": 3833342000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12060000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 597000000,
+      "total_assets": 39966000000,
+      "total_liabilities": 31525000000,
+      "operating_cash_flow": 3695000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 14587000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2517000000,
+      "total_assets": 49399000000,
+      "total_liabilities": 36197000000,
+      "operating_cash_flow": 4553000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 17281000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1373000000,
+      "total_assets": 56341000000,
+      "total_liabilities": 42466000000,
+      "operating_cash_flow": 4957000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17496000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1591000000,
+      "total_assets": 62514000000,
+      "total_liabilities": 47054000000,
+      "operating_cash_flow": 3068000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

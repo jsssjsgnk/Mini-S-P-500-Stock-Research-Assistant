@@ -1,0 +1,41 @@
+{
+  "ticker": "TEL",
+  "safe_ticker": "TEL",
+  "company": "TE Connectivity",
+  "cik": "0001385157",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-11-10",
+  "report_date": "2025-09-26",
+  "accession": "0001104659-25-109150",
+  "primary_document": "tel-20250926x10k.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1385157/000110465925109150/tel-20250926x10k.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/TEL/filing.html",
+  "text_path": "data/filings_10k/TEL/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/TEL/sections/item_1_business.txt",
+      "characters": 16425
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/TEL/sections/item_1a_risk_factors.txt",
+      "characters": 160120
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/TEL/sections/item_7_mda.txt",
+      "characters": 48634
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:30:33.852104+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

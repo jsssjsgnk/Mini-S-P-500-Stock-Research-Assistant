@@ -1,0 +1,94 @@
+{
+  "ticker": "HWM",
+  "company": "Howmet Aerospace",
+  "cik": "0000004281",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004281.json",
+  "collected_at": "2026-05-20T10:04:06.884839+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004281.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4972000000,
+      "gross_profit": null,
+      "operating_income": 748000000,
+      "net_income": 258000000,
+      "total_assets": 10219000000,
+      "total_liabilities": 6711000000,
+      "operating_cash_flow": 449000000,
+      "capital_expenditure": 199000000,
+      "free_cash_flow": 250000000,
+      "r_and_d_expense": 17000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5663000000,
+      "gross_profit": null,
+      "operating_income": 919000000,
+      "net_income": 469000000,
+      "total_assets": 10255000000,
+      "total_liabilities": 6654000000,
+      "operating_cash_flow": 733000000,
+      "capital_expenditure": 193000000,
+      "free_cash_flow": 540000000,
+      "r_and_d_expense": 32000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6640000000,
+      "gross_profit": null,
+      "operating_income": 1203000000,
+      "net_income": 765000000,
+      "total_assets": 10428000000,
+      "total_liabilities": 6391000000,
+      "operating_cash_flow": 901000000,
+      "capital_expenditure": 219000000,
+      "free_cash_flow": 682000000,
+      "r_and_d_expense": 36000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7430000000,
+      "gross_profit": null,
+      "operating_income": 1633000000,
+      "net_income": 1155000000,
+      "total_assets": 10519000000,
+      "total_liabilities": 5965000000,
+      "operating_cash_flow": 1298000000,
+      "capital_expenditure": 321000000,
+      "free_cash_flow": 977000000,
+      "r_and_d_expense": 33000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8252000000,
+      "gross_profit": null,
+      "operating_income": 2046000000,
+      "net_income": 1508000000,
+      "total_assets": 11179000000,
+      "total_liabilities": 5826000000,
+      "operating_cash_flow": 1884000000,
+      "capital_expenditure": 453000000,
+      "free_cash_flow": 1431000000,
+      "r_and_d_expense": 37000000
+    }
+  ]
+}

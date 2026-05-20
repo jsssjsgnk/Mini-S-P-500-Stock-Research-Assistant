@@ -1,0 +1,42 @@
+[
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "short_name": "Apple",
+    "aliases": ["apple", "aapl", "apple inc", "苹果", "蘋果", "アップル"],
+    "sector": "Information Technology",
+    "industry": "Consumer Electronics"
+  },
+  {
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "short_name": "Microsoft",
+    "aliases": ["microsoft", "msft", "microsoft corporation", "微软", "微軟", "マイクロソフト"],
+    "sector": "Information Technology",
+    "industry": "Software"
+  },
+  {
+    "ticker": "NVDA",
+    "company": "NVIDIA Corporation",
+    "short_name": "NVIDIA",
+    "aliases": ["nvidia", "nvda", "nvidia corporation", "英伟达", "輝達", "エヌビディア"],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "short_name": "Alphabet",
+    "aliases": ["alphabet", "google", "googl", "alphabet inc", "谷歌", "字母", "グーグル", "アルファベット"],
+    "sector": "Communication Services",
+    "industry": "Internet Content and Information"
+  },
+  {
+    "ticker": "AMZN",
+    "company": "Amazon.com Inc.",
+    "short_name": "Amazon",
+    "aliases": ["amazon", "amzn", "amazon.com", "amazon.com inc", "亚马逊", "亞馬遜", "アマゾン"],
+    "sector": "Consumer Discretionary",
+    "industry": "Internet Retail"
+  }
+]

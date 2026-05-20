@@ -1,0 +1,94 @@
+{
+  "ticker": "ERIE",
+  "company": "Erie Indemnity",
+  "cik": "0000922621",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000922621.json",
+  "collected_at": "2026-05-20T10:03:26.285553+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000922621.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2633977000,
+      "gross_profit": null,
+      "operating_income": 318097000,
+      "net_income": 297860000,
+      "total_assets": 2242057000,
+      "total_liabilities": 899579000,
+      "operating_cash_flow": 402794000,
+      "capital_expenditure": 148800000,
+      "free_cash_flow": 253994000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 2840124000,
+      "gross_profit": null,
+      "operating_income": 376214000,
+      "net_income": 298569000,
+      "total_assets": 2239456000,
+      "total_liabilities": 791048000,
+      "operating_cash_flow": 366152000,
+      "capital_expenditure": 67204000,
+      "free_cash_flow": 298948000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3268940000,
+      "gross_profit": null,
+      "operating_income": 520256000,
+      "net_income": 446061000,
+      "total_assets": 2471964000,
+      "total_liabilities": 809129000,
+      "operating_cash_flow": 381205000,
+      "capital_expenditure": 92647000,
+      "free_cash_flow": 288558000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3795115000,
+      "gross_profit": null,
+      "operating_income": 676455000,
+      "net_income": 600314000,
+      "total_assets": 2888614000,
+      "total_liabilities": 901356000,
+      "operating_cash_flow": 611249000,
+      "capital_expenditure": 124845000,
+      "free_cash_flow": 486404000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4067258000,
+      "gross_profit": null,
+      "operating_income": 717184000,
+      "net_income": 559335000,
+      "total_assets": 3355481000,
+      "total_liabilities": 1072107000,
+      "operating_cash_flow": 686657000,
+      "capital_expenditure": 115692000,
+      "free_cash_flow": 570965000,
+      "r_and_d_expense": null
+    }
+  ]
+}

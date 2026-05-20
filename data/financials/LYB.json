@@ -1,0 +1,94 @@
+{
+  "ticker": "LYB",
+  "company": "LyondellBasell",
+  "cik": "0001489393",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001489393.json",
+  "collected_at": "2026-05-20T10:04:49.589882+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001489393.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 45135000000,
+      "gross_profit": null,
+      "operating_income": 6773000000,
+      "net_income": 5617000000,
+      "total_assets": 36742000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7695000000,
+      "capital_expenditure": 1959000000,
+      "free_cash_flow": 5736000000,
+      "r_and_d_expense": 124000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 49439000000,
+      "gross_profit": null,
+      "operating_income": 5101000000,
+      "net_income": 3889000000,
+      "total_assets": 36365000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6119000000,
+      "capital_expenditure": 1890000000,
+      "free_cash_flow": 4229000000,
+      "r_and_d_expense": 124000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 41107000000,
+      "gross_profit": null,
+      "operating_income": 3053000000,
+      "net_income": 2121000000,
+      "total_assets": 37000000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4942000000,
+      "capital_expenditure": 1531000000,
+      "free_cash_flow": 3411000000,
+      "r_and_d_expense": 130000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 40302000000,
+      "gross_profit": null,
+      "operating_income": 1817000000,
+      "net_income": 1367000000,
+      "total_assets": 35746000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3819000000,
+      "capital_expenditure": 1839000000,
+      "free_cash_flow": 1980000000,
+      "r_and_d_expense": 135000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 30153000000,
+      "gross_profit": null,
+      "operating_income": -420000000,
+      "net_income": -738000000,
+      "total_assets": 34003000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2262000000,
+      "capital_expenditure": 1878000000,
+      "free_cash_flow": 384000000,
+      "r_and_d_expense": 136000000
+    }
+  ]
+}

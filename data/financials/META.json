@@ -1,0 +1,94 @@
+{
+  "ticker": "META",
+  "company": "Meta Platforms",
+  "cik": "0001326801",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+  "collected_at": "2026-05-20T10:05:01.028670+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 117929000000,
+      "gross_profit": null,
+      "operating_income": 46753000000,
+      "net_income": 39370000000,
+      "total_assets": 165987000000,
+      "total_liabilities": 41108000000,
+      "operating_cash_flow": 57683000000,
+      "capital_expenditure": 18567000000,
+      "free_cash_flow": 39116000000,
+      "r_and_d_expense": 24655000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 116609000000,
+      "gross_profit": null,
+      "operating_income": 28944000000,
+      "net_income": 23200000000,
+      "total_assets": 185727000000,
+      "total_liabilities": 60014000000,
+      "operating_cash_flow": 50475000000,
+      "capital_expenditure": 31431000000,
+      "free_cash_flow": 19044000000,
+      "r_and_d_expense": 35338000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 134902000000,
+      "gross_profit": null,
+      "operating_income": 46751000000,
+      "net_income": 39098000000,
+      "total_assets": 229623000000,
+      "total_liabilities": 76455000000,
+      "operating_cash_flow": 71113000000,
+      "capital_expenditure": 27266000000,
+      "free_cash_flow": 43847000000,
+      "r_and_d_expense": 38483000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 164501000000,
+      "gross_profit": null,
+      "operating_income": 69380000000,
+      "net_income": 62360000000,
+      "total_assets": 276054000000,
+      "total_liabilities": 93417000000,
+      "operating_cash_flow": 91328000000,
+      "capital_expenditure": 37256000000,
+      "free_cash_flow": 54072000000,
+      "r_and_d_expense": 43873000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 200966000000,
+      "gross_profit": null,
+      "operating_income": 83276000000,
+      "net_income": 60458000000,
+      "total_assets": 366021000000,
+      "total_liabilities": 148778000000,
+      "operating_cash_flow": 115800000000,
+      "capital_expenditure": 69691000000,
+      "free_cash_flow": 46109000000,
+      "r_and_d_expense": 57372000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "PODD",
+  "company": "Insulet Corporation",
+  "cik": "0001145197",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json",
+  "collected_at": "2026-05-20T10:04:16.415953+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1098800000,
+      "gross_profit": 752100000,
+      "operating_income": 126000000,
+      "net_income": 16800000,
+      "total_assets": 2048800000,
+      "total_liabilities": 1492500000,
+      "operating_cash_flow": -68100000,
+      "capital_expenditure": 111900000,
+      "free_cash_flow": -180000000,
+      "r_and_d_expense": 160100000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1055400000,
+      "gross_profit": 805600000,
+      "operating_income": 37600000,
+      "net_income": 4600000,
+      "total_assets": 2251100000,
+      "total_liabilities": 1774700000,
+      "operating_cash_flow": 119000000,
+      "capital_expenditure": 122900000,
+      "free_cash_flow": -3900000,
+      "r_and_d_expense": 180200000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1697100000,
+      "gross_profit": 1159900000,
+      "operating_income": 220000000,
+      "net_income": 206300000,
+      "total_assets": 2588200000,
+      "total_liabilities": 1855500000,
+      "operating_cash_flow": 145700000,
+      "capital_expenditure": 75600000,
+      "free_cash_flow": 70100000,
+      "r_and_d_expense": 205000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2071600000,
+      "gross_profit": 1445700000,
+      "operating_income": 308900000,
+      "net_income": 418300000,
+      "total_assets": 3087700000,
+      "total_liabilities": 1876100000,
+      "operating_cash_flow": 430300000,
+      "capital_expenditure": 124900000,
+      "free_cash_flow": 305400000,
+      "r_and_d_expense": 219600000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2708100000,
+      "gross_profit": 1939900000,
+      "operating_income": 473800000,
+      "net_income": 247100000,
+      "total_assets": 3190400000,
+      "total_liabilities": 1675200000,
+      "operating_cash_flow": 569300000,
+      "capital_expenditure": 191600000,
+      "free_cash_flow": 377700000,
+      "r_and_d_expense": 301100000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "FAST",
+  "company": "Fastenal",
+  "cik": "0000815556",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815556.json",
+  "collected_at": "2026-05-20T10:03:37.467232+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815556.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6010900000,
+      "gross_profit": 2777200000,
+      "operating_income": 1217400000,
+      "net_income": 925000000,
+      "total_assets": 4299000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 770100000,
+      "capital_expenditure": 156600000,
+      "free_cash_flow": 613500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6980600000,
+      "gross_profit": 3215800000,
+      "operating_income": 1453600000,
+      "net_income": 1086900000,
+      "total_assets": 4548600000,
+      "total_liabilities": null,
+      "operating_cash_flow": 941000000,
+      "capital_expenditure": 173800000,
+      "free_cash_flow": 767200000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7346700000,
+      "gross_profit": 3354500000,
+      "operating_income": 1528700000,
+      "net_income": 1155000000,
+      "total_assets": 4462900000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1432700000,
+      "capital_expenditure": 172800000,
+      "free_cash_flow": 1259900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7546000000,
+      "gross_profit": 3401900000,
+      "operating_income": 1510000000,
+      "net_income": 1150600000,
+      "total_assets": 4698000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1173300000,
+      "capital_expenditure": 226500000,
+      "free_cash_flow": 946800000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8200500000,
+      "gross_profit": 3691200000,
+      "operating_income": 1655700000,
+      "net_income": 1258400000,
+      "total_assets": 5052900000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1295900000,
+      "capital_expenditure": 245300000,
+      "free_cash_flow": 1050600000,
+      "r_and_d_expense": null
+    }
+  ]
+}

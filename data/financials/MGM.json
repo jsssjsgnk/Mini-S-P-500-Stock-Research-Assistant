@@ -1,0 +1,94 @@
+{
+  "ticker": "MGM",
+  "company": "MGM Resorts",
+  "cik": "0000789570",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789570.json",
+  "collected_at": "2026-05-20T10:05:03.821765+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789570.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 9680140000,
+      "gross_profit": null,
+      "operating_income": 2278699000,
+      "net_income": 1254370000,
+      "total_assets": 40899116000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1373423000,
+      "capital_expenditure": 490697000,
+      "free_cash_flow": 882726000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 13127485000,
+      "gross_profit": null,
+      "operating_income": 1439372000,
+      "net_income": 1473093000,
+      "total_assets": 45692206000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1756462000,
+      "capital_expenditure": 765067000,
+      "free_cash_flow": 991395000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 16164249000,
+      "gross_profit": null,
+      "operating_income": 1891497000,
+      "net_income": 1142180000,
+      "total_assets": 42368548000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2690777000,
+      "capital_expenditure": 931813000,
+      "free_cash_flow": 1758964000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 17240545000,
+      "gross_profit": null,
+      "operating_income": 1490456000,
+      "net_income": 746558000,
+      "total_assets": 42231627000,
+      "total_liabilities": 38511671000,
+      "operating_cash_flow": 2362495000,
+      "capital_expenditure": 1150589000,
+      "free_cash_flow": 1211906000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17537683000,
+      "gross_profit": null,
+      "operating_income": 1001780000,
+      "net_income": 205862000,
+      "total_assets": 41373786000,
+      "total_liabilities": 38097468000,
+      "operating_cash_flow": 2529378000,
+      "capital_expenditure": 1068927000,
+      "free_cash_flow": 1460451000,
+      "r_and_d_expense": null
+    }
+  ]
+}

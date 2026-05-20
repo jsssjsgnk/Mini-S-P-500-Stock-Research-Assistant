@@ -1,0 +1,94 @@
+{
+  "ticker": "HBAN",
+  "company": "Huntington Bancshares",
+  "cik": "0000049196",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000049196.json",
+  "collected_at": "2026-05-20T10:04:10.116009+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000049196.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1113000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1295000000,
+      "total_assets": 174064000000,
+      "total_liabilities": 154746000000,
+      "operating_cash_flow": 2062000000,
+      "capital_expenditure": 247000000,
+      "free_cash_flow": 1815000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1318000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2238000000,
+      "total_assets": 182906000000,
+      "total_liabilities": 165137000000,
+      "operating_cash_flow": 4027000000,
+      "capital_expenditure": 214000000,
+      "free_cash_flow": 3813000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1400000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1951000000,
+      "total_assets": 189368000000,
+      "total_liabilities": 169970000000,
+      "operating_cash_flow": 2657000000,
+      "capital_expenditure": 140000000,
+      "free_cash_flow": 2517000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1468000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1940000000,
+      "total_assets": 204230000000,
+      "total_liabilities": 184448000000,
+      "operating_cash_flow": 1815000000,
+      "capital_expenditure": 143000000,
+      "free_cash_flow": 1672000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1562000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2211000000,
+      "total_assets": 225106000000,
+      "total_liabilities": 200727000000,
+      "operating_cash_flow": 2482000000,
+      "capital_expenditure": 267000000,
+      "free_cash_flow": 2215000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

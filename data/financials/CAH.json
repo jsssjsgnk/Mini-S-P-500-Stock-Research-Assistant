@@ -1,0 +1,94 @@
+{
+  "ticker": "CAH",
+  "company": "Cardinal Health",
+  "cik": "0000721371",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000721371.json",
+  "collected_at": "2026-05-20T10:02:16.094175+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000721371.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 162467000000,
+      "gross_profit": 6778000000,
+      "operating_income": 472000000,
+      "net_income": 611000000,
+      "total_assets": 44453000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2429000000,
+      "capital_expenditure": 400000000,
+      "free_cash_flow": 2029000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 181364000000,
+      "gross_profit": 6545000000,
+      "operating_income": -596000000,
+      "net_income": -933000000,
+      "total_assets": 43878000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3122000000,
+      "capital_expenditure": 387000000,
+      "free_cash_flow": 2735000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 205012000000,
+      "gross_profit": 6889000000,
+      "operating_income": 727000000,
+      "net_income": 261000000,
+      "total_assets": 43417000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2839000000,
+      "capital_expenditure": 481000000,
+      "free_cash_flow": 2358000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 226827000000,
+      "gross_profit": 7414000000,
+      "operating_income": 1243000000,
+      "net_income": 852000000,
+      "total_assets": 45121000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3762000000,
+      "capital_expenditure": 511000000,
+      "free_cash_flow": 3251000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 222578000000,
+      "gross_profit": 8168000000,
+      "operating_income": 2275000000,
+      "net_income": 1561000000,
+      "total_assets": 53122000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2397000000,
+      "capital_expenditure": 547000000,
+      "free_cash_flow": 1850000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

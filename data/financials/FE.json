@@ -1,0 +1,94 @@
+{
+  "ticker": "FE",
+  "company": "FirstEnergy",
+  "cik": "0001031296",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001031296.json",
+  "collected_at": "2026-05-20T10:03:41.462915+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001031296.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11112000000,
+      "gross_profit": null,
+      "operating_income": 1726000000,
+      "net_income": 1283000000,
+      "total_assets": 45432000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2811000000,
+      "capital_expenditure": 2445000000,
+      "free_cash_flow": 366000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12459000000,
+      "gross_profit": null,
+      "operating_income": 1910000000,
+      "net_income": 406000000,
+      "total_assets": 46108000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2683000000,
+      "capital_expenditure": 2756000000,
+      "free_cash_flow": -73000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12870000000,
+      "gross_profit": null,
+      "operating_income": 2266000000,
+      "net_income": 1102000000,
+      "total_assets": 48767000000,
+      "total_liabilities": 37851000000,
+      "operating_cash_flow": 1387000000,
+      "capital_expenditure": 3356000000,
+      "free_cash_flow": -1969000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13472000000,
+      "gross_profit": null,
+      "operating_income": 2375000000,
+      "net_income": 978000000,
+      "total_assets": 52044000000,
+      "total_liabilities": 38324000000,
+      "operating_cash_flow": 2891000000,
+      "capital_expenditure": 4030000000,
+      "free_cash_flow": -1139000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 15090000000,
+      "gross_profit": null,
+      "operating_income": 2206000000,
+      "net_income": 1020000000,
+      "total_assets": 55904000000,
+      "total_liabilities": 41978000000,
+      "operating_cash_flow": 3700000000,
+      "capital_expenditure": 4705000000,
+      "free_cash_flow": -1005000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

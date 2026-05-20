@@ -1,0 +1,94 @@
+{
+  "ticker": "MRNA",
+  "company": "Moderna",
+  "cik": "0001682852",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+  "collected_at": "2026-05-20T10:05:06.864220+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 18471000000,
+      "gross_profit": null,
+      "operating_income": 13296000000,
+      "net_income": 12202000000,
+      "total_assets": 24669000000,
+      "total_liabilities": 10524000000,
+      "operating_cash_flow": 13620000000,
+      "capital_expenditure": 284000000,
+      "free_cash_flow": 13336000000,
+      "r_and_d_expense": 1991000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 19263000000,
+      "gross_profit": null,
+      "operating_income": 9420000000,
+      "net_income": 8362000000,
+      "total_assets": 25858000000,
+      "total_liabilities": 6735000000,
+      "operating_cash_flow": 4981000000,
+      "capital_expenditure": 400000000,
+      "free_cash_flow": 4581000000,
+      "r_and_d_expense": 3295000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6848000000,
+      "gross_profit": null,
+      "operating_income": -4239000000,
+      "net_income": -4714000000,
+      "total_assets": 18426000000,
+      "total_liabilities": 4572000000,
+      "operating_cash_flow": -3118000000,
+      "capital_expenditure": 707000000,
+      "free_cash_flow": -3825000000,
+      "r_and_d_expense": 4845000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3236000000,
+      "gross_profit": null,
+      "operating_income": -3945000000,
+      "net_income": -3561000000,
+      "total_assets": 14142000000,
+      "total_liabilities": 3241000000,
+      "operating_cash_flow": -3004000000,
+      "capital_expenditure": 1051000000,
+      "free_cash_flow": -4055000000,
+      "r_and_d_expense": 4543000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1944000000,
+      "gross_profit": null,
+      "operating_income": -3074000000,
+      "net_income": -2822000000,
+      "total_assets": 12338000000,
+      "total_liabilities": 3688000000,
+      "operating_cash_flow": -1873000000,
+      "capital_expenditure": 192000000,
+      "free_cash_flow": -2065000000,
+      "r_and_d_expense": 3132000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "LITE",
+  "company": "Lumentum",
+  "cik": "0001633978",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633978.json",
+  "collected_at": "2026-05-20T10:04:48.943277+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633978.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": 162800000,
+      "operating_income": 45800000,
+      "net_income": 21500000,
+      "total_assets": 3551600000,
+      "total_liabilities": 1578800000,
+      "operating_cash_flow": 738700000,
+      "capital_expenditure": 84800000,
+      "free_cash_flow": 653900000,
+      "r_and_d_expense": 54100000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": 788600000,
+      "operating_income": 303300000,
+      "net_income": 198900000,
+      "total_assets": 4162200000,
+      "total_liabilities": 2287200000,
+      "operating_cash_flow": 459300000,
+      "capital_expenditure": 91200000,
+      "free_cash_flow": 368100000,
+      "r_and_d_expense": 220700000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": 569000000,
+      "operating_income": -115700000,
+      "net_income": -131600000,
+      "total_assets": 4632100000,
+      "total_liabilities": 3276300000,
+      "operating_cash_flow": 179800000,
+      "capital_expenditure": 128500000,
+      "free_cash_flow": 51300000,
+      "r_and_d_expense": 307800000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1359200000,
+      "gross_profit": 251500000,
+      "operating_income": -434000000,
+      "net_income": -546500000,
+      "total_assets": 3931900000,
+      "total_liabilities": 2974600000,
+      "operating_cash_flow": 24700000,
+      "capital_expenditure": 133000000,
+      "free_cash_flow": -108300000,
+      "r_and_d_expense": 302200000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1645000000,
+      "gross_profit": 459900000,
+      "operating_income": -180100000,
+      "net_income": 25900000,
+      "total_assets": 4218700000,
+      "total_liabilities": 3084000000,
+      "operating_cash_flow": 126300000,
+      "capital_expenditure": 231000000,
+      "free_cash_flow": -104700000,
+      "r_and_d_expense": 303900000
+    }
+  ]
+}

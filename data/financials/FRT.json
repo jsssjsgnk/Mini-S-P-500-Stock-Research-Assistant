@@ -1,0 +1,94 @@
+{
+  "ticker": "FRT",
+  "company": "Federal Realty Investment Trust",
+  "cik": "0000034903",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000034903.json",
+  "collected_at": "2026-05-20T10:03:38.052737+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000034903.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2020,
+      "revenue": 835494000,
+      "gross_profit": null,
+      "operating_income": 289524000,
+      "net_income": 131706000,
+      "total_assets": 7607624000,
+      "total_liabilities": 4921157000,
+      "operating_cash_flow": 369929000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue": 951224000,
+      "gross_profit": null,
+      "operating_income": 394725000,
+      "net_income": 261498000,
+      "total_assets": 7622320000,
+      "total_liabilities": 4745464000,
+      "operating_cash_flow": 471352000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1074378000,
+      "gross_profit": null,
+      "operating_income": 526408000,
+      "net_income": 385491000,
+      "total_assets": 8233991000,
+      "total_liabilities": 5021606000,
+      "operating_cash_flow": 516769000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1132154000,
+      "gross_profit": null,
+      "operating_income": 406470000,
+      "net_income": 236985000,
+      "total_assets": 8436512000,
+      "total_liabilities": 5210990000,
+      "operating_cash_flow": 555830000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1278975000,
+      "gross_profit": null,
+      "operating_income": 602199000,
+      "net_income": 411077000,
+      "total_assets": 9130460000,
+      "total_liabilities": 5629819000,
+      "operating_cash_flow": 622378000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

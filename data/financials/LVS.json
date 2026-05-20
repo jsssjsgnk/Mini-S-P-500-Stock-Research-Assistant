@@ -1,0 +1,94 @@
+{
+  "ticker": "LVS",
+  "company": "Las Vegas Sands",
+  "cik": "0001300514",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001300514.json",
+  "collected_at": "2026-05-20T10:04:40.135477+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001300514.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1008000000,
+      "gross_profit": null,
+      "operating_income": -138000000,
+      "net_income": -123000000,
+      "total_assets": 20059000000,
+      "total_liabilities": 17811000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 828000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 109000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1117000000,
+      "gross_profit": null,
+      "operating_income": -166000000,
+      "net_income": -169000000,
+      "total_assets": 22039000000,
+      "total_liabilities": 18383000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 651000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 143000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2915000000,
+      "gross_profit": null,
+      "operating_income": 710000000,
+      "net_income": 382000000,
+      "total_assets": 21778000000,
+      "total_liabilities": 17674000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 1017000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 205000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2896000000,
+      "gross_profit": null,
+      "operating_income": 590000000,
+      "net_income": 324000000,
+      "total_assets": 20666000000,
+      "total_liabilities": 17506000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 1567000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 228000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3649000000,
+      "gross_profit": null,
+      "operating_income": 707000000,
+      "net_income": 395000000,
+      "total_assets": 21920000000,
+      "total_liabilities": 19986000000,
+      "operating_cash_flow": 3023000000,
+      "capital_expenditure": 1168000000,
+      "free_cash_flow": 1855000000,
+      "r_and_d_expense": 269000000
+    }
+  ]
+}

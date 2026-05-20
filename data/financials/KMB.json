@@ -1,0 +1,94 @@
+{
+  "ticker": "KMB",
+  "company": "Kimberly-Clark",
+  "cik": "0000055785",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055785.json",
+  "collected_at": "2026-05-20T10:04:32.146418+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055785.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 19440000000,
+      "gross_profit": 5988000000,
+      "operating_income": 2561000000,
+      "net_income": 1814000000,
+      "total_assets": 17837000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2730000000,
+      "capital_expenditure": 1007000000,
+      "free_cash_flow": 1723000000,
+      "r_and_d_expense": 269000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 20175000000,
+      "gross_profit": 6219000000,
+      "operating_income": 2681000000,
+      "net_income": 1934000000,
+      "total_assets": 17970000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2733000000,
+      "capital_expenditure": 876000000,
+      "free_cash_flow": 1857000000,
+      "r_and_d_expense": 292000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 20431000000,
+      "gross_profit": 7032000000,
+      "operating_income": 2344000000,
+      "net_income": 1764000000,
+      "total_assets": 17344000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3542000000,
+      "capital_expenditure": 766000000,
+      "free_cash_flow": 2776000000,
+      "r_and_d_expense": 312000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 20058000000,
+      "gross_profit": 7180000000,
+      "operating_income": 3210000000,
+      "net_income": 2545000000,
+      "total_assets": 16546000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3234000000,
+      "capital_expenditure": 721000000,
+      "free_cash_flow": 2513000000,
+      "r_and_d_expense": 338000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4080000000,
+      "gross_profit": 1465000000,
+      "operating_income": 2351000000,
+      "net_income": 499000000,
+      "total_assets": 17098000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2777000000,
+      "capital_expenditure": 1138000000,
+      "free_cash_flow": 1639000000,
+      "r_and_d_expense": 326000000
+    }
+  ]
+}

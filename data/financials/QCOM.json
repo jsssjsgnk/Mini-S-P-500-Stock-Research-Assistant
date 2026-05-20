@@ -1,0 +1,94 @@
+{
+  "ticker": "QCOM",
+  "company": "Qualcomm",
+  "cik": "0000804328",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json",
+  "collected_at": "2026-05-20T10:05:55.267124+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 33566000000,
+      "gross_profit": null,
+      "operating_income": 9789000000,
+      "net_income": 9043000000,
+      "total_assets": 41240000000,
+      "total_liabilities": 31290000000,
+      "operating_cash_flow": 10536000000,
+      "capital_expenditure": 1888000000,
+      "free_cash_flow": 8648000000,
+      "r_and_d_expense": 7176000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 44200000000,
+      "gross_profit": null,
+      "operating_income": 15860000000,
+      "net_income": 12936000000,
+      "total_assets": 49014000000,
+      "total_liabilities": 31001000000,
+      "operating_cash_flow": 9096000000,
+      "capital_expenditure": 2262000000,
+      "free_cash_flow": 6834000000,
+      "r_and_d_expense": 8194000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 35820000000,
+      "gross_profit": null,
+      "operating_income": 7788000000,
+      "net_income": 7232000000,
+      "total_assets": 51040000000,
+      "total_liabilities": 29459000000,
+      "operating_cash_flow": 11299000000,
+      "capital_expenditure": 1450000000,
+      "free_cash_flow": 9849000000,
+      "r_and_d_expense": 8818000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 38962000000,
+      "gross_profit": null,
+      "operating_income": 10071000000,
+      "net_income": 10142000000,
+      "total_assets": 55154000000,
+      "total_liabilities": 28880000000,
+      "operating_cash_flow": 12202000000,
+      "capital_expenditure": 1041000000,
+      "free_cash_flow": 11161000000,
+      "r_and_d_expense": 8893000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 44284000000,
+      "gross_profit": null,
+      "operating_income": 12355000000,
+      "net_income": 5541000000,
+      "total_assets": 50143000000,
+      "total_liabilities": 28937000000,
+      "operating_cash_flow": 14012000000,
+      "capital_expenditure": 1192000000,
+      "free_cash_flow": 12820000000,
+      "r_and_d_expense": 9042000000
+    }
+  ]
+}

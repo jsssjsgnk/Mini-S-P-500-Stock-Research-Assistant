@@ -1,0 +1,94 @@
+{
+  "ticker": "REG",
+  "company": "Regency Centers",
+  "cik": "0000910606",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000910606.json",
+  "collected_at": "2026-05-20T10:06:00.313763+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000910606.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1166161000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 361411000,
+      "total_assets": 10792563000,
+      "total_liabilities": 4682631000,
+      "operating_cash_flow": 659388000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1224022000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 482865000,
+      "total_assets": 10860220000,
+      "total_liabilities": 4682181000,
+      "operating_cash_flow": 655815000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1322466000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 364557000,
+      "total_assets": 12426913000,
+      "total_liabilities": 5234978000,
+      "operating_cash_flow": 719591000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1453904000,
+      "gross_profit": null,
+      "operating_income": 1047368000,
+      "net_income": 400388000,
+      "total_assets": 12391961000,
+      "total_liabilities": 5491654000,
+      "operating_cash_flow": 790198000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1553524000,
+      "gross_profit": null,
+      "operating_income": 1123441000,
+      "net_income": 527460000,
+      "total_assets": 13001283000,
+      "total_liabilities": 5819677000,
+      "operating_cash_flow": 827692000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

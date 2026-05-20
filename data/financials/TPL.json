@@ -1,0 +1,94 @@
+{
+  "ticker": "TPL",
+  "company": "Texas Pacific Land Corporation",
+  "cik": "0001811074",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001811074.json",
+  "collected_at": "2026-05-20T10:06:35.382148+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001811074.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 450958000,
+      "gross_profit": null,
+      "operating_income": 362393000,
+      "net_income": 269980000,
+      "total_assets": 764064000,
+      "total_liabilities": 112353000,
+      "operating_cash_flow": 265163000,
+      "capital_expenditure": 16415000,
+      "free_cash_flow": 248748000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 667422000,
+      "gross_profit": null,
+      "operating_income": 562307000,
+      "net_income": 446362000,
+      "total_assets": 877427000,
+      "total_liabilities": 104540000,
+      "operating_cash_flow": 447149000,
+      "capital_expenditure": 18967000,
+      "free_cash_flow": 428182000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 631595000,
+      "gross_profit": null,
+      "operating_income": 486053000,
+      "net_income": 405645000,
+      "total_assets": 1156398000,
+      "total_liabilities": 113202000,
+      "operating_cash_flow": 418288000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 705823000,
+      "gross_profit": null,
+      "operating_income": 539138000,
+      "net_income": 453960000,
+      "total_assets": 1248020000,
+      "total_liabilities": 115555000,
+      "operating_cash_flow": 490672000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 798190000,
+      "gross_profit": null,
+      "operating_income": 592161000,
+      "net_income": 481376000,
+      "total_assets": 1623278000,
+      "total_liabilities": 164371000,
+      "operating_cash_flow": 545910000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

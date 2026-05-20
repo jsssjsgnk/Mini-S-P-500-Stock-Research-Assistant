@@ -1,0 +1,94 @@
+{
+  "ticker": "BX",
+  "company": "Blackstone Inc.",
+  "cik": "0001393818",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393818.json",
+  "collected_at": "2026-05-20T10:02:03.442279+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393818.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 22577148000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5857397000,
+      "total_assets": 41196408000,
+      "total_liabilities": 19490362000,
+      "operating_cash_flow": 3985988000,
+      "capital_expenditure": 64316000,
+      "free_cash_flow": 3921672000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8517673000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1747631000,
+      "total_assets": 42524227000,
+      "total_liabilities": 22843160000,
+      "operating_cash_flow": 6336253000,
+      "capital_expenditure": 235497000,
+      "free_cash_flow": 6100756000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8022841000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1390880000,
+      "total_assets": 40287530000,
+      "total_liabilities": 22212316000,
+      "operating_cash_flow": 4056906000,
+      "capital_expenditure": 224231000,
+      "free_cash_flow": 3832675000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13229968000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2776508000,
+      "total_assets": 43469875000,
+      "total_liabilities": 23974860000,
+      "operating_cash_flow": 3481662000,
+      "capital_expenditure": 61409000,
+      "free_cash_flow": 3420253000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 14450265000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3019214000,
+      "total_assets": 47708975000,
+      "total_liabilities": 25827803000,
+      "operating_cash_flow": 4663161000,
+      "capital_expenditure": 115703000,
+      "free_cash_flow": 4547458000,
+      "r_and_d_expense": null
+    }
+  ]
+}

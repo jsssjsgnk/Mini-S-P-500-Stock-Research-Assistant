@@ -1,0 +1,94 @@
+{
+  "ticker": "CLX",
+  "company": "Clorox",
+  "cik": "0000021076",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021076.json",
+  "collected_at": "2026-05-20T10:02:35.974363+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021076.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1802000000,
+      "gross_profit": 3199000000,
+      "operating_income": null,
+      "net_income": 97000000,
+      "total_assets": 6334000000,
+      "total_liabilities": 5742000000,
+      "operating_cash_flow": 1276000000,
+      "capital_expenditure": 331000000,
+      "free_cash_flow": 945000000,
+      "r_and_d_expense": 149000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 7107000000,
+      "gross_profit": 2545000000,
+      "operating_income": null,
+      "net_income": 462000000,
+      "total_assets": 6158000000,
+      "total_liabilities": 5429000000,
+      "operating_cash_flow": 786000000,
+      "capital_expenditure": 251000000,
+      "free_cash_flow": 535000000,
+      "r_and_d_expense": 132000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7389000000,
+      "gross_profit": 2908000000,
+      "operating_income": null,
+      "net_income": 149000000,
+      "total_assets": 5945000000,
+      "total_liabilities": 5557000000,
+      "operating_cash_flow": 1158000000,
+      "capital_expenditure": 228000000,
+      "free_cash_flow": 930000000,
+      "r_and_d_expense": 138000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7093000000,
+      "gross_profit": 3048000000,
+      "operating_income": null,
+      "net_income": 280000000,
+      "total_assets": 5751000000,
+      "total_liabilities": 5259000000,
+      "operating_cash_flow": 695000000,
+      "capital_expenditure": 212000000,
+      "free_cash_flow": 483000000,
+      "r_and_d_expense": 126000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 7104000000,
+      "gross_profit": 3213000000,
+      "operating_income": null,
+      "net_income": 810000000,
+      "total_assets": 5561000000,
+      "total_liabilities": 5079000000,
+      "operating_cash_flow": 981000000,
+      "capital_expenditure": 220000000,
+      "free_cash_flow": 761000000,
+      "r_and_d_expense": 121000000
+    }
+  ]
+}

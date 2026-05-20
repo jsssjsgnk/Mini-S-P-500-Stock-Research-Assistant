@@ -1,0 +1,94 @@
+{
+  "ticker": "EXPE",
+  "company": "Expedia Group",
+  "cik": "0001324424",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001324424.json",
+  "collected_at": "2026-05-20T10:03:32.399595+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001324424.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 8598000000,
+      "gross_profit": null,
+      "operating_income": 186000000,
+      "net_income": 12000000,
+      "total_assets": 21548000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3748000000,
+      "capital_expenditure": 673000000,
+      "free_cash_flow": 3075000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 11667000000,
+      "gross_profit": null,
+      "operating_income": 1085000000,
+      "net_income": 352000000,
+      "total_assets": 21561000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3440000000,
+      "capital_expenditure": 662000000,
+      "free_cash_flow": 2778000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12839000000,
+      "gross_profit": null,
+      "operating_income": 1033000000,
+      "net_income": 797000000,
+      "total_assets": 21642000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2690000000,
+      "capital_expenditure": 846000000,
+      "free_cash_flow": 1844000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13691000000,
+      "gross_profit": null,
+      "operating_income": 1319000000,
+      "net_income": 1234000000,
+      "total_assets": 22388000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3085000000,
+      "capital_expenditure": 756000000,
+      "free_cash_flow": 2329000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 14733000000,
+      "gross_profit": null,
+      "operating_income": 1871000000,
+      "net_income": 1294000000,
+      "total_assets": 24452000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3880000000,
+      "capital_expenditure": 770000000,
+      "free_cash_flow": 3110000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

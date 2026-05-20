@@ -1,0 +1,94 @@
+{
+  "ticker": "CPT",
+  "company": "Camden Property Trust",
+  "cik": "0000906345",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000906345.json",
+  "collected_at": "2026-05-20T10:02:13.807661+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000906345.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 10532000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 303907000,
+      "total_assets": 7976784000,
+      "total_liabilities": 3710529000,
+      "operating_cash_flow": 577467000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5188000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 653613000,
+      "total_assets": 9327935000,
+      "total_liabilities": 4271014000,
+      "operating_cash_flow": 744712000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3451000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 403309000,
+      "total_assets": 9383737000,
+      "total_liabilities": 4331966000,
+      "operating_cash_flow": 794950000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7137000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 163293000,
+      "total_assets": 8852144000,
+      "total_liabilities": 4104955000,
+      "operating_cash_flow": 774877000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12967000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 384462000,
+      "total_assets": 9042989000,
+      "total_liabilities": 4604736000,
+      "operating_cash_flow": 826621000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

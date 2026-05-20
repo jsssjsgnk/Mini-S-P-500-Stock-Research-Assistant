@@ -1,0 +1,94 @@
+{
+  "ticker": "URI",
+  "company": "United Rentals",
+  "cik": "0001067701",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067701.json",
+  "collected_at": "2026-05-20T10:06:50.491481+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067701.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2256000000,
+      "gross_profit": 1161000000,
+      "operating_income": 745000000,
+      "net_income": 481000000,
+      "total_assets": 20292000000,
+      "total_liabilities": 14301000000,
+      "operating_cash_flow": 3689000000,
+      "capital_expenditure": 3198000000,
+      "free_cash_flow": 491000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 2501000000,
+      "gross_profit": 1488000000,
+      "operating_income": 1024000000,
+      "net_income": 639000000,
+      "total_assets": 24183000000,
+      "total_liabilities": 17121000000,
+      "operating_cash_flow": 4433000000,
+      "capital_expenditure": 3690000000,
+      "free_cash_flow": 743000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3395000000,
+      "gross_profit": 1562000000,
+      "operating_income": 1063000000,
+      "net_income": 679000000,
+      "total_assets": 25589000000,
+      "total_liabilities": 17459000000,
+      "operating_cash_flow": 4704000000,
+      "capital_expenditure": 3864000000,
+      "free_cash_flow": 840000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3588000000,
+      "gross_profit": 1638000000,
+      "operating_income": 1087000000,
+      "net_income": 689000000,
+      "total_assets": 28163000000,
+      "total_liabilities": 19541000000,
+      "operating_cash_flow": 4546000000,
+      "capital_expenditure": 4130000000,
+      "free_cash_flow": 416000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3695000000,
+      "gross_profit": 1590000000,
+      "operating_income": 1052000000,
+      "net_income": 653000000,
+      "total_assets": 29866000000,
+      "total_liabilities": 20898000000,
+      "operating_cash_flow": 5190000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "LHX",
+  "company": "L3Harris",
+  "cik": "0000202058",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000202058.json",
+  "collected_at": "2026-05-20T10:04:38.101133+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000202058.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 17814000000,
+      "gross_profit": null,
+      "operating_income": 3342000000,
+      "net_income": 1846000000,
+      "total_assets": 34709000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2687000000,
+      "capital_expenditure": 342000000,
+      "free_cash_flow": 2345000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17062000000,
+      "gross_profit": null,
+      "operating_income": 1826000000,
+      "net_income": 1062000000,
+      "total_assets": 33524000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2158000000,
+      "capital_expenditure": 252000000,
+      "free_cash_flow": 1906000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 19419000000,
+      "gross_profit": null,
+      "operating_income": 1426000000,
+      "net_income": 1227000000,
+      "total_assets": 41687000000,
+      "total_liabilities": 22858000000,
+      "operating_cash_flow": 2096000000,
+      "capital_expenditure": 449000000,
+      "free_cash_flow": 1647000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 21325000000,
+      "gross_profit": null,
+      "operating_income": 1918000000,
+      "net_income": 1502000000,
+      "total_assets": 42001000000,
+      "total_liabilities": 22422000000,
+      "operating_cash_flow": 2559000000,
+      "capital_expenditure": 408000000,
+      "free_cash_flow": 2151000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 21865000000,
+      "gross_profit": null,
+      "operating_income": 2110000000,
+      "net_income": 1606000000,
+      "total_assets": 41195000000,
+      "total_liabilities": 21560000000,
+      "operating_cash_flow": 3106000000,
+      "capital_expenditure": 424000000,
+      "free_cash_flow": 2682000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

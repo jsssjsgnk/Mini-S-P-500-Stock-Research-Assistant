@@ -1,0 +1,94 @@
+{
+  "ticker": "ACGL",
+  "company": "Arch Capital Group",
+  "cik": "0000947484",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000947484.json",
+  "collected_at": "2026-05-20T10:01:45.311941+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000947484.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2020,
+      "revenue": 9249980000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2156849000,
+      "total_assets": 45100945000,
+      "total_liabilities": 31545816000,
+      "operating_cash_flow": 3427555000,
+      "capital_expenditure": 41394000,
+      "free_cash_flow": 3386161000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 9614808000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1476933000,
+      "total_assets": 47990507000,
+      "total_liabilities": 35069605000,
+      "operating_cash_flow": 3815227000,
+      "capital_expenditure": 51672000,
+      "free_cash_flow": 3763555000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13634000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4443000000,
+      "total_assets": 58906000000,
+      "total_liabilities": 40551000000,
+      "operating_cash_flow": 5749000000,
+      "capital_expenditure": 52000000,
+      "free_cash_flow": 5697000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 17440000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4312000000,
+      "total_assets": 70906000000,
+      "total_liabilities": 50086000000,
+      "operating_cash_flow": 6673000000,
+      "capital_expenditure": 51000000,
+      "free_cash_flow": 6622000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 19929000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4399000000,
+      "total_assets": 79241000000,
+      "total_liabilities": 55035000000,
+      "operating_cash_flow": 6172000000,
+      "capital_expenditure": 44000000,
+      "free_cash_flow": 6128000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

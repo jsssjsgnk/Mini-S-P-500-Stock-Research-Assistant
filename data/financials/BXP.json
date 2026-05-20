@@ -1,0 +1,94 @@
+{
+  "ticker": "BXP",
+  "company": "BXP, Inc.",
+  "cik": "0001037540",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037540.json",
+  "collected_at": "2026-05-20T10:02:11.828009+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037540.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2888621000,
+      "gross_profit": 1814288000,
+      "operating_income": null,
+      "net_income": 505195000,
+      "total_assets": 22365258000,
+      "total_liabilities": 14322462000,
+      "operating_cash_flow": 1133227000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3108581000,
+      "gross_profit": 1929527000,
+      "operating_income": null,
+      "net_income": 848947000,
+      "total_assets": 24207669000,
+      "total_liabilities": 15837237000,
+      "operating_cash_flow": 1282399000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3273569000,
+      "gross_profit": 1998776000,
+      "operating_income": null,
+      "net_income": 190215000,
+      "total_assets": 26026149000,
+      "total_liabilities": 17833785000,
+      "operating_cash_flow": 1301520000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3407719000,
+      "gross_profit": 2041045000,
+      "operating_income": null,
+      "net_income": 14272000,
+      "total_assets": 26084980000,
+      "total_liabilities": 18137324000,
+      "operating_cash_flow": 1234501000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3482279000,
+      "gross_profit": 2058649000,
+      "operating_income": null,
+      "net_income": 276800000,
+      "total_assets": 26166164000,
+      "total_liabilities": 18473924000,
+      "operating_cash_flow": 1245157000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

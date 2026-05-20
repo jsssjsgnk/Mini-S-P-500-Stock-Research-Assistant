@@ -1,0 +1,94 @@
+{
+  "ticker": "RSG",
+  "company": "Republic Services",
+  "cik": "0001060391",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001060391.json",
+  "collected_at": "2026-05-20T10:06:03.039194+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001060391.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11295000000,
+      "gross_profit": null,
+      "operating_income": 2076200000,
+      "net_income": 1290405000,
+      "total_assets": 24955000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2786700000,
+      "capital_expenditure": 1316300000,
+      "free_cash_flow": 1470400000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 13511300000,
+      "gross_profit": null,
+      "operating_income": 2391700000,
+      "net_income": 1487586000,
+      "total_assets": 29052900000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3190000000,
+      "capital_expenditure": 1454000000,
+      "free_cash_flow": 1736000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 14964500000,
+      "gross_profit": null,
+      "operating_income": 2780200000,
+      "net_income": 1730985000,
+      "total_assets": 31410100000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3617800000,
+      "capital_expenditure": 1631100000,
+      "free_cash_flow": 1986700000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 16032000000,
+      "gross_profit": null,
+      "operating_income": 3196000000,
+      "net_income": 2043173000,
+      "total_assets": 32402000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3936000000,
+      "capital_expenditure": 1855000000,
+      "free_cash_flow": 2081000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 16591000000,
+      "gross_profit": null,
+      "operating_income": 3302000000,
+      "net_income": 2139249000,
+      "total_assets": 34366000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4296000000,
+      "capital_expenditure": 1887000000,
+      "free_cash_flow": 2409000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

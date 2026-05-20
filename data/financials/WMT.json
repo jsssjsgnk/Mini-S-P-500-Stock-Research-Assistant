@@ -1,0 +1,94 @@
+{
+  "ticker": "WMT",
+  "company": "Walmart",
+  "cik": "0000104169",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+  "collected_at": "2026-05-20T10:07:04.135445+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "revenue": 567762000000,
+      "gross_profit": null,
+      "operating_income": 25942000000,
+      "net_income": 13673000000,
+      "total_assets": 244860000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 24181000000,
+      "capital_expenditure": 13106000000,
+      "free_cash_flow": 11075000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 605881000000,
+      "gross_profit": null,
+      "operating_income": 20428000000,
+      "net_income": 11680000000,
+      "total_assets": 243197000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 28841000000,
+      "capital_expenditure": 16857000000,
+      "free_cash_flow": 11984000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 642637000000,
+      "gross_profit": null,
+      "operating_income": 27012000000,
+      "net_income": 15511000000,
+      "total_assets": 252399000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 35726000000,
+      "capital_expenditure": 20606000000,
+      "free_cash_flow": 15120000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 674538000000,
+      "gross_profit": null,
+      "operating_income": 29348000000,
+      "net_income": 19436000000,
+      "total_assets": 260823000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 36443000000,
+      "capital_expenditure": 23783000000,
+      "free_cash_flow": 12660000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": 706413000000,
+      "gross_profit": null,
+      "operating_income": 29825000000,
+      "net_income": 21893000000,
+      "total_assets": 284668000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 41565000000,
+      "capital_expenditure": 26642000000,
+      "free_cash_flow": 14923000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

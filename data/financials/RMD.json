@@ -1,0 +1,94 @@
+{
+  "ticker": "RMD",
+  "company": "ResMed",
+  "cik": "0000943819",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000943819.json",
+  "collected_at": "2026-05-20T10:06:04.409337+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000943819.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3196825000,
+      "gross_profit": 1839100000,
+      "operating_income": 903678000,
+      "net_income": 474505000,
+      "total_assets": 4728125000,
+      "total_liabilities": 1842446000,
+      "operating_cash_flow": 736718000,
+      "capital_expenditure": 102712000,
+      "free_cash_flow": 634006000,
+      "r_and_d_expense": 225284000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3578127000,
+      "gross_profit": 2024311000,
+      "operating_income": 1000286000,
+      "net_income": 779437000,
+      "total_assets": 5095853000,
+      "total_liabilities": 1735102000,
+      "operating_cash_flow": 351147000,
+      "capital_expenditure": 134835000,
+      "free_cash_flow": 216312000,
+      "r_and_d_expense": 253575000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4222993000,
+      "gross_profit": 2355662000,
+      "operating_income": 1131871000,
+      "net_income": 897556000,
+      "total_assets": 6751708000,
+      "total_liabilities": 2621805000,
+      "operating_cash_flow": 693299000,
+      "capital_expenditure": 119672000,
+      "free_cash_flow": 573627000,
+      "r_and_d_expense": 287642000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4685297000,
+      "gross_profit": 2655303000,
+      "operating_income": 1319893000,
+      "net_income": 1020951000,
+      "total_assets": 6872394000,
+      "total_liabilities": 2008351000,
+      "operating_cash_flow": 1401260000,
+      "capital_expenditure": 99460000,
+      "free_cash_flow": 1301800000,
+      "r_and_d_expense": 307525000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5146327000,
+      "gross_profit": 3054970000,
+      "operating_income": 1685363000,
+      "net_income": 1400723000,
+      "total_assets": 8174391000,
+      "total_liabilities": 2206532000,
+      "operating_cash_flow": 1751588000,
+      "capital_expenditure": 89865000,
+      "free_cash_flow": 1661723000,
+      "r_and_d_expense": 331284000
+    }
+  ]
+}

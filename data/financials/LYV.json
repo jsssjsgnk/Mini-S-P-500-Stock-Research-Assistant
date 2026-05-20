@@ -1,0 +1,94 @@
+{
+  "ticker": "LYV",
+  "company": "Live Nation Entertainment",
+  "cik": "0001335258",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001335258.json",
+  "collected_at": "2026-05-20T10:04:45.018035+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001335258.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6268447000,
+      "gross_profit": null,
+      "operating_income": -417858000,
+      "net_income": -650904000,
+      "total_assets": 14402318000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1780568000,
+      "capital_expenditure": 152734000,
+      "free_cash_flow": 1627834000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 16681254000,
+      "gross_profit": null,
+      "operating_income": 732118000,
+      "net_income": 295986000,
+      "total_assets": 16460841000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1832063000,
+      "capital_expenditure": 347206000,
+      "free_cash_flow": 1484857000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 22749073000,
+      "gross_profit": null,
+      "operating_income": 1066203000,
+      "net_income": 563280000,
+      "total_assets": 19074045000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1370794000,
+      "capital_expenditure": 438604000,
+      "free_cash_flow": 932190000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 23155625000,
+      "gross_profit": null,
+      "operating_income": 824510000,
+      "net_income": 896287000,
+      "total_assets": 19638771000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1725175000,
+      "capital_expenditure": 646634000,
+      "free_cash_flow": 1078541000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 25201406000,
+      "gross_profit": null,
+      "operating_income": 1251217000,
+      "net_income": 495972000,
+      "total_assets": 22912533000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1395316000,
+      "capital_expenditure": 1061705000,
+      "free_cash_flow": 333611000,
+      "r_and_d_expense": null
+    }
+  ]
+}

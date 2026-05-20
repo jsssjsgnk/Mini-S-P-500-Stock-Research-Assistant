@@ -1,0 +1,41 @@
+{
+  "ticker": "MTD",
+  "safe_ticker": "MTD",
+  "company": "Mettler Toledo",
+  "cik": "0001037646",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-06",
+  "report_date": "2025-12-31",
+  "accession": "0001037646-26-000011",
+  "primary_document": "mtd-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000011/mtd-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/MTD/filing.html",
+  "text_path": "data/filings_10k/MTD/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/MTD/sections/item_1_business.txt",
+      "characters": 35721
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/MTD/sections/item_1a_risk_factors.txt",
+      "characters": 53769
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/MTD/sections/item_7_mda.txt",
+      "characters": 152102
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:27:47.576905+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

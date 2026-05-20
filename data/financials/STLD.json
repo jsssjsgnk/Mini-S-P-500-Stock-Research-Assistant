@@ -1,0 +1,94 @@
+{
+  "ticker": "STLD",
+  "company": "Steel Dynamics",
+  "cik": "0001022671",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022671.json",
+  "collected_at": "2026-05-20T10:06:24.003122+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022671.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 18376743000,
+      "gross_profit": 5362424000,
+      "operating_income": 4301105000,
+      "net_income": 3246814000,
+      "total_assets": 12531234000,
+      "total_liabilities": 6211063000,
+      "operating_cash_flow": 2204136000,
+      "capital_expenditure": 1006239000,
+      "free_cash_flow": 1197897000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 21469251000,
+      "gross_profit": 6117831000,
+      "operating_income": 5091822000,
+      "net_income": 3879492000,
+      "total_assets": 14159984000,
+      "total_liabilities": 6064179000,
+      "operating_cash_flow": 4460403000,
+      "capital_expenditure": 908902000,
+      "free_cash_flow": 3551501000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 18795316000,
+      "gross_profit": 4045883000,
+      "operating_income": 3151181000,
+      "net_income": 2450882000,
+      "total_assets": 14908420000,
+      "total_liabilities": 6068893000,
+      "operating_cash_flow": 3519928000,
+      "capital_expenditure": 1657905000,
+      "free_cash_flow": 1862023000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 17540390000,
+      "gross_profit": 2802586000,
+      "operating_income": 1943037000,
+      "net_income": 1537134000,
+      "total_assets": 14935233000,
+      "total_liabilities": 5989987000,
+      "operating_cash_flow": 1844503000,
+      "capital_expenditure": 1868006000,
+      "free_cash_flow": -23503000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 18176581000,
+      "gross_profit": 2392183000,
+      "operating_income": 1475986000,
+      "net_income": 1185595000,
+      "total_assets": 16419780000,
+      "total_liabilities": 7489369000,
+      "operating_cash_flow": 1449534000,
+      "capital_expenditure": 948025000,
+      "free_cash_flow": 501509000,
+      "r_and_d_expense": null
+    }
+  ]
+}

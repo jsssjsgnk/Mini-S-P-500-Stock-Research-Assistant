@@ -1,0 +1,94 @@
+{
+  "ticker": "IVZ",
+  "company": "Invesco",
+  "cik": "0000914208",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000914208.json",
+  "collected_at": "2026-05-20T10:04:21.857025+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000914208.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6894500000,
+      "gross_profit": null,
+      "operating_income": 1788200000,
+      "net_income": 1393000000,
+      "total_assets": 32685600000,
+      "total_liabilities": 16006800000,
+      "operating_cash_flow": 1078100000,
+      "capital_expenditure": 108800000,
+      "free_cash_flow": 969300000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6048900000,
+      "gross_profit": null,
+      "operating_income": 1317700000,
+      "net_income": 683900000,
+      "total_assets": 29756800000,
+      "total_liabilities": 12914600000,
+      "operating_cash_flow": 703200000,
+      "capital_expenditure": 192900000,
+      "free_cash_flow": 510300000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5716400000,
+      "gross_profit": null,
+      "operating_income": -434800000,
+      "net_income": -333700000,
+      "total_assets": 28933800000,
+      "total_liabilities": 13017800000,
+      "operating_cash_flow": 1300800000,
+      "capital_expenditure": 164300000,
+      "free_cash_flow": 1136500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6067000000,
+      "gross_profit": null,
+      "operating_income": 832100000,
+      "net_income": 538000000,
+      "total_assets": 27008900000,
+      "total_liabilities": 11340100000,
+      "operating_cash_flow": 1190000000,
+      "capital_expenditure": 69100000,
+      "free_cash_flow": 1120900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6377100000,
+      "gross_profit": null,
+      "operating_income": -695700000,
+      "net_income": -174800000,
+      "total_assets": 27094000000,
+      "total_liabilities": 14089100000,
+      "operating_cash_flow": 1525300000,
+      "capital_expenditure": 84300000,
+      "free_cash_flow": 1441000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

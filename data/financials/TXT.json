@@ -1,0 +1,94 @@
+{
+  "ticker": "TXT",
+  "company": "Textron",
+  "cik": "0000217346",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000217346.json",
+  "collected_at": "2026-05-20T10:06:36.163428+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000217346.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 12382000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 746000000,
+      "total_assets": 15827000000,
+      "total_liabilities": 9012000000,
+      "operating_cash_flow": 1598000000,
+      "capital_expenditure": 375000000,
+      "free_cash_flow": 1223000000,
+      "r_and_d_expense": 619000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12869000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 861000000,
+      "total_assets": 16293000000,
+      "total_liabilities": 9180000000,
+      "operating_cash_flow": 1488000000,
+      "capital_expenditure": 354000000,
+      "free_cash_flow": 1134000000,
+      "r_and_d_expense": 601000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13683000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 921000000,
+      "total_assets": 16856000000,
+      "total_liabilities": 9869000000,
+      "operating_cash_flow": 1266000000,
+      "capital_expenditure": 402000000,
+      "free_cash_flow": 864000000,
+      "r_and_d_expense": 570000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13702000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 824000000,
+      "total_assets": 16838000000,
+      "total_liabilities": 9634000000,
+      "operating_cash_flow": 1014000000,
+      "capital_expenditure": 364000000,
+      "free_cash_flow": 650000000,
+      "r_and_d_expense": 491000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 14799000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 921000000,
+      "total_assets": 18129000000,
+      "total_liabilities": 10254000000,
+      "operating_cash_flow": 1312000000,
+      "capital_expenditure": 383000000,
+      "free_cash_flow": 929000000,
+      "r_and_d_expense": 521000000
+    }
+  ]
+}

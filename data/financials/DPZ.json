@@ -1,0 +1,94 @@
+{
+  "ticker": "DPZ",
+  "company": "Domino's",
+  "cik": "0001286681",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001286681.json",
+  "collected_at": "2026-05-20T10:03:08.610927+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001286681.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2020,
+      "revenue": 4117411000,
+      "gross_profit": 1594493000,
+      "operating_income": 725642000,
+      "net_income": 491296000,
+      "total_assets": 1567168000,
+      "total_liabilities": 4867573000,
+      "operating_cash_flow": 592794000,
+      "capital_expenditure": 88768000,
+      "free_cash_flow": 504026000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4357373000,
+      "gross_profit": 1688242000,
+      "operating_income": 780408000,
+      "net_income": 510467000,
+      "total_assets": 1671816000,
+      "total_liabilities": 5881352000,
+      "operating_cash_flow": 654206000,
+      "capital_expenditure": 94172000,
+      "free_cash_flow": 560034000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4479358000,
+      "gross_profit": 1727417000,
+      "operating_income": 819519000,
+      "net_income": 519118000,
+      "total_assets": 1674899000,
+      "total_liabilities": 5745266000,
+      "operating_cash_flow": 590864000,
+      "capital_expenditure": 105396000,
+      "free_cash_flow": 485468000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4706416000,
+      "gross_profit": 1848502000,
+      "operating_income": 878999000,
+      "net_income": 584170000,
+      "total_assets": 1737013000,
+      "total_liabilities": 5699304000,
+      "operating_cash_flow": 624897000,
+      "capital_expenditure": 112885000,
+      "free_cash_flow": 512012000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4939994000,
+      "gross_profit": 1973560000,
+      "operating_income": 953974000,
+      "net_income": 601704000,
+      "total_assets": 1716459000,
+      "total_liabilities": 5617601000,
+      "operating_cash_flow": 792062000,
+      "capital_expenditure": 120558000,
+      "free_cash_flow": 671504000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "XYZ",
+  "company": "Block, Inc.",
+  "cik": "0001512673",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001512673.json",
+  "collected_at": "2026-05-20T10:02:03.965013+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001512673.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 17661203000,
+      "gross_profit": 4419823000,
+      "operating_income": 161112000,
+      "net_income": 166284000,
+      "total_assets": 13925764000,
+      "total_liabilities": 10612175000,
+      "operating_cash_flow": 847830000,
+      "capital_expenditure": 134320000,
+      "free_cash_flow": 713510000,
+      "r_and_d_expense": 1399079000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17531587000,
+      "gross_profit": 5991892000,
+      "operating_income": -624532000,
+      "net_income": -540747000,
+      "total_assets": 31364340000,
+      "total_liabilities": 14112985000,
+      "operating_cash_flow": 175903000,
+      "capital_expenditure": 170815000,
+      "free_cash_flow": 5088000,
+      "r_and_d_expense": 2135612000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 21915623000,
+      "gross_profit": 7504886000,
+      "operating_income": -278839000,
+      "net_income": 9772000,
+      "total_assets": 34069893000,
+      "total_liabilities": 15377057000,
+      "operating_cash_flow": 100961000,
+      "capital_expenditure": 151151000,
+      "free_cash_flow": -50190000,
+      "r_and_d_expense": 2720819000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 24121053000,
+      "gross_profit": 8889036000,
+      "operating_income": 892327000,
+      "net_income": 2897047000,
+      "total_assets": 36777595000,
+      "total_liabilities": 15542633000,
+      "operating_cash_flow": 1707350000,
+      "capital_expenditure": 153947000,
+      "free_cash_flow": 1553403000,
+      "r_and_d_expense": 2914415000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 24193683000,
+      "gross_profit": 10359929000,
+      "operating_income": 1708406000,
+      "net_income": 1305636000,
+      "total_assets": 39549887000,
+      "total_liabilities": 17380005000,
+      "operating_cash_flow": 2579714000,
+      "capital_expenditure": 155038000,
+      "free_cash_flow": 2424676000,
+      "r_and_d_expense": 2907889000
+    }
+  ]
+}

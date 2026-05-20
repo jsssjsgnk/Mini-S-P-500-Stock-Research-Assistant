@@ -1,0 +1,94 @@
+{
+  "ticker": "CHTR",
+  "company": "Charter Communications",
+  "cik": "0001091667",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001091667.json",
+  "collected_at": "2026-05-20T10:02:26.649753+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001091667.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 51682000000,
+      "gross_profit": null,
+      "operating_income": 10526000000,
+      "net_income": 4654000000,
+      "total_assets": 142491000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 16239000000,
+      "capital_expenditure": 7635000000,
+      "free_cash_flow": 8604000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 54022000000,
+      "gross_profit": null,
+      "operating_income": 11962000000,
+      "net_income": 5055000000,
+      "total_assets": 144523000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 14925000000,
+      "capital_expenditure": 9376000000,
+      "free_cash_flow": 5549000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 54607000000,
+      "gross_profit": null,
+      "operating_income": 12559000000,
+      "net_income": 4557000000,
+      "total_assets": 147193000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 14433000000,
+      "capital_expenditure": 11115000000,
+      "free_cash_flow": 3318000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 55085000000,
+      "gross_profit": null,
+      "operating_income": 13118000000,
+      "net_income": 5083000000,
+      "total_assets": 150020000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 14430000000,
+      "capital_expenditure": 11269000000,
+      "free_cash_flow": 3161000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 54774000000,
+      "gross_profit": null,
+      "operating_income": 12908000000,
+      "net_income": 4987000000,
+      "total_assets": 154213000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 16077000000,
+      "capital_expenditure": 11659000000,
+      "free_cash_flow": 4418000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

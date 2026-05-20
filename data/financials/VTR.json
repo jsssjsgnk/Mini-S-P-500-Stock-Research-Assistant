@@ -1,0 +1,94 @@
+{
+  "ticker": "VTR",
+  "company": "Ventas",
+  "cik": "0000740260",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000740260.json",
+  "collected_at": "2026-05-20T10:06:54.649606+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000740260.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3828007000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 56559000,
+      "total_assets": 24717786000,
+      "total_liabilities": 13491743000,
+      "operating_cash_flow": 1026116000,
+      "capital_expenditure": 1802021000,
+      "free_cash_flow": -775905000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4129193000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -40931000,
+      "total_assets": 24157840000,
+      "total_liabilities": 13671513000,
+      "operating_cash_flow": 1120163000,
+      "capital_expenditure": 900696000,
+      "free_cash_flow": 219467000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4497827000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -30297000,
+      "total_assets": 24725433000,
+      "total_liabilities": 14878392000,
+      "operating_cash_flow": 1119873000,
+      "capital_expenditure": 649471000,
+      "free_cash_flow": 470402000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4924266000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 88351000,
+      "total_assets": 26186906000,
+      "total_liabilities": 15047081000,
+      "operating_cash_flow": 1329625000,
+      "capital_expenditure": 2529803000,
+      "free_cash_flow": -1200178000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5833980000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 261518000,
+      "total_assets": 27591945000,
+      "total_liabilities": 14630983000,
+      "operating_cash_flow": 1646726000,
+      "capital_expenditure": 2928069000,
+      "free_cash_flow": -1281343000,
+      "r_and_d_expense": null
+    }
+  ]
+}

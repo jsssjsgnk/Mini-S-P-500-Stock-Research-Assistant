@@ -1,0 +1,94 @@
+{
+  "ticker": "WFC",
+  "company": "Wells Fargo",
+  "cik": "0000072971",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+  "collected_at": "2026-05-20T10:07:08.703509+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 21548000000,
+      "total_assets": 1948068000000,
+      "total_liabilities": 1757958000000,
+      "operating_cash_flow": -11525000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 13182000000,
+      "total_assets": 1881016000000,
+      "total_liabilities": 1699141000000,
+      "operating_cash_flow": 27048000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 19142000000,
+      "total_assets": 1932468000000,
+      "total_liabilities": 1745025000000,
+      "operating_cash_flow": 40358000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 19722000000,
+      "total_assets": 1929845000000,
+      "total_liabilities": 1748779000000,
+      "operating_cash_flow": 3035000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 21338000000,
+      "total_assets": 2148631000000,
+      "total_liabilities": 1965593000000,
+      "operating_cash_flow": -19001000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

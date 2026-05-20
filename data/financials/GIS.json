@@ -1,0 +1,94 @@
+{
+  "ticker": "GIS",
+  "company": "General Mills",
+  "cik": "0000040704",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040704.json",
+  "collected_at": "2026-05-20T10:03:53.308323+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040704.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4523600000,
+      "gross_profit": 1582900000,
+      "operating_income": 3144800000,
+      "net_income": 416800000,
+      "total_assets": 31841900000,
+      "total_liabilities": 21463800000,
+      "operating_cash_flow": 2983200000,
+      "capital_expenditure": 530800000,
+      "free_cash_flow": 2452400000,
+      "r_and_d_expense": 239300000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4891200000,
+      "gross_profit": 1769900000,
+      "operating_income": 3475800000,
+      "net_income": 822800000,
+      "total_assets": 31090100000,
+      "total_liabilities": 20302100000,
+      "operating_cash_flow": 3316100000,
+      "capital_expenditure": 568700000,
+      "free_cash_flow": 2747400000,
+      "r_and_d_expense": 243100000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5030000000,
+      "gross_profit": 1728200000,
+      "operating_income": 3433800000,
+      "net_income": 614900000,
+      "total_assets": 31451700000,
+      "total_liabilities": 20751700000,
+      "operating_cash_flow": 2778600000,
+      "capital_expenditure": 689500000,
+      "free_cash_flow": 2089100000,
+      "r_and_d_expense": 257600000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4713900000,
+      "gross_profit": 1688300000,
+      "operating_income": 3431700000,
+      "net_income": 557500000,
+      "total_assets": 31469900000,
+      "total_liabilities": 21821400000,
+      "operating_cash_flow": 3302600000,
+      "capital_expenditure": 774100000,
+      "free_cash_flow": 2528500000,
+      "r_and_d_expense": 257800000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4556200000,
+      "gross_profit": 1474000000,
+      "operating_income": 3304800000,
+      "net_income": 294000000,
+      "total_assets": 33071100000,
+      "total_liabilities": 23859900000,
+      "operating_cash_flow": 2918200000,
+      "capital_expenditure": 625300000,
+      "free_cash_flow": 2292900000,
+      "r_and_d_expense": 256600000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "ESS",
+  "company": "Essex Property Trust",
+  "cik": "0000920522",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000920522.json",
+  "collected_at": "2026-05-20T10:03:26.849323+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000920522.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 9138000,
+      "gross_profit": null,
+      "operating_income": 529995000,
+      "net_income": 515691000,
+      "total_assets": 12997873000,
+      "total_liabilities": 6786699000,
+      "operating_cash_flow": 905259000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 11139000,
+      "gross_profit": null,
+      "operating_income": 595229000,
+      "net_income": 432985000,
+      "total_assets": 12372905000,
+      "total_liabilities": 6450639000,
+      "operating_cash_flow": 975649000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 11131000,
+      "gross_profit": null,
+      "operating_income": 584342000,
+      "net_income": 430708000,
+      "total_assets": 12361427000,
+      "total_liabilities": 6735244000,
+      "operating_cash_flow": 980064000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 10265000,
+      "gross_profit": 1244659000,
+      "operating_income": 703095000,
+      "net_income": 811306000,
+      "total_assets": 12927359000,
+      "total_liabilities": 7176120000,
+      "operating_cash_flow": 1068305000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9381000,
+      "gross_profit": 1318978000,
+      "operating_income": 899316000,
+      "net_income": 702773000,
+      "total_assets": 13159009000,
+      "total_liabilities": 7422114000,
+      "operating_cash_flow": 1074423000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

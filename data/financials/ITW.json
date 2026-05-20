@@ -1,0 +1,94 @@
+{
+  "ticker": "ITW",
+  "company": "Illinois Tool Works",
+  "cik": "0000049826",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000049826.json",
+  "collected_at": "2026-05-20T10:04:14.299066+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000049826.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 14455000000,
+      "gross_profit": null,
+      "operating_income": 3477000000,
+      "net_income": 2694000000,
+      "total_assets": 16077000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2557000000,
+      "capital_expenditure": 296000000,
+      "free_cash_flow": 2261000000,
+      "r_and_d_expense": 239000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 15932000000,
+      "gross_profit": null,
+      "operating_income": 3790000000,
+      "net_income": 3034000000,
+      "total_assets": 15422000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2348000000,
+      "capital_expenditure": 412000000,
+      "free_cash_flow": 1936000000,
+      "r_and_d_expense": 269000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 16107000000,
+      "gross_profit": null,
+      "operating_income": 4040000000,
+      "net_income": 2957000000,
+      "total_assets": 15518000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3539000000,
+      "capital_expenditure": 455000000,
+      "free_cash_flow": 3084000000,
+      "r_and_d_expense": 284000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15898000000,
+      "gross_profit": null,
+      "operating_income": 4264000000,
+      "net_income": 3488000000,
+      "total_assets": 15067000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3281000000,
+      "capital_expenditure": 437000000,
+      "free_cash_flow": 2844000000,
+      "r_and_d_expense": 292000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 16044000000,
+      "gross_profit": null,
+      "operating_income": 4216000000,
+      "net_income": 3066000000,
+      "total_assets": 16148000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3126000000,
+      "capital_expenditure": 419000000,
+      "free_cash_flow": 2707000000,
+      "r_and_d_expense": 302000000
+    }
+  ]
+}

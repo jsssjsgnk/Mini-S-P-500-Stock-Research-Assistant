@@ -1,0 +1,94 @@
+{
+  "ticker": "MAR",
+  "company": "Marriott International",
+  "cik": "0001048286",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048286.json",
+  "collected_at": "2026-05-20T10:04:51.597278+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048286.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 13857000000,
+      "gross_profit": null,
+      "operating_income": 1750000000,
+      "net_income": 1099000000,
+      "total_assets": 25553000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1177000000,
+      "capital_expenditure": 183000000,
+      "free_cash_flow": 994000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 20773000000,
+      "gross_profit": null,
+      "operating_income": 3462000000,
+      "net_income": 2358000000,
+      "total_assets": 24815000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2363000000,
+      "capital_expenditure": 332000000,
+      "free_cash_flow": 2031000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 23713000000,
+      "gross_profit": null,
+      "operating_income": 3864000000,
+      "net_income": 3083000000,
+      "total_assets": 25674000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3170000000,
+      "capital_expenditure": 452000000,
+      "free_cash_flow": 2718000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 25100000000,
+      "gross_profit": null,
+      "operating_income": 3767000000,
+      "net_income": 2375000000,
+      "total_assets": 26182000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2749000000,
+      "capital_expenditure": 750000000,
+      "free_cash_flow": 1999000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 26186000000,
+      "gross_profit": null,
+      "operating_income": 4141000000,
+      "net_income": 2601000000,
+      "total_assets": 27540000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3212000000,
+      "capital_expenditure": 604000000,
+      "free_cash_flow": 2608000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

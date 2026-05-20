@@ -1,0 +1,94 @@
+{
+  "ticker": "VST",
+  "company": "Vistra Corp.",
+  "cik": "0001692819",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001692819.json",
+  "collected_at": "2026-05-20T10:07:00.818743+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001692819.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 17700000000,
+      "gross_profit": null,
+      "operating_income": -1515000000,
+      "net_income": -1274000000,
+      "total_assets": 29683000000,
+      "total_liabilities": 21391000000,
+      "operating_cash_flow": -206000000,
+      "capital_expenditure": 1033000000,
+      "free_cash_flow": -1239000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 15631000000,
+      "gross_profit": null,
+      "operating_income": -1177000000,
+      "net_income": -1227000000,
+      "total_assets": 32787000000,
+      "total_liabilities": 27869000000,
+      "operating_cash_flow": 485000000,
+      "capital_expenditure": 1301000000,
+      "free_cash_flow": -816000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13804000000,
+      "gross_profit": null,
+      "operating_income": 2661000000,
+      "net_income": 1493000000,
+      "total_assets": 32966000000,
+      "total_liabilities": 27644000000,
+      "operating_cash_flow": 5453000000,
+      "capital_expenditure": 1676000000,
+      "free_cash_flow": 3777000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 14761000000,
+      "gross_profit": null,
+      "operating_income": 4081000000,
+      "net_income": 2659000000,
+      "total_assets": 37770000000,
+      "total_liabilities": 32187000000,
+      "operating_cash_flow": 4563000000,
+      "capital_expenditure": 2078000000,
+      "free_cash_flow": 2485000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17586000000,
+      "gross_profit": null,
+      "operating_income": 1906000000,
+      "net_income": 944000000,
+      "total_assets": 41550000000,
+      "total_liabilities": 36440000000,
+      "operating_cash_flow": 4070000000,
+      "capital_expenditure": 2752000000,
+      "free_cash_flow": 1318000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "VRT",
+  "company": "Vertiv",
+  "cik": "0001674101",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001674101.json",
+  "collected_at": "2026-05-20T10:06:58.194277+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001674101.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4998100000,
+      "gross_profit": null,
+      "operating_income": 259900000,
+      "net_income": 119600000,
+      "total_assets": 6939600000,
+      "total_liabilities": 5521900000,
+      "operating_cash_flow": 210900000,
+      "capital_expenditure": 73400000,
+      "free_cash_flow": 137500000,
+      "r_and_d_expense": 266400000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5691500000,
+      "gross_profit": null,
+      "operating_income": 223400000,
+      "net_income": 76600000,
+      "total_assets": 7095700000,
+      "total_liabilities": 5653800000,
+      "operating_cash_flow": -152800000,
+      "capital_expenditure": 100000000,
+      "free_cash_flow": -252800000,
+      "r_and_d_expense": 282000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6863200000,
+      "gross_profit": null,
+      "operating_income": 872200000,
+      "net_income": 460200000,
+      "total_assets": 7998500000,
+      "total_liabilities": 5983600000,
+      "operating_cash_flow": 900500000,
+      "capital_expenditure": 127900000,
+      "free_cash_flow": 772600000,
+      "r_and_d_expense": 303500000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8011800000,
+      "gross_profit": null,
+      "operating_income": 1367400000,
+      "net_income": 495800000,
+      "total_assets": 9132500000,
+      "total_liabilities": 6698200000,
+      "operating_cash_flow": 1319300000,
+      "capital_expenditure": 167000000,
+      "free_cash_flow": 1152300000,
+      "r_and_d_expense": 352100000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 10229900000,
+      "gross_profit": null,
+      "operating_income": 1829700000,
+      "net_income": 1332800000,
+      "total_assets": 12212400000,
+      "total_liabilities": 8271100000,
+      "operating_cash_flow": 2113800000,
+      "capital_expenditure": 220000000,
+      "free_cash_flow": 1893800000,
+      "r_and_d_expense": 441700000
+    }
+  ]
+}

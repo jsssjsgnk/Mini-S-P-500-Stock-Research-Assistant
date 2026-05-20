@@ -1,0 +1,94 @@
+{
+  "ticker": "OTIS",
+  "company": "Otis Worldwide",
+  "cik": "0001781335",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001781335.json",
+  "collected_at": "2026-05-20T10:05:32.648166+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001781335.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 14298000000,
+      "gross_profit": null,
+      "operating_income": 2108000000,
+      "net_income": 1246000000,
+      "total_assets": 12279000000,
+      "total_liabilities": 15263000000,
+      "operating_cash_flow": 1750000000,
+      "capital_expenditure": 156000000,
+      "free_cash_flow": 1594000000,
+      "r_and_d_expense": 159000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 13685000000,
+      "gross_profit": null,
+      "operating_income": 2033000000,
+      "net_income": 1253000000,
+      "total_assets": 9819000000,
+      "total_liabilities": 14483000000,
+      "operating_cash_flow": 1560000000,
+      "capital_expenditure": 115000000,
+      "free_cash_flow": 1445000000,
+      "r_and_d_expense": 150000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 14209000000,
+      "gross_profit": null,
+      "operating_income": 2186000000,
+      "net_income": 1406000000,
+      "total_assets": 10117000000,
+      "total_liabilities": 14837000000,
+      "operating_cash_flow": 1627000000,
+      "capital_expenditure": 138000000,
+      "free_cash_flow": 1489000000,
+      "r_and_d_expense": 144000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 14261000000,
+      "gross_profit": null,
+      "operating_income": 2008000000,
+      "net_income": 1645000000,
+      "total_assets": 11316000000,
+      "total_liabilities": 16044000000,
+      "operating_cash_flow": 1563000000,
+      "capital_expenditure": 126000000,
+      "free_cash_flow": 1437000000,
+      "r_and_d_expense": 152000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 14431000000,
+      "gross_profit": null,
+      "operating_income": 2133000000,
+      "net_income": 1384000000,
+      "total_assets": 10653000000,
+      "total_liabilities": 15924000000,
+      "operating_cash_flow": 1596000000,
+      "capital_expenditure": 152000000,
+      "free_cash_flow": 1444000000,
+      "r_and_d_expense": 152000000
+    }
+  ]
+}

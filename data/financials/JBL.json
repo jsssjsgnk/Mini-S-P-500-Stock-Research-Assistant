@@ -1,0 +1,94 @@
+{
+  "ticker": "JBL",
+  "company": "Jabil",
+  "cik": "0000898293",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
+  "collected_at": "2026-05-20T10:04:24.993077+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 29285000000,
+      "gross_profit": 2359000000,
+      "operating_income": 1055000000,
+      "net_income": 696000000,
+      "total_assets": 16654000000,
+      "total_liabilities": 14517000000,
+      "operating_cash_flow": 1433000000,
+      "capital_expenditure": 1159000000,
+      "free_cash_flow": 274000000,
+      "r_and_d_expense": 34000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 33478000000,
+      "gross_profit": 2632000000,
+      "operating_income": 1393000000,
+      "net_income": 996000000,
+      "total_assets": 19717000000,
+      "total_liabilities": 17265000000,
+      "operating_cash_flow": 1651000000,
+      "capital_expenditure": 1385000000,
+      "free_cash_flow": 266000000,
+      "r_and_d_expense": 33000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 34702000000,
+      "gross_profit": 2867000000,
+      "operating_income": 1537000000,
+      "net_income": 818000000,
+      "total_assets": 19424000000,
+      "total_liabilities": 16557000000,
+      "operating_cash_flow": 1734000000,
+      "capital_expenditure": 1030000000,
+      "free_cash_flow": 704000000,
+      "r_and_d_expense": 34000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 28883000000,
+      "gross_profit": 2676000000,
+      "operating_income": 2013000000,
+      "net_income": 1388000000,
+      "total_assets": 17351000000,
+      "total_liabilities": 15614000000,
+      "operating_cash_flow": 1716000000,
+      "capital_expenditure": 784000000,
+      "free_cash_flow": 932000000,
+      "r_and_d_expense": 39000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 29802000000,
+      "gross_profit": 2646000000,
+      "operating_income": 1182000000,
+      "net_income": 657000000,
+      "total_assets": 18543000000,
+      "total_liabilities": 17026000000,
+      "operating_cash_flow": 1640000000,
+      "capital_expenditure": 468000000,
+      "free_cash_flow": 1172000000,
+      "r_and_d_expense": 26000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "NXPI",
+  "company": "NXP Semiconductors",
+  "cik": "0001413447",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001413447.json",
+  "collected_at": "2026-05-20T10:05:26.619131+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001413447.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11063000000,
+      "gross_profit": 6067000000,
+      "operating_income": 2583000000,
+      "net_income": 1871000000,
+      "total_assets": 20864000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3077000000,
+      "capital_expenditure": 767000000,
+      "free_cash_flow": 2310000000,
+      "r_and_d_expense": 1936000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 13205000000,
+      "gross_profit": 7517000000,
+      "operating_income": 3797000000,
+      "net_income": 2787000000,
+      "total_assets": 23236000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3895000000,
+      "capital_expenditure": 1063000000,
+      "free_cash_flow": 2832000000,
+      "r_and_d_expense": 2148000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13276000000,
+      "gross_profit": 7553000000,
+      "operating_income": 3661000000,
+      "net_income": 2797000000,
+      "total_assets": 24353000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3513000000,
+      "capital_expenditure": 827000000,
+      "free_cash_flow": 2686000000,
+      "r_and_d_expense": 2418000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 12614000000,
+      "gross_profit": 7119000000,
+      "operating_income": 3417000000,
+      "net_income": 2510000000,
+      "total_assets": 24385000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2782000000,
+      "capital_expenditure": 727000000,
+      "free_cash_flow": 2055000000,
+      "r_and_d_expense": 2347000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12269000000,
+      "gross_profit": 6716000000,
+      "operating_income": 3047000000,
+      "net_income": 2021000000,
+      "total_assets": 26560000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2820000000,
+      "capital_expenditure": 397000000,
+      "free_cash_flow": 2423000000,
+      "r_and_d_expense": 2360000000
+    }
+  ]
+}

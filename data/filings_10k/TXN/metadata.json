@@ -1,0 +1,41 @@
+{
+  "ticker": "TXN",
+  "safe_ticker": "TXN",
+  "company": "Texas Instruments",
+  "cik": "0000097476",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-06",
+  "report_date": "2025-12-31",
+  "accession": "0000097476-26-000059",
+  "primary_document": "txn-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/TXN/filing.html",
+  "text_path": "data/filings_10k/TXN/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/TXN/sections/item_1_business.txt",
+      "characters": 20314
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/TXN/sections/item_1a_risk_factors.txt",
+      "characters": 27435
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/TXN/sections/item_7_mda.txt",
+      "characters": 17823
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:30:38.280141+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

@@ -1,0 +1,41 @@
+{
+  "ticker": "TRMB",
+  "safe_ticker": "TRMB",
+  "company": "Trimble Inc.",
+  "cik": "0000864749",
+  "form": "10-K",
+  "filing_year": 2026,
+  "filing_date": "2026-02-25",
+  "report_date": "2026-01-02",
+  "accession": "0000864749-26-000015",
+  "primary_document": "trmb-20260102.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000015/trmb-20260102.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/TRMB/filing.html",
+  "text_path": "data/filings_10k/TRMB/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/TRMB/sections/item_1_business.txt",
+      "characters": 45509
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/TRMB/sections/item_1a_risk_factors.txt",
+      "characters": 76510
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/TRMB/sections/item_7_mda.txt",
+      "characters": 168444
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:30:48.354056+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

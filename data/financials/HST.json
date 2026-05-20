@@ -1,0 +1,94 @@
+{
+  "ticker": "HST",
+  "company": "Host Hotels & Resorts",
+  "cik": "0001070750",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070750.json",
+  "collected_at": "2026-05-20T10:04:06.200665+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070750.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2890000000,
+      "gross_profit": null,
+      "operating_income": -250000000,
+      "net_income": -11000000,
+      "total_assets": 12352000000,
+      "total_liabilities": 5780000000,
+      "operating_cash_flow": 292000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4907000000,
+      "gross_profit": null,
+      "operating_income": 775000000,
+      "net_income": 633000000,
+      "total_assets": 12269000000,
+      "total_liabilities": 5390000000,
+      "operating_cash_flow": 1416000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5311000000,
+      "gross_profit": null,
+      "operating_income": 827000000,
+      "net_income": 740000000,
+      "total_assets": 12243000000,
+      "total_liabilities": 5417000000,
+      "operating_cash_flow": 1441000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 5684000000,
+      "gross_profit": null,
+      "operating_income": 875000000,
+      "net_income": 697000000,
+      "total_assets": 13048000000,
+      "total_liabilities": 6271000000,
+      "operating_cash_flow": 1498000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6114000000,
+      "gross_profit": null,
+      "operating_income": 855000000,
+      "net_income": 765000000,
+      "total_assets": 13049000000,
+      "total_liabilities": 6317000000,
+      "operating_cash_flow": 1510000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

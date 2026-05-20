@@ -1,0 +1,94 @@
+{
+  "ticker": "OXY",
+  "company": "Occidental Petroleum",
+  "cik": "0000797468",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000797468.json",
+  "collected_at": "2026-05-20T10:05:28.532300+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000797468.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 25959000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2322000000,
+      "total_assets": 75036000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 10434000000,
+      "capital_expenditure": 2870000000,
+      "free_cash_flow": 7564000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 36234000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 13304000000,
+      "total_assets": 72609000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 16810000000,
+      "capital_expenditure": 4497000000,
+      "free_cash_flow": 12313000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 28325000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4696000000,
+      "total_assets": 74008000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 12308000000,
+      "capital_expenditure": 6270000000,
+      "free_cash_flow": 6038000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 27413000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3078000000,
+      "total_assets": 85445000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 11439000000,
+      "capital_expenditure": 7018000000,
+      "free_cash_flow": 4421000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 21569000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2369000000,
+      "total_assets": 84186000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 10532000000,
+      "capital_expenditure": 6427000000,
+      "free_cash_flow": 4105000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

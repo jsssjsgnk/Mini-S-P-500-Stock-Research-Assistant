@@ -1,0 +1,94 @@
+{
+  "ticker": "CL",
+  "company": "Colgate-Palmolive",
+  "cik": "0000021665",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021665.json",
+  "collected_at": "2026-05-20T10:02:41.645975+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021665.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 17421000000,
+      "gross_profit": 10375000000,
+      "operating_income": 3332000000,
+      "net_income": 2166000000,
+      "total_assets": 15040000000,
+      "total_liabilities": 14069000000,
+      "operating_cash_flow": 3325000000,
+      "capital_expenditure": 567000000,
+      "free_cash_flow": 2758000000,
+      "r_and_d_expense": 307000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17967000000,
+      "gross_profit": 10248000000,
+      "operating_income": 2893000000,
+      "net_income": 1785000000,
+      "total_assets": 15731000000,
+      "total_liabilities": 14925000000,
+      "operating_cash_flow": 2556000000,
+      "capital_expenditure": 696000000,
+      "free_cash_flow": 1860000000,
+      "r_and_d_expense": 320000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 19457000000,
+      "gross_profit": 11326000000,
+      "operating_income": 3984000000,
+      "net_income": 2300000000,
+      "total_assets": 16393000000,
+      "total_liabilities": 15436000000,
+      "operating_cash_flow": 3745000000,
+      "capital_expenditure": 705000000,
+      "free_cash_flow": 3040000000,
+      "r_and_d_expense": 343000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 20101000000,
+      "gross_profit": 12161000000,
+      "operating_income": 4268000000,
+      "net_income": 2889000000,
+      "total_assets": 16046000000,
+      "total_liabilities": 15502000000,
+      "operating_cash_flow": 4107000000,
+      "capital_expenditure": 561000000,
+      "free_cash_flow": 3546000000,
+      "r_and_d_expense": 355000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 20382000000,
+      "gross_profit": 12251000000,
+      "operating_income": 3306000000,
+      "net_income": 2132000000,
+      "total_assets": 16330000000,
+      "total_liabilities": 15965000000,
+      "operating_cash_flow": 4198000000,
+      "capital_expenditure": 564000000,
+      "free_cash_flow": 3634000000,
+      "r_and_d_expense": 366000000
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ticker": "ORLY",
+  "safe_ticker": "ORLY",
+  "company": "O’Reilly Automotive",
+  "cik": "0000898173",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-27",
+  "report_date": "2025-12-31",
+  "accession": "0000898173-26-000009",
+  "primary_document": "orly-20251231x10k.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/898173/000089817326000009/orly-20251231x10k.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/ORLY/filing.html",
+  "text_path": "data/filings_10k/ORLY/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/ORLY/sections/item_1_business.txt",
+      "characters": 53925
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/ORLY/sections/item_1a_risk_factors.txt",
+      "characters": 30232
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/ORLY/sections/item_7_mda.txt",
+      "characters": 31808
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:28:33.081120+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

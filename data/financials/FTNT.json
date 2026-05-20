@@ -1,0 +1,94 @@
+{
+  "ticker": "FTNT",
+  "company": "Fortinet",
+  "cik": "0001262039",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001262039.json",
+  "collected_at": "2026-05-20T10:03:43.161600+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001262039.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3342200000,
+      "gross_profit": 2559200000,
+      "operating_income": 650400000,
+      "net_income": 606800000,
+      "total_assets": 5919100000,
+      "total_liabilities": 5120700000,
+      "operating_cash_flow": 1499700000,
+      "capital_expenditure": 295900000,
+      "free_cash_flow": 1203800000,
+      "r_and_d_expense": 424200000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4417400000,
+      "gross_profit": 3332500000,
+      "operating_income": 969600000,
+      "net_income": 857300000,
+      "total_assets": 6228000000,
+      "total_liabilities": 6509600000,
+      "operating_cash_flow": 1730600000,
+      "capital_expenditure": 281200000,
+      "free_cash_flow": 1449400000,
+      "r_and_d_expense": 512400000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5304800000,
+      "gross_profit": 4067600000,
+      "operating_income": 1241100000,
+      "net_income": 1147800000,
+      "total_assets": 7258900000,
+      "total_liabilities": 7722300000,
+      "operating_cash_flow": 1935500000,
+      "capital_expenditure": 204100000,
+      "free_cash_flow": 1731400000,
+      "r_and_d_expense": 613800000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 5955800000,
+      "gross_profit": 4798200000,
+      "operating_income": 1803400000,
+      "net_income": 1745200000,
+      "total_assets": 9763100000,
+      "total_liabilities": 8269300000,
+      "operating_cash_flow": 2258100000,
+      "capital_expenditure": 378900000,
+      "free_cash_flow": 1879200000,
+      "r_and_d_expense": 716800000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6799600000,
+      "gross_profit": 5470700000,
+      "operating_income": 2084700000,
+      "net_income": 1853400000,
+      "total_assets": 10389200000,
+      "total_liabilities": 9151700000,
+      "operating_cash_flow": 2590600000,
+      "capital_expenditure": 364800000,
+      "free_cash_flow": 2225800000,
+      "r_and_d_expense": 815500000
+    }
+  ]
+}

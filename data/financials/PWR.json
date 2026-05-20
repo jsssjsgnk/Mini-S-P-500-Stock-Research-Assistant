@@ -1,0 +1,94 @@
+{
+  "ticker": "PWR",
+  "company": "Quanta Services",
+  "cik": "0001050915",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050915.json",
+  "collected_at": "2026-05-20T10:05:53.967043+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050915.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 12980213000,
+      "gross_profit": 1953259000,
+      "operating_income": 663521000,
+      "net_income": 485956000,
+      "total_assets": 12855189000,
+      "total_liabilities": 7738268000,
+      "operating_cash_flow": 582390000,
+      "capital_expenditure": 385852000,
+      "free_cash_flow": 196538000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17073903000,
+      "gross_profit": 2529155000,
+      "operating_income": 872058000,
+      "net_income": 491189000,
+      "total_assets": 13464337000,
+      "total_liabilities": 8065518000,
+      "operating_cash_flow": 1130312000,
+      "capital_expenditure": 427630000,
+      "free_cash_flow": 702682000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 20882206000,
+      "gross_profit": 2937086000,
+      "operating_income": 1127976000,
+      "net_income": 744689000,
+      "total_assets": 16237225000,
+      "total_liabilities": 9953870000,
+      "operating_cash_flow": 1575952000,
+      "capital_expenditure": 434803000,
+      "free_cash_flow": 1141149000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 23672795000,
+      "gross_profit": 3510761000,
+      "operating_income": 1346468000,
+      "net_income": 904824000,
+      "total_assets": 18683894000,
+      "total_liabilities": 11354177000,
+      "operating_cash_flow": 2081196000,
+      "capital_expenditure": 604078000,
+      "free_cash_flow": 1477118000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 28479697000,
+      "gross_profit": 4275081000,
+      "operating_income": 1611509000,
+      "net_income": 1028378000,
+      "total_assets": 24926901000,
+      "total_liabilities": 15899027000,
+      "operating_cash_flow": 2229970000,
+      "capital_expenditure": 609154000,
+      "free_cash_flow": 1620816000,
+      "r_and_d_expense": null
+    }
+  ]
+}

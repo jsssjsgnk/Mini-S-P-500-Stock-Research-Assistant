@@ -1,0 +1,94 @@
+{
+  "ticker": "HCA",
+  "company": "HCA Healthcare",
+  "cik": "0000860730",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000860730.json",
+  "collected_at": "2026-05-20T10:04:00.560854+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000860730.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 58752000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6956000000,
+      "total_assets": 50742000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8959000000,
+      "capital_expenditure": 3577000000,
+      "free_cash_flow": 5382000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 60233000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5643000000,
+      "total_assets": 52438000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8522000000,
+      "capital_expenditure": 4395000000,
+      "free_cash_flow": 4127000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 64968000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5242000000,
+      "total_assets": 56211000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9431000000,
+      "capital_expenditure": 4744000000,
+      "free_cash_flow": 4687000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 70603000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5760000000,
+      "total_assets": 59513000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 10514000000,
+      "capital_expenditure": 4875000000,
+      "free_cash_flow": 5639000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 75600000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6784000000,
+      "total_assets": 60720000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 12636000000,
+      "capital_expenditure": 4944000000,
+      "free_cash_flow": 7692000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

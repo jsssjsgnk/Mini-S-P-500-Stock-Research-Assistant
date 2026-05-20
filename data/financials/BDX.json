@@ -1,0 +1,94 @@
+{
+  "ticker": "BDX",
+  "company": "Becton Dickinson",
+  "cik": "0000010795",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000010795.json",
+  "collected_at": "2026-05-20T10:01:59.562667+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000010795.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 20248000000,
+      "gross_profit": null,
+      "operating_income": 2799000000,
+      "net_income": 2092000000,
+      "total_assets": 53866000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4647000000,
+      "capital_expenditure": 1231000000,
+      "free_cash_flow": 3416000000,
+      "r_and_d_expense": 1339000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 18870000000,
+      "gross_profit": null,
+      "operating_income": 2282000000,
+      "net_income": 1779000000,
+      "total_assets": 52934000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 973000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1256000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 19372000000,
+      "gross_profit": null,
+      "operating_income": 2111000000,
+      "net_income": 1484000000,
+      "total_assets": 52780000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 874000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1237000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 20178000000,
+      "gross_profit": null,
+      "operating_income": 2397000000,
+      "net_income": 1705000000,
+      "total_assets": 57286000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 725000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1190000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 21840000000,
+      "gross_profit": null,
+      "operating_income": 2579000000,
+      "net_income": 1678000000,
+      "total_assets": 55325000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 760000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1265000000
+    }
+  ]
+}

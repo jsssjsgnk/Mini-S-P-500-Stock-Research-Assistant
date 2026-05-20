@@ -1,0 +1,94 @@
+{
+  "ticker": "DIS",
+  "company": "Walt Disney Company (The)",
+  "cik": "0001744489",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+  "collected_at": "2026-05-20T10:07:04.672356+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 67418000000,
+      "gross_profit": null,
+      "operating_income": 7766000000,
+      "net_income": 1995000000,
+      "total_assets": 203609000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 3578000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 82722000000,
+      "gross_profit": null,
+      "operating_income": 12121000000,
+      "net_income": 3145000000,
+      "total_assets": 203631000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 4943000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 88898000000,
+      "gross_profit": null,
+      "operating_income": 12863000000,
+      "net_income": 2354000000,
+      "total_assets": 205579000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 4969000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 91361000000,
+      "gross_profit": null,
+      "operating_income": 15601000000,
+      "net_income": 4972000000,
+      "total_assets": 196219000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 5412000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 94425000000,
+      "gross_profit": null,
+      "operating_income": 17551000000,
+      "net_income": 12404000000,
+      "total_assets": 197514000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 18101000000,
+      "capital_expenditure": 8024000000,
+      "free_cash_flow": 10077000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

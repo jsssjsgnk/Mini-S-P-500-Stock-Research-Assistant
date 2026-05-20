@@ -1,0 +1,94 @@
+{
+  "ticker": "MCHP",
+  "company": "Microchip Technology",
+  "cik": "0000827054",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827054.json",
+  "collected_at": "2026-05-20T10:05:04.618166+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827054.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5438400000,
+      "gross_profit": 3378800000,
+      "operating_income": 998100000,
+      "net_income": 349400000,
+      "total_assets": 16478800000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1916500000,
+      "capital_expenditure": 92600000,
+      "free_cash_flow": 1823900000,
+      "r_and_d_expense": 836400000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6820900000,
+      "gross_profit": 4449600000,
+      "operating_income": 1849600000,
+      "net_income": 1285500000,
+      "total_assets": 16199500000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2842700000,
+      "capital_expenditure": 370100000,
+      "free_cash_flow": 2472600000,
+      "r_and_d_expense": 989100000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8438700000,
+      "gross_profit": 5697900000,
+      "operating_income": 3116000000,
+      "net_income": 2237700000,
+      "total_assets": 16370300000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3621000000,
+      "capital_expenditure": 486200000,
+      "free_cash_flow": 3134800000,
+      "r_and_d_expense": 1118300000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7634400000,
+      "gross_profit": 4995700000,
+      "operating_income": 2571000000,
+      "net_income": 1906900000,
+      "total_assets": 15873200000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2892700000,
+      "capital_expenditure": 285100000,
+      "free_cash_flow": 2607600000,
+      "r_and_d_expense": 1097400000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4401600000,
+      "gross_profit": 2467900000,
+      "operating_income": 296300000,
+      "net_income": -500000,
+      "total_assets": 15374600000,
+      "total_liabilities": null,
+      "operating_cash_flow": 898100000,
+      "capital_expenditure": 126000000,
+      "free_cash_flow": 772100000,
+      "r_and_d_expense": 983800000
+    }
+  ]
+}

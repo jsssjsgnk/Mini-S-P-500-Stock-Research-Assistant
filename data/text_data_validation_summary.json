@@ -1,0 +1,17 @@
+{
+  "validated_at": "2026-05-20T16:00:19.273532+00:00",
+  "tickers": 503,
+  "profile_files": 1509,
+  "research_note_files": 1509,
+  "english_profile_count": 503,
+  "chinese_profile_count": 503,
+  "japanese_profile_count": 503,
+  "english_research_note_count": 503,
+  "chinese_research_note_count": 503,
+  "japanese_research_note_count": 503,
+  "verified_summaries": 3018,
+  "manual_verification_placeholders": 0,
+  "missing_files": [],
+  "prohibited_hits": [],
+  "too_short_non_placeholder_files": []
+}

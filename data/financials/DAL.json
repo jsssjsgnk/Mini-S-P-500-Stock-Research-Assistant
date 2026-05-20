@@ -1,0 +1,94 @@
+{
+  "ticker": "DAL",
+  "company": "Delta Air Lines",
+  "cik": "0000027904",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json",
+  "collected_at": "2026-05-20T10:03:02.739447+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 29899000000,
+      "gross_profit": null,
+      "operating_income": 1886000000,
+      "net_income": 280000000,
+      "total_assets": 72459000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3264000000,
+      "capital_expenditure": 3247000000,
+      "free_cash_flow": 17000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 50582000000,
+      "gross_profit": null,
+      "operating_income": 3661000000,
+      "net_income": 1318000000,
+      "total_assets": 72288000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6363000000,
+      "capital_expenditure": 6366000000,
+      "free_cash_flow": -3000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 58048000000,
+      "gross_profit": null,
+      "operating_income": 5521000000,
+      "net_income": 4609000000,
+      "total_assets": 73644000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6464000000,
+      "capital_expenditure": 5323000000,
+      "free_cash_flow": 1141000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 61643000000,
+      "gross_profit": null,
+      "operating_income": 5995000000,
+      "net_income": 3457000000,
+      "total_assets": 75372000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8025000000,
+      "capital_expenditure": 5140000000,
+      "free_cash_flow": 2885000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 63364000000,
+      "gross_profit": null,
+      "operating_income": 5822000000,
+      "net_income": 5005000000,
+      "total_assets": 81317000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8342000000,
+      "capital_expenditure": 4499000000,
+      "free_cash_flow": 3843000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "STZ",
+  "company": "Constellation Brands",
+  "cik": "0000016918",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000016918.json",
+  "collected_at": "2026-05-20T10:02:46.583137+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000016918.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "revenue": 2102500000,
+      "gross_profit": 1132600000,
+      "operating_income": 2331700000,
+      "net_income": 395400000,
+      "total_assets": 25855800000,
+      "total_liabilities": 13808000000,
+      "operating_cash_flow": 2705400000,
+      "capital_expenditure": 1026800000,
+      "free_cash_flow": 1678600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1997800000,
+      "gross_profit": 961200000,
+      "operating_income": 2842900000,
+      "net_income": 223000000,
+      "total_assets": 24662300000,
+      "total_liabilities": 15928400000,
+      "operating_cash_flow": 2756900000,
+      "capital_expenditure": 1035400000,
+      "free_cash_flow": 1721500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2139200000,
+      "gross_profit": 1039200000,
+      "operating_income": 3169700000,
+      "net_income": 392400000,
+      "total_assets": 25691700000,
+      "total_liabilities": 15627100000,
+      "operating_cash_flow": 2780000000,
+      "capital_expenditure": 1269100000,
+      "free_cash_flow": 1510900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2164200000,
+      "gross_profit": 1114700000,
+      "operating_income": 354900000,
+      "net_income": -375300000,
+      "total_assets": 21652300000,
+      "total_liabilities": 14517500000,
+      "operating_cash_flow": 3152200000,
+      "capital_expenditure": 1214100000,
+      "free_cash_flow": 1938100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": 1920200000,
+      "gross_profit": 951700000,
+      "operating_income": 2721400000,
+      "net_income": 201800000,
+      "total_assets": 21900500000,
+      "total_liabilities": 13513600000,
+      "operating_cash_flow": 2669000000,
+      "capital_expenditure": 875000000,
+      "free_cash_flow": 1794000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

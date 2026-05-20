@@ -1,0 +1,94 @@
+{
+  "ticker": "DOC",
+  "company": "Healthpeak Properties",
+  "cik": "0000765880",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000765880.json",
+  "collected_at": "2026-05-20T10:04:01.234121+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000765880.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 471325000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 28761000,
+      "total_assets": 15257519000,
+      "total_liabilities": 8111415000,
+      "operating_cash_flow": 795248000,
+      "capital_expenditure": 759720000,
+      "free_cash_flow": 35528000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 494935000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6528000,
+      "total_assets": 15771229000,
+      "total_liabilities": 8482952000,
+      "operating_cash_flow": 900261000,
+      "capital_expenditure": 961994000,
+      "free_cash_flow": -61733000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 527417000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 306009000,
+      "total_assets": 15698850000,
+      "total_liabilities": 8773980000,
+      "operating_cash_flow": 956242000,
+      "capital_expenditure": 774561000,
+      "free_cash_flow": 181681000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 568475000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 243142000,
+      "total_assets": 19938255000,
+      "total_liabilities": 10880631000,
+      "operating_cash_flow": 1070497000,
+      "capital_expenditure": 736763000,
+      "free_cash_flow": 333734000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 603989000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 71347000,
+      "total_assets": 20336018000,
+      "total_liabilities": 12033567000,
+      "operating_cash_flow": 1251959000,
+      "capital_expenditure": 894949000,
+      "free_cash_flow": 357010000,
+      "r_and_d_expense": null
+    }
+  ]
+}

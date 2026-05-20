@@ -1,0 +1,94 @@
+{
+  "ticker": "VEEV",
+  "company": "Veeva Systems",
+  "cik": "0001393052",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393052.json",
+  "collected_at": "2026-05-20T10:06:53.871016+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393052.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1850777000,
+      "gross_profit": 1347099000,
+      "operating_income": 505496000,
+      "net_income": 427390000,
+      "total_assets": 3816465000,
+      "total_liabilities": 904828000,
+      "operating_cash_flow": 764463000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 382035000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2155060000,
+      "gross_profit": 1545655000,
+      "operating_income": 459091000,
+      "net_income": 487706000,
+      "total_assets": 4804296000,
+      "total_liabilities": 1088044000,
+      "operating_cash_flow": 780470000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 520278000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2363673000,
+      "gross_profit": 1686382000,
+      "operating_income": 429334000,
+      "net_income": 525705000,
+      "total_assets": 5910920000,
+      "total_liabilities": 1266096000,
+      "operating_cash_flow": 911339000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 629031000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2746619000,
+      "gross_profit": 2046983000,
+      "operating_income": 691435000,
+      "net_income": 714138000,
+      "total_assets": 7339756000,
+      "total_liabilities": 1507383000,
+      "operating_cash_flow": 1090051000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 693078000
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": 3195311000,
+      "gross_profit": 2413292000,
+      "operating_income": 916369000,
+      "net_income": 908906000,
+      "total_assets": 8979343000,
+      "total_liabilities": 1764591000,
+      "operating_cash_flow": 1415225000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 767386000
+    }
+  ]
+}

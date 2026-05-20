@@ -1,0 +1,94 @@
+{
+  "ticker": "KHC",
+  "company": "Kraft Heinz",
+  "cik": "0001637459",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001637459.json",
+  "collected_at": "2026-05-20T10:04:36.128626+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001637459.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": 8682000000,
+      "operating_income": 3460000000,
+      "net_income": 1012000000,
+      "total_assets": 93394000000,
+      "total_liabilities": 43942000000,
+      "operating_cash_flow": 5364000000,
+      "capital_expenditure": 905000000,
+      "free_cash_flow": 4459000000,
+      "r_and_d_expense": 140000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": 8122000000,
+      "operating_income": 3634000000,
+      "net_income": 2363000000,
+      "total_assets": 90513000000,
+      "total_liabilities": 41643000000,
+      "operating_cash_flow": 2469000000,
+      "capital_expenditure": 916000000,
+      "free_cash_flow": 1553000000,
+      "r_and_d_expense": 127000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": 8926000000,
+      "operating_income": 4572000000,
+      "net_income": 2855000000,
+      "total_assets": 90339000000,
+      "total_liabilities": 40617000000,
+      "operating_cash_flow": 3976000000,
+      "capital_expenditure": 1013000000,
+      "free_cash_flow": 2963000000,
+      "r_and_d_expense": 147000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": 8968000000,
+      "operating_income": 1683000000,
+      "net_income": 2744000000,
+      "total_assets": 88287000000,
+      "total_liabilities": 38962000000,
+      "operating_cash_flow": 4184000000,
+      "capital_expenditure": 1024000000,
+      "free_cash_flow": 3160000000,
+      "r_and_d_expense": 150000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": 8309000000,
+      "operating_income": -4669000000,
+      "net_income": -5846000000,
+      "total_assets": 81786000000,
+      "total_liabilities": 39997000000,
+      "operating_cash_flow": 4462000000,
+      "capital_expenditure": 801000000,
+      "free_cash_flow": 3661000000,
+      "r_and_d_expense": 167000000
+    }
+  ]
+}

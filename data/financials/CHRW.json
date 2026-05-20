@@ -1,0 +1,94 @@
+{
+  "ticker": "CHRW",
+  "company": "C.H. Robinson",
+  "cik": "0001043277",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001043277.json",
+  "collected_at": "2026-05-20T10:02:12.557890+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001043277.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 23102138000,
+      "gross_profit": null,
+      "operating_income": 1082108000,
+      "net_income": 844245000,
+      "total_assets": 7028112000,
+      "total_liabilities": 5006178000,
+      "operating_cash_flow": 94955000,
+      "capital_expenditure": 34197000,
+      "free_cash_flow": 60758000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 24696625000,
+      "gross_profit": null,
+      "operating_income": 1266782000,
+      "net_income": 940524000,
+      "total_assets": 5954564000,
+      "total_liabilities": 4601142000,
+      "operating_cash_flow": 1650171000,
+      "capital_expenditure": 61915000,
+      "free_cash_flow": 1588256000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 17596443000,
+      "gross_profit": null,
+      "operating_income": 514607000,
+      "net_income": 325129000,
+      "total_assets": 5225280000,
+      "total_liabilities": 3806583000,
+      "operating_cash_flow": 731946000,
+      "capital_expenditure": 29989000,
+      "free_cash_flow": 701957000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 17724956000,
+      "gross_profit": null,
+      "operating_income": 669141000,
+      "net_income": 465690000,
+      "total_assets": 5297926000,
+      "total_liabilities": 3575875000,
+      "operating_cash_flow": 509084000,
+      "capital_expenditure": 22653000,
+      "free_cash_flow": 486431000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 16232763000,
+      "gross_profit": null,
+      "operating_income": 794961000,
+      "net_income": 587081000,
+      "total_assets": 5058381000,
+      "total_liabilities": 3212734000,
+      "operating_cash_flow": 914519000,
+      "capital_expenditure": 19628000,
+      "free_cash_flow": 894891000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "SYK",
+  "company": "Stryker Corporation",
+  "cik": "0000310764",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310764.json",
+  "collected_at": "2026-05-20T10:06:25.253334+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310764.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4701000000,
+      "gross_profit": 3045000000,
+      "operating_income": 2584000000,
+      "net_income": 662000000,
+      "total_assets": 34631000000,
+      "total_liabilities": 19754000000,
+      "operating_cash_flow": 3263000000,
+      "capital_expenditure": 525000000,
+      "free_cash_flow": 2738000000,
+      "r_and_d_expense": 1235000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5202000000,
+      "gross_profit": 3236000000,
+      "operating_income": 2841000000,
+      "net_income": 563000000,
+      "total_assets": 36884000000,
+      "total_liabilities": 20268000000,
+      "operating_cash_flow": 2624000000,
+      "capital_expenditure": 588000000,
+      "free_cash_flow": 2036000000,
+      "r_and_d_expense": 1454000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5815000000,
+      "gross_profit": 3703000000,
+      "operating_income": 3888000000,
+      "net_income": 1143000000,
+      "total_assets": 39912000000,
+      "total_liabilities": 21319000000,
+      "operating_cash_flow": 3711000000,
+      "capital_expenditure": 575000000,
+      "free_cash_flow": 3136000000,
+      "r_and_d_expense": 1388000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6436000000,
+      "gross_profit": 4174000000,
+      "operating_income": 3689000000,
+      "net_income": 546000000,
+      "total_assets": 42971000000,
+      "total_liabilities": 22337000000,
+      "operating_cash_flow": 4242000000,
+      "capital_expenditure": 755000000,
+      "free_cash_flow": 3487000000,
+      "r_and_d_expense": 1466000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 7171000000,
+      "gross_profit": 4628000000,
+      "operating_income": 4889000000,
+      "net_income": 849000000,
+      "total_assets": 47844000000,
+      "total_liabilities": 25424000000,
+      "operating_cash_flow": 5044000000,
+      "capital_expenditure": 761000000,
+      "free_cash_flow": 4283000000,
+      "r_and_d_expense": 1623000000
+    }
+  ]
+}

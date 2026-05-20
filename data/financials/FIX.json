@@ -1,0 +1,94 @@
+{
+  "ticker": "FIX",
+  "company": "Comfort Systems USA",
+  "cik": "0001035983",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035983.json",
+  "collected_at": "2026-05-20T10:02:42.978455+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035983.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3073636000,
+      "gross_profit": 563207000,
+      "operating_income": 188438000,
+      "net_income": 143348000,
+      "total_assets": 2209114000,
+      "total_liabilities": 1403448000,
+      "operating_cash_flow": 180151000,
+      "capital_expenditure": 22330000,
+      "free_cash_flow": 157821000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4140364000,
+      "gross_profit": 741608000,
+      "operating_income": 253849000,
+      "net_income": 245947000,
+      "total_assets": 2597478000,
+      "total_liabilities": 1597555000,
+      "operating_cash_flow": 301531000,
+      "capital_expenditure": 48359000,
+      "free_cash_flow": 253172000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5206760000,
+      "gross_profit": 990509000,
+      "operating_income": 418388000,
+      "net_income": 323398000,
+      "total_assets": 3305579000,
+      "total_liabilities": 2027750000,
+      "operating_cash_flow": 639568000,
+      "capital_expenditure": 94838000,
+      "free_cash_flow": 544730000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7027476000,
+      "gross_profit": 1476411000,
+      "operating_income": 749369000,
+      "net_income": 522433000,
+      "total_assets": 4711088000,
+      "total_liabilities": 3006412000,
+      "operating_cash_flow": 849057000,
+      "capital_expenditure": 111071000,
+      "free_cash_flow": 737986000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9101641000,
+      "gross_profit": 2195899000,
+      "operating_income": 1314589000,
+      "net_income": 1022558000,
+      "total_assets": 6441169000,
+      "total_liabilities": 3992395000,
+      "operating_cash_flow": 1186356000,
+      "capital_expenditure": 154903000,
+      "free_cash_flow": 1031453000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CFG",
+  "company": "Citizens Financial Group",
+  "cik": "0000759944",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000759944.json",
+  "collected_at": "2026-05-20T10:02:35.372891+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000759944.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1325000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2319000000,
+      "total_assets": 188409000000,
+      "total_liabilities": 164989000000,
+      "operating_cash_flow": 2275000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1299000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2073000000,
+      "total_assets": 226733000000,
+      "total_liabilities": 203043000000,
+      "operating_cash_flow": 4119000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1266000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1608000000,
+      "total_assets": 221964000000,
+      "total_liabilities": 197622000000,
+      "operating_cash_flow": 2961000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1533000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1509000000,
+      "total_assets": 217521000000,
+      "total_liabilities": 193267000000,
+      "operating_cash_flow": 2001000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1635000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1831000000,
+      "total_assets": 226351000000,
+      "total_liabilities": 200034000000,
+      "operating_cash_flow": 2211000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

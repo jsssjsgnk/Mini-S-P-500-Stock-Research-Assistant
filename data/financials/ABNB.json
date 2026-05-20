@@ -1,0 +1,94 @@
+{
+  "ticker": "ABNB",
+  "company": "Airbnb",
+  "cik": "0001559720",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+  "collected_at": "2026-05-20T10:01:24.009030+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5991760000,
+      "gross_profit": null,
+      "operating_income": 429317000,
+      "net_income": -352034000,
+      "total_assets": 13708474000,
+      "total_liabilities": 8932761000,
+      "operating_cash_flow": 2189694000,
+      "capital_expenditure": 25322000,
+      "free_cash_flow": 2164372000,
+      "r_and_d_expense": 1425048000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8399000000,
+      "gross_profit": null,
+      "operating_income": 1802000000,
+      "net_income": 1893000000,
+      "total_assets": 16038000000,
+      "total_liabilities": 10478000000,
+      "operating_cash_flow": 3430000000,
+      "capital_expenditure": 25000000,
+      "free_cash_flow": 3405000000,
+      "r_and_d_expense": 1502000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9917000000,
+      "gross_profit": null,
+      "operating_income": 1518000000,
+      "net_income": 4792000000,
+      "total_assets": 20645000000,
+      "total_liabilities": 12480000000,
+      "operating_cash_flow": 3884000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1722000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11102000000,
+      "gross_profit": null,
+      "operating_income": 2553000000,
+      "net_income": 2648000000,
+      "total_assets": 20959000000,
+      "total_liabilities": 12547000000,
+      "operating_cash_flow": 4518000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 2056000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12241000000,
+      "gross_profit": null,
+      "operating_income": 2544000000,
+      "net_income": 2511000000,
+      "total_assets": 22208000000,
+      "total_liabilities": 14009000000,
+      "operating_cash_flow": 4646000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 2354000000
+    }
+  ]
+}

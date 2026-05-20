@@ -1,0 +1,66 @@
+{
+  "ticker": "TKO",
+  "company": "TKO Group Holdings",
+  "cik": "0001973266",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001973266.json",
+  "collected_at": "2026-05-20T10:06:37.895300+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001973266.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2023,
+      "revenue": 1674968000,
+      "gross_profit": null,
+      "operating_income": 446663000,
+      "net_income": -35227000,
+      "total_assets": 12690739000,
+      "total_liabilities": 3840193000,
+      "operating_cash_flow": 468381000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2804341000,
+      "gross_profit": null,
+      "operating_income": 282902000,
+      "net_income": 9408000,
+      "total_assets": 12699936000,
+      "total_liabilities": 3981405000,
+      "operating_cash_flow": 583410000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1037995000,
+      "gross_profit": null,
+      "operating_income": 57383000,
+      "net_income": -2375000,
+      "total_assets": 15495821000,
+      "total_liabilities": 6245742000,
+      "operating_cash_flow": 1285725000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

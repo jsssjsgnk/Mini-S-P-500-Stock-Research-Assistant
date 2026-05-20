@@ -1,0 +1,41 @@
+{
+  "ticker": "AAPL",
+  "safe_ticker": "AAPL",
+  "company": "Apple Inc.",
+  "cik": "0000320193",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-10-31",
+  "report_date": "2025-09-27",
+  "accession": "0000320193-25-000079",
+  "primary_document": "aapl-20250927.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/AAPL/filing.html",
+  "text_path": "data/filings_10k/AAPL/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/AAPL/sections/item_1_business.txt",
+      "characters": 16050
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/AAPL/sections/item_1a_risk_factors.txt",
+      "characters": 68044
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/AAPL/sections/item_7_mda.txt",
+      "characters": 112964
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:22:27.942616+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

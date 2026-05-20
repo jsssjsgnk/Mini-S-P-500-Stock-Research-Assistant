@@ -1,0 +1,94 @@
+{
+  "ticker": "AXP",
+  "company": "American Express",
+  "cik": "0000004962",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+  "collected_at": "2026-05-20T10:01:34.993116+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 27716000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 8060000000,
+      "total_assets": 188548000000,
+      "total_liabilities": 166371000000,
+      "operating_cash_flow": 14645000000,
+      "capital_expenditure": 1550000000,
+      "free_cash_flow": 13095000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 34219000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 7514000000,
+      "total_assets": 228354000000,
+      "total_liabilities": 203643000000,
+      "operating_cash_flow": 21079000000,
+      "capital_expenditure": 1855000000,
+      "free_cash_flow": 19224000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 37218000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 8374000000,
+      "total_assets": 261108000000,
+      "total_liabilities": 233051000000,
+      "operating_cash_flow": 18559000000,
+      "capital_expenditure": 1563000000,
+      "free_cash_flow": 16996000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 38825000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 10129000000,
+      "total_assets": 271461000000,
+      "total_liabilities": 241197000000,
+      "operating_cash_flow": 14050000000,
+      "capital_expenditure": 1911000000,
+      "free_cash_flow": 12139000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 41304000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 10833000000,
+      "total_assets": 300052000000,
+      "total_liabilities": 266578000000,
+      "operating_cash_flow": 18428000000,
+      "capital_expenditure": 2425000000,
+      "free_cash_flow": 16003000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

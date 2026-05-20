@@ -1,0 +1,41 @@
+{
+  "ticker": "SNDK",
+  "safe_ticker": "SNDK",
+  "company": "Sandisk",
+  "cik": "0002023554",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-08-21",
+  "report_date": "2025-06-27",
+  "accession": "0002023554-25-000034",
+  "primary_document": "sndk-20250627.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000202355425000034/sndk-20250627.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/SNDK/filing.html",
+  "text_path": "data/filings_10k/SNDK/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/SNDK/sections/item_1_business.txt",
+      "characters": 34490
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/SNDK/sections/item_1a_risk_factors.txt",
+      "characters": 130975
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/SNDK/sections/item_7_mda.txt",
+      "characters": 211876
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:29:50.565024+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

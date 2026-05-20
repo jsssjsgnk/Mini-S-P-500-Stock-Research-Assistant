@@ -1,0 +1,94 @@
+{
+  "ticker": "HAS",
+  "company": "Hasbro",
+  "cik": "0000046080",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000046080.json",
+  "collected_at": "2026-05-20T10:03:59.990968+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000046080.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6420400000,
+      "gross_profit": null,
+      "operating_income": 763300000,
+      "net_income": 428700000,
+      "total_assets": 10037800000,
+      "total_liabilities": 6950800000,
+      "operating_cash_flow": 817900000,
+      "capital_expenditure": 132700000,
+      "free_cash_flow": 685200000,
+      "r_and_d_expense": 315700000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5856700000,
+      "gross_profit": null,
+      "operating_income": 407700000,
+      "net_income": 203500000,
+      "total_assets": 9295900000,
+      "total_liabilities": 6434000000,
+      "operating_cash_flow": 372900000,
+      "capital_expenditure": 174200000,
+      "free_cash_flow": 198700000,
+      "r_and_d_expense": 307900000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5003300000,
+      "gross_profit": null,
+      "operating_income": -1538800000,
+      "net_income": -1489300000,
+      "total_assets": 6540900000,
+      "total_liabilities": 5453900000,
+      "operating_cash_flow": 725600000,
+      "capital_expenditure": 209300000,
+      "free_cash_flow": 516300000,
+      "r_and_d_expense": 306900000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4135500000,
+      "gross_profit": null,
+      "operating_income": 690000000,
+      "net_income": 385600000,
+      "total_assets": 6340300000,
+      "total_liabilities": 5155300000,
+      "operating_cash_flow": 847400000,
+      "capital_expenditure": 87200000,
+      "free_cash_flow": 760200000,
+      "r_and_d_expense": 294100000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4701300000,
+      "gross_profit": null,
+      "operating_income": 11100000,
+      "net_income": -322400000,
+      "total_assets": 5552000000,
+      "total_liabilities": 4986500000,
+      "operating_cash_flow": 893200000,
+      "capital_expenditure": 63300000,
+      "free_cash_flow": 829900000,
+      "r_and_d_expense": 385600000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CNC",
+  "company": "Centene Corporation",
+  "cik": "0001071739",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001071739.json",
+  "collected_at": "2026-05-20T10:02:23.397491+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001071739.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 117983000000,
+      "gross_profit": null,
+      "operating_income": 1784000000,
+      "net_income": 1347000000,
+      "total_assets": 78375000000,
+      "total_liabilities": 51353000000,
+      "operating_cash_flow": 4205000000,
+      "capital_expenditure": 910000000,
+      "free_cash_flow": 3295000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 135479000000,
+      "gross_profit": null,
+      "operating_income": 1318000000,
+      "net_income": 1202000000,
+      "total_assets": 76870000000,
+      "total_liabilities": 52633000000,
+      "operating_cash_flow": 6261000000,
+      "capital_expenditure": 1004000000,
+      "free_cash_flow": 5257000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 140095000000,
+      "gross_profit": 17637000000,
+      "operating_income": 2930000000,
+      "net_income": 2702000000,
+      "total_assets": 84641000000,
+      "total_liabilities": 58685000000,
+      "operating_cash_flow": 8053000000,
+      "capital_expenditure": 799000000,
+      "free_cash_flow": 7254000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 145505000000,
+      "gross_profit": 17069000000,
+      "operating_income": 3175000000,
+      "net_income": 3305000000,
+      "total_assets": 82445000000,
+      "total_liabilities": 55935000000,
+      "operating_cash_flow": 154000000,
+      "capital_expenditure": 644000000,
+      "free_cash_flow": -490000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 174581000000,
+      "gross_profit": 14209000000,
+      "operating_income": -7623000000,
+      "net_income": -6674000000,
+      "total_assets": 76747000000,
+      "total_liabilities": 56691000000,
+      "operating_cash_flow": 5088000000,
+      "capital_expenditure": 767000000,
+      "free_cash_flow": 4321000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

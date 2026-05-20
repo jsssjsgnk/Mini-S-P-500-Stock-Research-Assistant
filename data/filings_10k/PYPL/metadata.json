@@ -1,0 +1,41 @@
+{
+  "ticker": "PYPL",
+  "safe_ticker": "PYPL",
+  "company": "PayPal",
+  "cik": "0001633917",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-03",
+  "report_date": "2025-12-31",
+  "accession": "0001633917-26-000024",
+  "primary_document": "pypl-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000024/pypl-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/PYPL/filing.html",
+  "text_path": "data/filings_10k/PYPL/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/PYPL/sections/item_1_business.txt",
+      "characters": 18360
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/PYPL/sections/item_1a_risk_factors.txt",
+      "characters": 180000
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/PYPL/sections/item_7_mda.txt",
+      "characters": 67394
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:28:51.591341+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

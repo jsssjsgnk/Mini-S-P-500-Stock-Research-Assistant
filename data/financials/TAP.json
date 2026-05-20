@@ -1,0 +1,94 @@
+{
+  "ticker": "TAP",
+  "company": "Molson Coors Beverage Company",
+  "cik": "0000024545",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000024545.json",
+  "collected_at": "2026-05-20T10:05:07.505813+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000024545.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 12449900000,
+      "gross_profit": 4053400000,
+      "operating_income": 1454400000,
+      "net_income": 1005700000,
+      "total_assets": 27619000000,
+      "total_liabilities": 13954900000,
+      "operating_cash_flow": 1573500000,
+      "capital_expenditure": 522600000,
+      "free_cash_flow": 1050900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12807500000,
+      "gross_profit": 3655200000,
+      "operating_income": 157500000,
+      "net_income": -175300000,
+      "total_assets": 25868300000,
+      "total_liabilities": 12953100000,
+      "operating_cash_flow": 1502000000,
+      "capital_expenditure": 661400000,
+      "free_cash_flow": 840600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13884600000,
+      "gross_profit": 4368800000,
+      "operating_income": 1438200000,
+      "net_income": 948900000,
+      "total_assets": 26375100000,
+      "total_liabilities": 12940000000,
+      "operating_cash_flow": 2079000000,
+      "capital_expenditure": 671500000,
+      "free_cash_flow": 1407500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13734300000,
+      "gross_profit": 4533400000,
+      "operating_income": 1753200000,
+      "net_income": 1122400000,
+      "total_assets": 26064300000,
+      "total_liabilities": 12611600000,
+      "operating_cash_flow": 1910300000,
+      "capital_expenditure": 674100000,
+      "free_cash_flow": 1236200000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 13040300000,
+      "gross_profit": 4274600000,
+      "operating_income": -2336900000,
+      "net_income": -2139600000,
+      "total_assets": 22738400000,
+      "total_liabilities": 12195700000,
+      "operating_cash_flow": 1784400000,
+      "capital_expenditure": 716600000,
+      "free_cash_flow": 1067800000,
+      "r_and_d_expense": null
+    }
+  ]
+}

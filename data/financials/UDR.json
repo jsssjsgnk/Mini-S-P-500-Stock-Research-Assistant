@@ -1,0 +1,94 @@
+{
+  "ticker": "UDR",
+  "company": "UDR, Inc.",
+  "cik": "0000074208",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074208.json",
+  "collected_at": "2026-05-20T10:06:46.629029+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074208.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6102000,
+      "gross_profit": null,
+      "operating_income": 267968000,
+      "net_income": 150016000,
+      "total_assets": 10775220000,
+      "total_liabilities": 6001474000,
+      "operating_cash_flow": 663960000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5022000,
+      "gross_profit": null,
+      "operating_income": 250814000,
+      "net_income": 86924000,
+      "total_assets": 11038470000,
+      "total_liabilities": 6100325000,
+      "operating_cash_flow": 820071000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6843000,
+      "gross_profit": null,
+      "operating_income": 635008000,
+      "net_income": 444353000,
+      "total_assets": 11373242000,
+      "total_liabilities": 6420801000,
+      "operating_cash_flow": 832664000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8317000,
+      "gross_profit": null,
+      "operating_income": 284569000,
+      "net_income": 89585000,
+      "total_assets": 10897586000,
+      "total_liabilities": 6436691000,
+      "operating_cash_flow": 876848000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 11361000,
+      "gross_profit": null,
+      "operating_income": 553606000,
+      "net_income": 377704000,
+      "total_assets": 10605674000,
+      "total_liabilities": 6456911000,
+      "operating_cash_flow": 902887000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

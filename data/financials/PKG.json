@@ -1,0 +1,94 @@
+{
+  "ticker": "PKG",
+  "company": "Packaging Corporation of America",
+  "cik": "0000075677",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000075677.json",
+  "collected_at": "2026-05-20T10:05:33.790450+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000075677.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7730300000,
+      "gross_profit": 1873000000,
+      "operating_income": 1241400000,
+      "net_income": 841100000,
+      "total_assets": 7836800000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1094100000,
+      "capital_expenditure": 605100000,
+      "free_cash_flow": 489000000,
+      "r_and_d_expense": 14500000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8478000000,
+      "gross_profit": 2090600000,
+      "operating_income": 1420700000,
+      "net_income": 1029800000,
+      "total_assets": 8003800000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1495000000,
+      "capital_expenditure": 824200000,
+      "free_cash_flow": 670800000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7802400000,
+      "gross_profit": 1698900000,
+      "operating_income": 1075100000,
+      "net_income": 765200000,
+      "total_assets": 8681100000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1315100000,
+      "capital_expenditure": 469700000,
+      "free_cash_flow": 845400000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8383300000,
+      "gross_profit": 1783100000,
+      "operating_income": 1101300000,
+      "net_income": 805100000,
+      "total_assets": 8833200000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1191200000,
+      "capital_expenditure": 669700000,
+      "free_cash_flow": 521500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8989300000,
+      "gross_profit": 1889600000,
+      "operating_income": 1107000000,
+      "net_income": 774100000,
+      "total_assets": 10725500000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1557500000,
+      "capital_expenditure": 828900000,
+      "free_cash_flow": 728600000,
+      "r_and_d_expense": null
+    }
+  ]
+}

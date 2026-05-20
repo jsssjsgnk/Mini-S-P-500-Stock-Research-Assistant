@@ -1,0 +1,94 @@
+{
+  "ticker": "SYF",
+  "company": "Synchrony Financial",
+  "cik": "0001601712",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001601712.json",
+  "collected_at": "2026-05-20T10:06:26.338555+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001601712.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4221000000,
+      "total_assets": 95748000000,
+      "total_liabilities": 82093000000,
+      "operating_cash_flow": 7099000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3016000000,
+      "total_assets": 104564000000,
+      "total_liabilities": 91691000000,
+      "operating_cash_flow": 6694000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2238000000,
+      "total_assets": 117479000000,
+      "total_liabilities": 103576000000,
+      "operating_cash_flow": 8593000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3499000000,
+      "total_assets": 119463000000,
+      "total_liabilities": 102883000000,
+      "operating_cash_flow": 9848000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3552000000,
+      "total_assets": 119095000000,
+      "total_liabilities": 102329000000,
+      "operating_cash_flow": 9851000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

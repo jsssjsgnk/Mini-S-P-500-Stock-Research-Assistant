@@ -1,0 +1,94 @@
+{
+  "ticker": "RL",
+  "company": "Ralph Lauren Corporation",
+  "cik": "0001037038",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037038.json",
+  "collected_at": "2026-05-20T10:05:57.302457+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037038.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4400800000,
+      "gross_profit": 2861400000,
+      "operating_income": -43600000,
+      "net_income": -121100000,
+      "total_assets": 7887500000,
+      "total_liabilities": 5283100000,
+      "operating_cash_flow": 380900000,
+      "capital_expenditure": 107800000,
+      "free_cash_flow": 273100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6218500000,
+      "gross_profit": 4147500000,
+      "operating_income": 798400000,
+      "net_income": 600100000,
+      "total_assets": 7724700000,
+      "total_liabilities": 5188700000,
+      "operating_cash_flow": 715900000,
+      "capital_expenditure": 166900000,
+      "free_cash_flow": 549000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6443600000,
+      "gross_profit": 4165800000,
+      "operating_income": 704200000,
+      "net_income": 522700000,
+      "total_assets": 6789500000,
+      "total_liabilities": 4359000000,
+      "operating_cash_flow": 411000000,
+      "capital_expenditure": 217500000,
+      "free_cash_flow": 193500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6631400000,
+      "gross_profit": 4431800000,
+      "operating_income": 756400000,
+      "net_income": 646300000,
+      "total_assets": 6602600000,
+      "total_liabilities": 4152300000,
+      "operating_cash_flow": 1069700000,
+      "capital_expenditure": 164800000,
+      "free_cash_flow": 904900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 7079000000,
+      "gross_profit": 4852900000,
+      "operating_income": 932100000,
+      "net_income": 742900000,
+      "total_assets": 7047300000,
+      "total_liabilities": 4458800000,
+      "operating_cash_flow": 1235100000,
+      "capital_expenditure": 216200000,
+      "free_cash_flow": 1018900000,
+      "r_and_d_expense": null
+    }
+  ]
+}

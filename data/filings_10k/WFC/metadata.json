@@ -1,0 +1,41 @@
+{
+  "ticker": "WFC",
+  "safe_ticker": "WFC",
+  "company": "Wells Fargo",
+  "cik": "0000072971",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-24",
+  "report_date": "2025-12-31",
+  "accession": "0000072971-26-000133",
+  "primary_document": "wfc-20251231_d2.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/WFC/filing.html",
+  "text_path": "data/filings_10k/WFC/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/WFC/sections/item_1_business.txt",
+      "characters": 60078
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/WFC/sections/item_1a_risk_factors.txt",
+      "characters": 36617
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": false,
+      "path": null,
+      "characters": 0
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:31:32.216542+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

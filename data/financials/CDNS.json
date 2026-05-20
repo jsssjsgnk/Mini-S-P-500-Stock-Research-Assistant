@@ -1,0 +1,94 @@
+{
+  "ticker": "CDNS",
+  "company": "Cadence Design Systems",
+  "cik": "0000813672",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000813672.json",
+  "collected_at": "2026-05-20T10:02:13.150904+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000813672.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2988244000,
+      "gross_profit": null,
+      "operating_income": 779089000,
+      "net_income": 695955000,
+      "total_assets": 4386299000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1100958000,
+      "capital_expenditure": 65298000,
+      "free_cash_flow": 1035660000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3561718000,
+      "gross_profit": null,
+      "operating_income": 1073686000,
+      "net_income": 848952000,
+      "total_assets": 5137071000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1241894000,
+      "capital_expenditure": 123215000,
+      "free_cash_flow": 1118679000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4089986000,
+      "gross_profit": null,
+      "operating_income": 1251225000,
+      "net_income": 1041144000,
+      "total_assets": 5669491000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1349176000,
+      "capital_expenditure": 102337000,
+      "free_cash_flow": 1246839000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4641264000,
+      "gross_profit": null,
+      "operating_income": 1350763000,
+      "net_income": 1055484000,
+      "total_assets": 8974482000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1260551000,
+      "capital_expenditure": 142542000,
+      "free_cash_flow": 1118009000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5296759000,
+      "gross_profit": null,
+      "operating_income": 1492042000,
+      "net_income": 1108888000,
+      "total_assets": 10153148000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1728781000,
+      "capital_expenditure": 141871000,
+      "free_cash_flow": 1586910000,
+      "r_and_d_expense": null
+    }
+  ]
+}

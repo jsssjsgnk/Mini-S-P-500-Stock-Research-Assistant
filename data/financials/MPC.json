@@ -1,0 +1,94 @@
+{
+  "ticker": "MPC",
+  "company": "Marathon Petroleum",
+  "cik": "0001510295",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001510295.json",
+  "collected_at": "2026-05-20T10:04:51.043531+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001510295.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 119983000000,
+      "gross_profit": null,
+      "operating_income": 4300000000,
+      "net_income": 9738000000,
+      "total_assets": 85373000000,
+      "total_liabilities": 51792000000,
+      "operating_cash_flow": 4360000000,
+      "capital_expenditure": 1464000000,
+      "free_cash_flow": 2896000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 177453000000,
+      "gross_profit": null,
+      "operating_income": 21469000000,
+      "net_income": 14516000000,
+      "total_assets": 89904000000,
+      "total_liabilities": 54817000000,
+      "operating_cash_flow": 16361000000,
+      "capital_expenditure": 2420000000,
+      "free_cash_flow": 13941000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 148379000000,
+      "gross_profit": null,
+      "operating_income": 14514000000,
+      "net_income": 9681000000,
+      "total_assets": 85987000000,
+      "total_liabilities": 54588000000,
+      "operating_cash_flow": 14117000000,
+      "capital_expenditure": 1890000000,
+      "free_cash_flow": 12227000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 138864000000,
+      "gross_profit": null,
+      "operating_income": 6796000000,
+      "net_income": 3445000000,
+      "total_assets": 78858000000,
+      "total_liabilities": 54352000000,
+      "operating_cash_flow": 8665000000,
+      "capital_expenditure": 2533000000,
+      "free_cash_flow": 6132000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 132699000000,
+      "gross_profit": null,
+      "operating_income": 8291000000,
+      "net_income": 4047000000,
+      "total_assets": 83955000000,
+      "total_liabilities": 59869000000,
+      "operating_cash_flow": 8253000000,
+      "capital_expenditure": 3486000000,
+      "free_cash_flow": 4767000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

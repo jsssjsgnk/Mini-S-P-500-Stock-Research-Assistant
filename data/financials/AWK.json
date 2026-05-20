@@ -1,0 +1,94 @@
+{
+  "ticker": "AWK",
+  "company": "American Water Works",
+  "cik": "0001410636",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001410636.json",
+  "collected_at": "2026-05-20T10:01:37.051821+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001410636.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3914000000,
+      "gross_profit": null,
+      "operating_income": 220000000,
+      "net_income": 645000000,
+      "total_assets": 26075000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1441000000,
+      "capital_expenditure": 1764000000,
+      "free_cash_flow": -323000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3763000000,
+      "gross_profit": null,
+      "operating_income": 261000000,
+      "net_income": 147000000,
+      "total_assets": 27787000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1108000000,
+      "capital_expenditure": 2297000000,
+      "free_cash_flow": -1189000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4217000000,
+      "gross_profit": null,
+      "operating_income": 299000000,
+      "net_income": 171000000,
+      "total_assets": 30298000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1874000000,
+      "capital_expenditure": 2575000000,
+      "free_cash_flow": -701000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4653000000,
+      "gross_profit": null,
+      "operating_income": 400000000,
+      "net_income": 239000000,
+      "total_assets": 32830000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2045000000,
+      "capital_expenditure": 2856000000,
+      "free_cash_flow": -811000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5121000000,
+      "gross_profit": null,
+      "operating_income": 1879000000,
+      "net_income": 1111000000,
+      "total_assets": 35442000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2059000000,
+      "capital_expenditure": 3126000000,
+      "free_cash_flow": -1067000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

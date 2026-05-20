@@ -1,0 +1,94 @@
+{
+  "ticker": "LUV",
+  "company": "Southwest Airlines",
+  "cik": "0000092380",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json",
+  "collected_at": "2026-05-20T10:06:21.238794+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 15790000000,
+      "gross_profit": null,
+      "operating_income": 1721000000,
+      "net_income": 977000000,
+      "total_assets": 36320000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2322000000,
+      "capital_expenditure": 505000000,
+      "free_cash_flow": 1817000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 23814000000,
+      "gross_profit": null,
+      "operating_income": 1017000000,
+      "net_income": -220000000,
+      "total_assets": 35369000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3790000000,
+      "capital_expenditure": 3924000000,
+      "free_cash_flow": -134000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 26091000000,
+      "gross_profit": null,
+      "operating_income": 224000000,
+      "net_income": 465000000,
+      "total_assets": 36487000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3164000000,
+      "capital_expenditure": 3520000000,
+      "free_cash_flow": -356000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 27483000000,
+      "gross_profit": null,
+      "operating_income": 321000000,
+      "net_income": 465000000,
+      "total_assets": 33750000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 462000000,
+      "capital_expenditure": 2054000000,
+      "free_cash_flow": -1592000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 28063000000,
+      "gross_profit": null,
+      "operating_income": 428000000,
+      "net_income": 441000000,
+      "total_assets": 29061000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1842000000,
+      "capital_expenditure": 2673000000,
+      "free_cash_flow": -831000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

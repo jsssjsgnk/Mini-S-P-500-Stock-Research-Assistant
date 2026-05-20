@@ -1,0 +1,94 @@
+{
+  "ticker": "LH",
+  "company": "Labcorp",
+  "cik": "0000920148",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000920148.json",
+  "collected_at": "2026-05-20T10:04:38.731750+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000920148.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2020,
+      "revenue": 13978500000,
+      "gross_profit": 4952800000,
+      "operating_income": 2445400000,
+      "net_income": 1556100000,
+      "total_assets": 20071700000,
+      "total_liabilities": 10691300000,
+      "operating_cash_flow": 2135300000,
+      "capital_expenditure": 381700000,
+      "free_cash_flow": 1753600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue": 14876800000,
+      "gross_profit": 4385100000,
+      "operating_income": 1773900000,
+      "net_income": 1279100000,
+      "total_assets": 20155100000,
+      "total_liabilities": 10039600000,
+      "operating_cash_flow": 1955900000,
+      "capital_expenditure": 481900000,
+      "free_cash_flow": 1474000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12161600000,
+      "gross_profit": 3364900000,
+      "operating_income": 725600000,
+      "net_income": 418000000,
+      "total_assets": 16725100000,
+      "total_liabilities": 8834600000,
+      "operating_cash_flow": 1327700000,
+      "capital_expenditure": 453600000,
+      "free_cash_flow": 874100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13008900000,
+      "gross_profit": 3624400000,
+      "operating_income": 1086700000,
+      "net_income": 746000000,
+      "total_assets": 18379000000,
+      "total_liabilities": 10312500000,
+      "operating_cash_flow": 1585800000,
+      "capital_expenditure": 489900000,
+      "free_cash_flow": 1095900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 13951700000,
+      "gross_profit": 4012500000,
+      "operating_income": 1384700000,
+      "net_income": 876500000,
+      "total_assets": 18392700000,
+      "total_liabilities": 9756000000,
+      "operating_cash_flow": 1640500000,
+      "capital_expenditure": 434500000,
+      "free_cash_flow": 1206000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "HON",
+  "company": "Honeywell",
+  "cik": "0000773840",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000773840.json",
+  "collected_at": "2026-05-20T10:04:05.036700+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000773840.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2020,
+      "revenue": 34392000000,
+      "gross_profit": 2924000000,
+      "operating_income": null,
+      "net_income": 5542000000,
+      "total_assets": 64470000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6038000000,
+      "capital_expenditure": 895000000,
+      "free_cash_flow": 5143000000,
+      "r_and_d_expense": 1333000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 35466000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4966000000,
+      "total_assets": 62275000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5274000000,
+      "capital_expenditure": 766000000,
+      "free_cash_flow": 4508000000,
+      "r_and_d_expense": 1478000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 36662000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5658000000,
+      "total_assets": 61525000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5340000000,
+      "capital_expenditure": 1039000000,
+      "free_cash_flow": 4301000000,
+      "r_and_d_expense": 1456000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 38498000000,
+      "gross_profit": null,
+      "operating_income": 8699000000,
+      "net_income": 5705000000,
+      "total_assets": 75196000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6097000000,
+      "capital_expenditure": 1164000000,
+      "free_cash_flow": 4933000000,
+      "r_and_d_expense": 1536000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9758000000,
+      "gross_profit": 3470000000,
+      "operating_income": 8127000000,
+      "net_income": -115000000,
+      "total_assets": 73681000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6408000000,
+      "capital_expenditure": 986000000,
+      "free_cash_flow": 5422000000,
+      "r_and_d_expense": 1812000000
+    }
+  ]
+}

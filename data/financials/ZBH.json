@@ -1,0 +1,94 @@
+{
+  "ticker": "ZBH",
+  "company": "Zimmer Biomet",
+  "cik": "0001136869",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001136869.json",
+  "collected_at": "2026-05-20T10:07:18.722428+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001136869.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7836200000,
+      "gross_profit": null,
+      "operating_income": 780100000,
+      "net_income": 401600000,
+      "total_assets": 23456400000,
+      "total_liabilities": 10790000000,
+      "operating_cash_flow": 1499200000,
+      "capital_expenditure": 172000000,
+      "free_cash_flow": 1327200000,
+      "r_and_d_expense": 497200000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6939900000,
+      "gross_profit": null,
+      "operating_income": 696300000,
+      "net_income": 231400000,
+      "total_assets": 21066000000,
+      "total_liabilities": 9039000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 187900000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 406000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7394200000,
+      "gross_profit": null,
+      "operating_income": 1277700000,
+      "net_income": 1024000000,
+      "total_assets": 21496900000,
+      "total_liabilities": 9008700000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 291100000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 458700000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7678600000,
+      "gross_profit": null,
+      "operating_income": 1285700000,
+      "net_income": 903800000,
+      "total_assets": 21365300000,
+      "total_liabilities": 8889100000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 203800000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 437400000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8231500000,
+      "gross_profit": null,
+      "operating_income": 1098100000,
+      "net_income": 705100000,
+      "total_assets": 23091700000,
+      "total_liabilities": 10386000000,
+      "operating_cash_flow": 1697100000,
+      "capital_expenditure": 224500000,
+      "free_cash_flow": 1472600000,
+      "r_and_d_expense": 458500000
+    }
+  ]
+}

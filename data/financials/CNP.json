@@ -1,0 +1,94 @@
+{
+  "ticker": "CNP",
+  "company": "CenterPoint Energy",
+  "cik": "0001130310",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001130310.json",
+  "collected_at": "2026-05-20T10:02:24.049382+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001130310.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 8256000000,
+      "gross_profit": null,
+      "operating_income": 1363000000,
+      "net_income": 1486000000,
+      "total_assets": 37679000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 22000000,
+      "capital_expenditure": 3164000000,
+      "free_cash_flow": -3142000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 9327000000,
+      "gross_profit": null,
+      "operating_income": 1566000000,
+      "net_income": 1057000000,
+      "total_assets": 38546000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1810000000,
+      "capital_expenditure": 4419000000,
+      "free_cash_flow": -2609000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8612000000,
+      "gross_profit": null,
+      "operating_income": 1760000000,
+      "net_income": 917000000,
+      "total_assets": 39715000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3877000000,
+      "capital_expenditure": 4401000000,
+      "free_cash_flow": -524000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8552000000,
+      "gross_profit": null,
+      "operating_income": 1990000000,
+      "net_income": 1019000000,
+      "total_assets": 43768000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2139000000,
+      "capital_expenditure": 4513000000,
+      "free_cash_flow": -2374000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9337000000,
+      "gross_profit": null,
+      "operating_income": 2110000000,
+      "net_income": 1052000000,
+      "total_assets": 46534000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2486000000,
+      "capital_expenditure": 4870000000,
+      "free_cash_flow": -2384000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

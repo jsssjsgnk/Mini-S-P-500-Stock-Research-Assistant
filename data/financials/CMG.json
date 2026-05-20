@@ -1,0 +1,94 @@
+{
+  "ticker": "CMG",
+  "company": "Chipotle Mexican Grill",
+  "cik": "0001058090",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058090.json",
+  "collected_at": "2026-05-20T10:02:27.834950+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058090.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7547061000,
+      "gross_profit": null,
+      "operating_income": 804943000,
+      "net_income": 652984000,
+      "total_assets": 6652958000,
+      "total_liabilities": 4355584000,
+      "operating_cash_flow": 1282081000,
+      "capital_expenditure": 442475000,
+      "free_cash_flow": 839606000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8634652000,
+      "gross_profit": null,
+      "operating_income": 1160403000,
+      "net_income": 899101000,
+      "total_assets": 6927504000,
+      "total_liabilities": 4559481000,
+      "operating_cash_flow": 1323179000,
+      "capital_expenditure": 479164000,
+      "free_cash_flow": 844015000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9871649000,
+      "gross_profit": null,
+      "operating_income": 1557813000,
+      "net_income": 1228737000,
+      "total_assets": 8044362000,
+      "total_liabilities": 4982155000,
+      "operating_cash_flow": 1783477000,
+      "capital_expenditure": 560731000,
+      "free_cash_flow": 1222746000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11313853000,
+      "gross_profit": null,
+      "operating_income": 1916333000,
+      "net_income": 1534110000,
+      "total_assets": 9204374000,
+      "total_liabilities": 5548828000,
+      "operating_cash_flow": 2105076000,
+      "capital_expenditure": 593603000,
+      "free_cash_flow": 1511473000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 11925601000,
+      "gross_profit": null,
+      "operating_income": 1935798000,
+      "net_income": 1535761000,
+      "total_assets": 8994531000,
+      "total_liabilities": 6163924000,
+      "operating_cash_flow": 2113926000,
+      "capital_expenditure": 666336000,
+      "free_cash_flow": 1447590000,
+      "r_and_d_expense": null
+    }
+  ]
+}

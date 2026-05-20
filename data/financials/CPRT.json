@@ -1,0 +1,94 @@
+{
+  "ticker": "CPRT",
+  "company": "Copart",
+  "cik": "0000900075",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000900075.json",
+  "collected_at": "2026-05-20T10:02:48.683626+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000900075.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1136426000,
+      "net_income": 936495000,
+      "total_assets": 4562143000,
+      "total_liabilities": 1032942000,
+      "operating_cash_flow": 990891000,
+      "capital_expenditure": 462996000,
+      "free_cash_flow": 527895000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1374997000,
+      "net_income": 1090130000,
+      "total_assets": 5308864000,
+      "total_liabilities": 683265000,
+      "operating_cash_flow": 1176683000,
+      "capital_expenditure": 337448000,
+      "free_cash_flow": 839235000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1486569000,
+      "net_income": 1237741000,
+      "total_assets": 6737879000,
+      "total_liabilities": 750439000,
+      "operating_cash_flow": 1364210000,
+      "capital_expenditure": 516636000,
+      "free_cash_flow": 847574000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1572023000,
+      "net_income": 1363020000,
+      "total_assets": 8427764000,
+      "total_liabilities": 879209000,
+      "operating_cash_flow": 1472564000,
+      "capital_expenditure": 510990000,
+      "free_cash_flow": 961574000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1696714000,
+      "net_income": 1552449000,
+      "total_assets": 10090902000,
+      "total_liabilities": 883411000,
+      "operating_cash_flow": 1799750000,
+      "capital_expenditure": 568990000,
+      "free_cash_flow": 1230760000,
+      "r_and_d_expense": null
+    }
+  ]
+}

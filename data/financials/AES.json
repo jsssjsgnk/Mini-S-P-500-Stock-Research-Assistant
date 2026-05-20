@@ -1,0 +1,94 @@
+{
+  "ticker": "AES",
+  "company": "AES Corporation",
+  "cik": "0000874761",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874761.json",
+  "collected_at": "2026-05-20T10:01:21.389391+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874761.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2770000000,
+      "gross_profit": 559000000,
+      "operating_income": null,
+      "net_income": -632000000,
+      "total_assets": 32963000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1902000000,
+      "capital_expenditure": 2116000000,
+      "free_cash_flow": -214000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3060000000,
+      "gross_profit": 563000000,
+      "operating_income": null,
+      "net_income": -903000000,
+      "total_assets": 38363000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2715000000,
+      "capital_expenditure": 4551000000,
+      "free_cash_flow": -1836000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12668000000,
+      "gross_profit": 2504000000,
+      "operating_income": null,
+      "net_income": 249000000,
+      "total_assets": 44799000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3034000000,
+      "capital_expenditure": 7724000000,
+      "free_cash_flow": -4690000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 12278000000,
+      "gross_profit": 2314000000,
+      "operating_income": null,
+      "net_income": 1679000000,
+      "total_assets": 47406000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2752000000,
+      "capital_expenditure": 7392000000,
+      "free_cash_flow": -4640000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12233000000,
+      "gross_profit": 2211000000,
+      "operating_income": null,
+      "net_income": 910000000,
+      "total_assets": 51768000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4306000000,
+      "capital_expenditure": 5929000000,
+      "free_cash_flow": -1623000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

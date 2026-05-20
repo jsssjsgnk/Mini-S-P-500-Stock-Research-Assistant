@@ -1,0 +1,41 @@
+{
+  "ticker": "EA",
+  "safe_ticker": "EA",
+  "company": "Electronic Arts",
+  "cik": "0000712515",
+  "form": "10-K",
+  "filing_year": 2026,
+  "filing_date": "2026-05-11",
+  "report_date": "2026-03-31",
+  "accession": "0001628280-26-033617",
+  "primary_document": "ea-20260331.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/712515/000162828026033617/ea-20260331.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/EA/filing.html",
+  "text_path": "data/filings_10k/EA/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/EA/sections/item_1_business.txt",
+      "characters": 119999
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/EA/sections/item_1a_risk_factors.txt",
+      "characters": 163876
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/EA/sections/item_7_mda.txt",
+      "characters": 49291
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:25:02.838371+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

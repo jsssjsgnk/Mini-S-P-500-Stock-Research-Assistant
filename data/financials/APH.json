@@ -1,0 +1,94 @@
+{
+  "ticker": "APH",
+  "company": "Amphenol",
+  "cik": "0000820313",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000820313.json",
+  "collected_at": "2026-05-20T10:01:39.612999+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000820313.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 10876300000,
+      "gross_profit": 3401800000,
+      "operating_income": 2105100000,
+      "net_income": 1590800000,
+      "total_assets": 14678400000,
+      "total_liabilities": 8299300000,
+      "operating_cash_flow": 1540100000,
+      "capital_expenditure": 360400000,
+      "free_cash_flow": 1179700000,
+      "r_and_d_expense": 317700000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12623000000,
+      "gross_profit": 4028200000,
+      "operating_income": 2585800000,
+      "net_income": 1902300000,
+      "total_assets": 15326200000,
+      "total_liabilities": 8232100000,
+      "operating_cash_flow": 2174600000,
+      "capital_expenditure": 383800000,
+      "free_cash_flow": 1790800000,
+      "r_and_d_expense": 323600000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12554700000,
+      "gross_profit": 4084100000,
+      "operating_income": 2559600000,
+      "net_income": 1928000000,
+      "total_assets": 16526400000,
+      "total_liabilities": 8099900000,
+      "operating_cash_flow": 2528700000,
+      "capital_expenditure": 372800000,
+      "free_cash_flow": 2155900000,
+      "r_and_d_expense": 342200000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15222700000,
+      "gross_profit": 5139700000,
+      "operating_income": 3156900000,
+      "net_income": 2424000000,
+      "total_assets": 21440200000,
+      "total_liabilities": 11584100000,
+      "operating_cash_flow": 2814700000,
+      "capital_expenditure": 665400000,
+      "free_cash_flow": 2149300000,
+      "r_and_d_expense": 453000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 23094700000,
+      "gross_profit": 8517700000,
+      "operating_income": 5868600000,
+      "net_income": 4270300000,
+      "total_assets": 36236900000,
+      "total_liabilities": 22727200000,
+      "operating_cash_flow": 5374700000,
+      "capital_expenditure": 996600000,
+      "free_cash_flow": 4378100000,
+      "r_and_d_expense": 647000000
+    }
+  ]
+}

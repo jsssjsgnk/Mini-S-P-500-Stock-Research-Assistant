@@ -1,0 +1,94 @@
+{
+  "ticker": "WEC",
+  "company": "WEC Energy Group",
+  "cik": "0000783325",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000783325.json",
+  "collected_at": "2026-05-20T10:07:07.468452+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000783325.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 8316000000,
+      "gross_profit": null,
+      "operating_income": 1714900000,
+      "net_income": 1298500000,
+      "total_assets": 38988500000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2032700000,
+      "capital_expenditure": 2372700000,
+      "free_cash_flow": -340000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 9597400000,
+      "gross_profit": null,
+      "operating_income": 1924200000,
+      "net_income": 1409700000,
+      "total_assets": 41872100000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2060700000,
+      "capital_expenditure": 2696900000,
+      "free_cash_flow": -636200000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8893000000,
+      "gross_profit": null,
+      "operating_income": 1908000000,
+      "net_income": 1331700000,
+      "total_assets": 43939700000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3018400000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8599900000,
+      "gross_profit": null,
+      "operating_income": 2152800000,
+      "net_income": 1524300000,
+      "total_assets": 47363200000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3211800000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9800100000,
+      "gross_profit": null,
+      "operating_income": 2244900000,
+      "net_income": 1555500000,
+      "total_assets": 51518300000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3379400000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

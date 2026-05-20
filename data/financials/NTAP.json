@@ -1,0 +1,94 @@
+{
+  "ticker": "NTAP",
+  "company": "NetApp",
+  "cik": "0001002047",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002047.json",
+  "collected_at": "2026-05-20T10:05:14.835321+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002047.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5744000000,
+      "gross_profit": 3815000000,
+      "operating_income": 1031000000,
+      "net_income": 730000000,
+      "total_assets": 9360000000,
+      "total_liabilities": 8675000000,
+      "operating_cash_flow": 1333000000,
+      "capital_expenditure": 162000000,
+      "free_cash_flow": 1171000000,
+      "r_and_d_expense": 881000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6318000000,
+      "gross_profit": 4220000000,
+      "operating_income": 1157000000,
+      "net_income": 937000000,
+      "total_assets": 10026000000,
+      "total_liabilities": 9188000000,
+      "operating_cash_flow": 1211000000,
+      "capital_expenditure": 226000000,
+      "free_cash_flow": 985000000,
+      "r_and_d_expense": 881000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6362000000,
+      "gross_profit": 4209000000,
+      "operating_income": 1018000000,
+      "net_income": 1274000000,
+      "total_assets": 9818000000,
+      "total_liabilities": 8659000000,
+      "operating_cash_flow": 1107000000,
+      "capital_expenditure": 239000000,
+      "free_cash_flow": 868000000,
+      "r_and_d_expense": 956000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6268000000,
+      "gross_profit": 4433000000,
+      "operating_income": 1214000000,
+      "net_income": 986000000,
+      "total_assets": 9887000000,
+      "total_liabilities": 8741000000,
+      "operating_cash_flow": 1685000000,
+      "capital_expenditure": 155000000,
+      "free_cash_flow": 1530000000,
+      "r_and_d_expense": 1029000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6572000000,
+      "gross_profit": 4613000000,
+      "operating_income": 1337000000,
+      "net_income": 1186000000,
+      "total_assets": 10823000000,
+      "total_liabilities": 9783000000,
+      "operating_cash_flow": 1506000000,
+      "capital_expenditure": 168000000,
+      "free_cash_flow": 1338000000,
+      "r_and_d_expense": 1012000000
+    }
+  ]
+}

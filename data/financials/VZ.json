@@ -1,0 +1,94 @@
+{
+  "ticker": "VZ",
+  "company": "Verizon",
+  "cik": "0000732712",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000732712.json",
+  "collected_at": "2026-05-20T10:06:57.111343+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000732712.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 133613000000,
+      "gross_profit": null,
+      "operating_income": 32448000000,
+      "net_income": 22065000000,
+      "total_assets": 366596000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 39539000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 136835000000,
+      "gross_profit": null,
+      "operating_income": 30467000000,
+      "net_income": 21256000000,
+      "total_assets": 379680000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 37141000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 133974000000,
+      "gross_profit": null,
+      "operating_income": 22877000000,
+      "net_income": 11614000000,
+      "total_assets": 380255000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 37475000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 134788000000,
+      "gross_profit": null,
+      "operating_income": 28686000000,
+      "net_income": 17506000000,
+      "total_assets": 384711000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 36912000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 138191000000,
+      "gross_profit": null,
+      "operating_income": 29259000000,
+      "net_income": 17174000000,
+      "total_assets": 404258000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 37137000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

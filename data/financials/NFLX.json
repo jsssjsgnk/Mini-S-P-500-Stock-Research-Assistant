@@ -1,0 +1,94 @@
+{
+  "ticker": "NFLX",
+  "company": "Netflix",
+  "cik": "0001065280",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+  "collected_at": "2026-05-20T10:05:15.433983+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 29697844000,
+      "gross_profit": null,
+      "operating_income": 6194509000,
+      "net_income": 5116228000,
+      "total_assets": 44584663000,
+      "total_liabilities": 28735415000,
+      "operating_cash_flow": 392610000,
+      "capital_expenditure": 524585000,
+      "free_cash_flow": -131975000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 31615550000,
+      "gross_profit": null,
+      "operating_income": 5632831000,
+      "net_income": 4491924000,
+      "total_assets": 48594768000,
+      "total_liabilities": 27817367000,
+      "operating_cash_flow": 2026257000,
+      "capital_expenditure": 407729000,
+      "free_cash_flow": 1618528000,
+      "r_and_d_expense": 2711041000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 33723297000,
+      "gross_profit": null,
+      "operating_income": 6954003000,
+      "net_income": 5407990000,
+      "total_assets": 48731992000,
+      "total_liabilities": 28143679000,
+      "operating_cash_flow": 7274301000,
+      "capital_expenditure": 348552000,
+      "free_cash_flow": 6925749000,
+      "r_and_d_expense": 2675758000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 39000966000,
+      "gross_profit": null,
+      "operating_income": 10417614000,
+      "net_income": 8711631000,
+      "total_assets": 53630374000,
+      "total_liabilities": 28886807000,
+      "operating_cash_flow": 7361364000,
+      "capital_expenditure": 439538000,
+      "free_cash_flow": 6921826000,
+      "r_and_d_expense": 2925295000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 45183036000,
+      "gross_profit": null,
+      "operating_income": 13326603000,
+      "net_income": 10981201000,
+      "total_assets": 55596993000,
+      "total_liabilities": 28981505000,
+      "operating_cash_flow": 10149273000,
+      "capital_expenditure": 688220000,
+      "free_cash_flow": 9461053000,
+      "r_and_d_expense": 3391390000
+    }
+  ]
+}

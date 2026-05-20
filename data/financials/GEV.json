@@ -1,0 +1,52 @@
+{
+  "ticker": "GEV",
+  "company": "GE Vernova",
+  "cik": "0001996810",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
+  "collected_at": "2026-05-20T10:03:50.425760+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2024,
+      "revenue": 34935000000,
+      "gross_profit": 6085000000,
+      "operating_income": 471000000,
+      "net_income": 1552000000,
+      "total_assets": 51485000000,
+      "total_liabilities": 40892000000,
+      "operating_cash_flow": 2583000000,
+      "capital_expenditure": 883000000,
+      "free_cash_flow": 1700000000,
+      "r_and_d_expense": 982000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 38068000000,
+      "gross_profit": 7535000000,
+      "operating_income": 1388000000,
+      "net_income": 4884000000,
+      "total_assets": 63016000000,
+      "total_liabilities": 50720000000,
+      "operating_cash_flow": 4987000000,
+      "capital_expenditure": 1277000000,
+      "free_cash_flow": 3710000000,
+      "r_and_d_expense": 1197000000
+    }
+  ]
+}

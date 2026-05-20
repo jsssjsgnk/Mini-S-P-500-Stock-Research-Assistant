@@ -1,0 +1,94 @@
+{
+  "ticker": "DDOG",
+  "company": "Datadog",
+  "cik": "0001561550",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json",
+  "collected_at": "2026-05-20T10:02:59.585717+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1028784000,
+      "gross_profit": 794539000,
+      "operating_income": -19156000,
+      "net_income": -20745000,
+      "total_assets": 2380794000,
+      "total_liabilities": 1339591000,
+      "operating_cash_flow": 286545000,
+      "capital_expenditure": 9956000,
+      "free_cash_flow": 276589000,
+      "r_and_d_expense": 419769000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1675100000,
+      "gross_profit": 1328357000,
+      "operating_income": -58695000,
+      "net_income": -50160000,
+      "total_assets": 3004852000,
+      "total_liabilities": 1594347000,
+      "operating_cash_flow": 418407000,
+      "capital_expenditure": 35261000,
+      "free_cash_flow": 383146000,
+      "r_and_d_expense": 752351000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2128359000,
+      "gross_profit": 1718451000,
+      "operating_income": -33464000,
+      "net_income": 48568000,
+      "total_assets": 3936072000,
+      "total_liabilities": 1910718000,
+      "operating_cash_flow": 659954000,
+      "capital_expenditure": 27586000,
+      "free_cash_flow": 632368000,
+      "r_and_d_expense": 962447000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2684275000,
+      "gross_profit": 2168744000,
+      "operating_income": 54284000,
+      "net_income": -600000,
+      "total_assets": 5785339000,
+      "total_liabilities": 3070976000,
+      "operating_cash_flow": 870603000,
+      "capital_expenditure": 34719000,
+      "free_cash_flow": 835884000,
+      "r_and_d_expense": 1152703000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3427158000,
+      "gross_profit": 2740201000,
+      "operating_income": -44373000,
+      "net_income": 107741000,
+      "total_assets": 6643844000,
+      "total_liabilities": 2911638000,
+      "operating_cash_flow": 1050135000,
+      "capital_expenditure": 49578000,
+      "free_cash_flow": 1000557000,
+      "r_and_d_expense": 1548451000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "MOS",
+  "company": "Mosaic Company (The)",
+  "cik": "0001285785",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001285785.json",
+  "collected_at": "2026-05-20T10:05:12.273718+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001285785.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 12357400000,
+      "gross_profit": 3200300000,
+      "operating_income": 2468500000,
+      "net_income": 1630600000,
+      "total_assets": 22036400000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2187000000,
+      "capital_expenditure": 1288600000,
+      "free_cash_flow": 898400000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 19125200000,
+      "gross_profit": 5755800000,
+      "operating_income": 4785300000,
+      "net_income": 3582800000,
+      "total_assets": 23386000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3935800000,
+      "capital_expenditure": 1247300000,
+      "free_cash_flow": 2688500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13696100000,
+      "gross_profit": 2210600000,
+      "operating_income": 1338100000,
+      "net_income": 1164900000,
+      "total_assets": 23032800000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2407200000,
+      "capital_expenditure": 1402400000,
+      "free_cash_flow": 1004800000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11122800000,
+      "gross_profit": 1511900000,
+      "operating_income": 621500000,
+      "net_income": 174900000,
+      "total_assets": 22924000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1299200000,
+      "capital_expenditure": 1251800000,
+      "free_cash_flow": 47400000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12052400000,
+      "gross_profit": 1901900000,
+      "operating_income": 821500000,
+      "net_income": 540700000,
+      "total_assets": 24480100000,
+      "total_liabilities": null,
+      "operating_cash_flow": 824800000,
+      "capital_expenditure": 1359400000,
+      "free_cash_flow": -534600000,
+      "r_and_d_expense": null
+    }
+  ]
+}

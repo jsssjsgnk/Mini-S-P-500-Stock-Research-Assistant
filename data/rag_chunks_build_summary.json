@@ -1,0 +1,3529 @@
+{
+  "ticker_dirs": 503,
+  "chunk_files": 503,
+  "total_chunks": 78313,
+  "zero_chunk_files": [],
+  "results": [
+    {
+      "ticker": "A",
+      "safe_ticker": "A",
+      "status": "ok",
+      "chunks": 118,
+      "path": "data/rag_chunks/A.jsonl"
+    },
+    {
+      "ticker": "AAPL",
+      "safe_ticker": "AAPL",
+      "status": "ok",
+      "chunks": 93,
+      "path": "data/rag_chunks/AAPL.jsonl"
+    },
+    {
+      "ticker": "ABBV",
+      "safe_ticker": "ABBV",
+      "status": "ok",
+      "chunks": 157,
+      "path": "data/rag_chunks/ABBV.jsonl"
+    },
+    {
+      "ticker": "ABNB",
+      "safe_ticker": "ABNB",
+      "status": "ok",
+      "chunks": 201,
+      "path": "data/rag_chunks/ABNB.jsonl"
+    },
+    {
+      "ticker": "ABT",
+      "safe_ticker": "ABT",
+      "status": "ok",
+      "chunks": 122,
+      "path": "data/rag_chunks/ABT.jsonl"
+    },
+    {
+      "ticker": "ACGL",
+      "safe_ticker": "ACGL",
+      "status": "ok",
+      "chunks": 374,
+      "path": "data/rag_chunks/ACGL.jsonl"
+    },
+    {
+      "ticker": "ACN",
+      "safe_ticker": "ACN",
+      "status": "ok",
+      "chunks": 75,
+      "path": "data/rag_chunks/ACN.jsonl"
+    },
+    {
+      "ticker": "ADBE",
+      "safe_ticker": "ADBE",
+      "status": "ok",
+      "chunks": 78,
+      "path": "data/rag_chunks/ADBE.jsonl"
+    },
+    {
+      "ticker": "ADI",
+      "safe_ticker": "ADI",
+      "status": "ok",
+      "chunks": 139,
+      "path": "data/rag_chunks/ADI.jsonl"
+    },
+    {
+      "ticker": "ADM",
+      "safe_ticker": "ADM",
+      "status": "ok",
+      "chunks": 168,
+      "path": "data/rag_chunks/ADM.jsonl"
+    },
+    {
+      "ticker": "ADP",
+      "safe_ticker": "ADP",
+      "status": "ok",
+      "chunks": 142,
+      "path": "data/rag_chunks/ADP.jsonl"
+    },
+    {
+      "ticker": "ADSK",
+      "safe_ticker": "ADSK",
+      "status": "ok",
+      "chunks": 181,
+      "path": "data/rag_chunks/ADSK.jsonl"
+    },
+    {
+      "ticker": "AEE",
+      "safe_ticker": "AEE",
+      "status": "ok",
+      "chunks": 189,
+      "path": "data/rag_chunks/AEE.jsonl"
+    },
+    {
+      "ticker": "AEP",
+      "safe_ticker": "AEP",
+      "status": "ok",
+      "chunks": 145,
+      "path": "data/rag_chunks/AEP.jsonl"
+    },
+    {
+      "ticker": "AES",
+      "safe_ticker": "AES",
+      "status": "ok",
+      "chunks": 278,
+      "path": "data/rag_chunks/AES.jsonl"
+    },
+    {
+      "ticker": "AFL",
+      "safe_ticker": "AFL",
+      "status": "ok",
+      "chunks": 133,
+      "path": "data/rag_chunks/AFL.jsonl"
+    },
+    {
+      "ticker": "AIG",
+      "safe_ticker": "AIG",
+      "status": "ok",
+      "chunks": 195,
+      "path": "data/rag_chunks/AIG.jsonl"
+    },
+    {
+      "ticker": "AIZ",
+      "safe_ticker": "AIZ",
+      "status": "ok",
+      "chunks": 166,
+      "path": "data/rag_chunks/AIZ.jsonl"
+    },
+    {
+      "ticker": "AJG",
+      "safe_ticker": "AJG",
+      "status": "ok",
+      "chunks": 177,
+      "path": "data/rag_chunks/AJG.jsonl"
+    },
+    {
+      "ticker": "AKAM",
+      "safe_ticker": "AKAM",
+      "status": "ok",
+      "chunks": 94,
+      "path": "data/rag_chunks/AKAM.jsonl"
+    },
+    {
+      "ticker": "ALB",
+      "safe_ticker": "ALB",
+      "status": "ok",
+      "chunks": 294,
+      "path": "data/rag_chunks/ALB.jsonl"
+    },
+    {
+      "ticker": "ALGN",
+      "safe_ticker": "ALGN",
+      "status": "ok",
+      "chunks": 201,
+      "path": "data/rag_chunks/ALGN.jsonl"
+    },
+    {
+      "ticker": "ALL",
+      "safe_ticker": "ALL",
+      "status": "ok",
+      "chunks": 241,
+      "path": "data/rag_chunks/ALL.jsonl"
+    },
+    {
+      "ticker": "ALLE",
+      "safe_ticker": "ALLE",
+      "status": "ok",
+      "chunks": 105,
+      "path": "data/rag_chunks/ALLE.jsonl"
+    },
+    {
+      "ticker": "AMAT",
+      "safe_ticker": "AMAT",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/AMAT.jsonl"
+    },
+    {
+      "ticker": "AMCR",
+      "safe_ticker": "AMCR",
+      "status": "ok",
+      "chunks": 94,
+      "path": "data/rag_chunks/AMCR.jsonl"
+    },
+    {
+      "ticker": "AMD",
+      "safe_ticker": "AMD",
+      "status": "ok",
+      "chunks": 199,
+      "path": "data/rag_chunks/AMD.jsonl"
+    },
+    {
+      "ticker": "AME",
+      "safe_ticker": "AME",
+      "status": "ok",
+      "chunks": 125,
+      "path": "data/rag_chunks/AME.jsonl"
+    },
+    {
+      "ticker": "AMGN",
+      "safe_ticker": "AMGN",
+      "status": "ok",
+      "chunks": 240,
+      "path": "data/rag_chunks/AMGN.jsonl"
+    },
+    {
+      "ticker": "AMP",
+      "safe_ticker": "AMP",
+      "status": "ok",
+      "chunks": 148,
+      "path": "data/rag_chunks/AMP.jsonl"
+    },
+    {
+      "ticker": "AMT",
+      "safe_ticker": "AMT",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/AMT.jsonl"
+    },
+    {
+      "ticker": "AMZN",
+      "safe_ticker": "AMZN",
+      "status": "ok",
+      "chunks": 196,
+      "path": "data/rag_chunks/AMZN.jsonl"
+    },
+    {
+      "ticker": "ANET",
+      "safe_ticker": "ANET",
+      "status": "ok",
+      "chunks": 244,
+      "path": "data/rag_chunks/ANET.jsonl"
+    },
+    {
+      "ticker": "AON",
+      "safe_ticker": "AON",
+      "status": "ok",
+      "chunks": 96,
+      "path": "data/rag_chunks/AON.jsonl"
+    },
+    {
+      "ticker": "AOS",
+      "safe_ticker": "AOS",
+      "status": "ok",
+      "chunks": 76,
+      "path": "data/rag_chunks/AOS.jsonl"
+    },
+    {
+      "ticker": "APA",
+      "safe_ticker": "APA",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/APA.jsonl"
+    },
+    {
+      "ticker": "APD",
+      "safe_ticker": "APD",
+      "status": "ok",
+      "chunks": 116,
+      "path": "data/rag_chunks/APD.jsonl"
+    },
+    {
+      "ticker": "APH",
+      "safe_ticker": "APH",
+      "status": "ok",
+      "chunks": 132,
+      "path": "data/rag_chunks/APH.jsonl"
+    },
+    {
+      "ticker": "APO",
+      "safe_ticker": "APO",
+      "status": "ok",
+      "chunks": 191,
+      "path": "data/rag_chunks/APO.jsonl"
+    },
+    {
+      "ticker": "APP",
+      "safe_ticker": "APP",
+      "status": "ok",
+      "chunks": 192,
+      "path": "data/rag_chunks/APP.jsonl"
+    },
+    {
+      "ticker": "APTV",
+      "safe_ticker": "APTV",
+      "status": "ok",
+      "chunks": 181,
+      "path": "data/rag_chunks/APTV.jsonl"
+    },
+    {
+      "ticker": "ARE",
+      "safe_ticker": "ARE",
+      "status": "ok",
+      "chunks": 364,
+      "path": "data/rag_chunks/ARE.jsonl"
+    },
+    {
+      "ticker": "ARES",
+      "safe_ticker": "ARES",
+      "status": "ok",
+      "chunks": 544,
+      "path": "data/rag_chunks/ARES.jsonl"
+    },
+    {
+      "ticker": "ATO",
+      "safe_ticker": "ATO",
+      "status": "ok",
+      "chunks": 127,
+      "path": "data/rag_chunks/ATO.jsonl"
+    },
+    {
+      "ticker": "AVB",
+      "safe_ticker": "AVB",
+      "status": "ok",
+      "chunks": 148,
+      "path": "data/rag_chunks/AVB.jsonl"
+    },
+    {
+      "ticker": "AVGO",
+      "safe_ticker": "AVGO",
+      "status": "ok",
+      "chunks": 184,
+      "path": "data/rag_chunks/AVGO.jsonl"
+    },
+    {
+      "ticker": "AVY",
+      "safe_ticker": "AVY",
+      "status": "ok",
+      "chunks": 118,
+      "path": "data/rag_chunks/AVY.jsonl"
+    },
+    {
+      "ticker": "AWK",
+      "safe_ticker": "AWK",
+      "status": "ok",
+      "chunks": 289,
+      "path": "data/rag_chunks/AWK.jsonl"
+    },
+    {
+      "ticker": "AXON",
+      "safe_ticker": "AXON",
+      "status": "ok",
+      "chunks": 172,
+      "path": "data/rag_chunks/AXON.jsonl"
+    },
+    {
+      "ticker": "AXP",
+      "safe_ticker": "AXP",
+      "status": "ok",
+      "chunks": 158,
+      "path": "data/rag_chunks/AXP.jsonl"
+    },
+    {
+      "ticker": "AZO",
+      "safe_ticker": "AZO",
+      "status": "ok",
+      "chunks": 146,
+      "path": "data/rag_chunks/AZO.jsonl"
+    },
+    {
+      "ticker": "BA",
+      "safe_ticker": "BA",
+      "status": "ok",
+      "chunks": 158,
+      "path": "data/rag_chunks/BA.jsonl"
+    },
+    {
+      "ticker": "BAC",
+      "safe_ticker": "BAC",
+      "status": "ok",
+      "chunks": 322,
+      "path": "data/rag_chunks/BAC.jsonl"
+    },
+    {
+      "ticker": "BALL",
+      "safe_ticker": "BALL",
+      "status": "ok",
+      "chunks": 65,
+      "path": "data/rag_chunks/BALL.jsonl"
+    },
+    {
+      "ticker": "BAX",
+      "safe_ticker": "BAX",
+      "status": "ok",
+      "chunks": 199,
+      "path": "data/rag_chunks/BAX.jsonl"
+    },
+    {
+      "ticker": "BBY",
+      "safe_ticker": "BBY",
+      "status": "ok",
+      "chunks": 62,
+      "path": "data/rag_chunks/BBY.jsonl"
+    },
+    {
+      "ticker": "BDX",
+      "safe_ticker": "BDX",
+      "status": "ok",
+      "chunks": 145,
+      "path": "data/rag_chunks/BDX.jsonl"
+    },
+    {
+      "ticker": "BEN",
+      "safe_ticker": "BEN",
+      "status": "ok",
+      "chunks": 149,
+      "path": "data/rag_chunks/BEN.jsonl"
+    },
+    {
+      "ticker": "BF.B",
+      "safe_ticker": "BF-B",
+      "status": "ok",
+      "chunks": 87,
+      "path": "data/rag_chunks/BF-B.jsonl"
+    },
+    {
+      "ticker": "BG",
+      "safe_ticker": "BG",
+      "status": "ok",
+      "chunks": 182,
+      "path": "data/rag_chunks/BG.jsonl"
+    },
+    {
+      "ticker": "BIIB",
+      "safe_ticker": "BIIB",
+      "status": "ok",
+      "chunks": 248,
+      "path": "data/rag_chunks/BIIB.jsonl"
+    },
+    {
+      "ticker": "BK",
+      "safe_ticker": "BK",
+      "status": "ok",
+      "chunks": 24,
+      "path": "data/rag_chunks/BK.jsonl"
+    },
+    {
+      "ticker": "BKNG",
+      "safe_ticker": "BKNG",
+      "status": "ok",
+      "chunks": 130,
+      "path": "data/rag_chunks/BKNG.jsonl"
+    },
+    {
+      "ticker": "BKR",
+      "safe_ticker": "BKR",
+      "status": "ok",
+      "chunks": 56,
+      "path": "data/rag_chunks/BKR.jsonl"
+    },
+    {
+      "ticker": "BLDR",
+      "safe_ticker": "BLDR",
+      "status": "ok",
+      "chunks": 161,
+      "path": "data/rag_chunks/BLDR.jsonl"
+    },
+    {
+      "ticker": "BLK",
+      "safe_ticker": "BLK",
+      "status": "ok",
+      "chunks": 210,
+      "path": "data/rag_chunks/BLK.jsonl"
+    },
+    {
+      "ticker": "BMY",
+      "safe_ticker": "BMY",
+      "status": "ok",
+      "chunks": 161,
+      "path": "data/rag_chunks/BMY.jsonl"
+    },
+    {
+      "ticker": "BR",
+      "safe_ticker": "BR",
+      "status": "ok",
+      "chunks": 139,
+      "path": "data/rag_chunks/BR.jsonl"
+    },
+    {
+      "ticker": "BRK.B",
+      "safe_ticker": "BRK-B",
+      "status": "ok",
+      "chunks": 121,
+      "path": "data/rag_chunks/BRK-B.jsonl"
+    },
+    {
+      "ticker": "BRO",
+      "safe_ticker": "BRO",
+      "status": "ok",
+      "chunks": 182,
+      "path": "data/rag_chunks/BRO.jsonl"
+    },
+    {
+      "ticker": "BSX",
+      "safe_ticker": "BSX",
+      "status": "ok",
+      "chunks": 150,
+      "path": "data/rag_chunks/BSX.jsonl"
+    },
+    {
+      "ticker": "BX",
+      "safe_ticker": "BX",
+      "status": "ok",
+      "chunks": 203,
+      "path": "data/rag_chunks/BX.jsonl"
+    },
+    {
+      "ticker": "BXP",
+      "safe_ticker": "BXP",
+      "status": "ok",
+      "chunks": 242,
+      "path": "data/rag_chunks/BXP.jsonl"
+    },
+    {
+      "ticker": "C",
+      "safe_ticker": "C",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/C.jsonl"
+    },
+    {
+      "ticker": "CAG",
+      "safe_ticker": "CAG",
+      "status": "ok",
+      "chunks": 112,
+      "path": "data/rag_chunks/CAG.jsonl"
+    },
+    {
+      "ticker": "CAH",
+      "safe_ticker": "CAH",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/CAH.jsonl"
+    },
+    {
+      "ticker": "CARR",
+      "safe_ticker": "CARR",
+      "status": "ok",
+      "chunks": 142,
+      "path": "data/rag_chunks/CARR.jsonl"
+    },
+    {
+      "ticker": "CASY",
+      "safe_ticker": "CASY",
+      "status": "ok",
+      "chunks": 115,
+      "path": "data/rag_chunks/CASY.jsonl"
+    },
+    {
+      "ticker": "CAT",
+      "safe_ticker": "CAT",
+      "status": "ok",
+      "chunks": 190,
+      "path": "data/rag_chunks/CAT.jsonl"
+    },
+    {
+      "ticker": "CB",
+      "safe_ticker": "CB",
+      "status": "ok",
+      "chunks": 139,
+      "path": "data/rag_chunks/CB.jsonl"
+    },
+    {
+      "ticker": "CBOE",
+      "safe_ticker": "CBOE",
+      "status": "ok",
+      "chunks": 242,
+      "path": "data/rag_chunks/CBOE.jsonl"
+    },
+    {
+      "ticker": "CBRE",
+      "safe_ticker": "CBRE",
+      "status": "ok",
+      "chunks": 192,
+      "path": "data/rag_chunks/CBRE.jsonl"
+    },
+    {
+      "ticker": "CCI",
+      "safe_ticker": "CCI",
+      "status": "ok",
+      "chunks": 125,
+      "path": "data/rag_chunks/CCI.jsonl"
+    },
+    {
+      "ticker": "CCL",
+      "safe_ticker": "CCL",
+      "status": "ok",
+      "chunks": 99,
+      "path": "data/rag_chunks/CCL.jsonl"
+    },
+    {
+      "ticker": "CDNS",
+      "safe_ticker": "CDNS",
+      "status": "ok",
+      "chunks": 192,
+      "path": "data/rag_chunks/CDNS.jsonl"
+    },
+    {
+      "ticker": "CDW",
+      "safe_ticker": "CDW",
+      "status": "ok",
+      "chunks": 109,
+      "path": "data/rag_chunks/CDW.jsonl"
+    },
+    {
+      "ticker": "CEG",
+      "safe_ticker": "CEG",
+      "status": "ok",
+      "chunks": 246,
+      "path": "data/rag_chunks/CEG.jsonl"
+    },
+    {
+      "ticker": "CF",
+      "safe_ticker": "CF",
+      "status": "ok",
+      "chunks": 201,
+      "path": "data/rag_chunks/CF.jsonl"
+    },
+    {
+      "ticker": "CFG",
+      "safe_ticker": "CFG",
+      "status": "ok",
+      "chunks": 110,
+      "path": "data/rag_chunks/CFG.jsonl"
+    },
+    {
+      "ticker": "CHD",
+      "safe_ticker": "CHD",
+      "status": "ok",
+      "chunks": 157,
+      "path": "data/rag_chunks/CHD.jsonl"
+    },
+    {
+      "ticker": "CHRW",
+      "safe_ticker": "CHRW",
+      "status": "ok",
+      "chunks": 109,
+      "path": "data/rag_chunks/CHRW.jsonl"
+    },
+    {
+      "ticker": "CHTR",
+      "safe_ticker": "CHTR",
+      "status": "ok",
+      "chunks": 131,
+      "path": "data/rag_chunks/CHTR.jsonl"
+    },
+    {
+      "ticker": "CI",
+      "safe_ticker": "CI",
+      "status": "ok",
+      "chunks": 191,
+      "path": "data/rag_chunks/CI.jsonl"
+    },
+    {
+      "ticker": "CIEN",
+      "safe_ticker": "CIEN",
+      "status": "ok",
+      "chunks": 100,
+      "path": "data/rag_chunks/CIEN.jsonl"
+    },
+    {
+      "ticker": "CINF",
+      "safe_ticker": "CINF",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/CINF.jsonl"
+    },
+    {
+      "ticker": "CL",
+      "safe_ticker": "CL",
+      "status": "ok",
+      "chunks": 120,
+      "path": "data/rag_chunks/CL.jsonl"
+    },
+    {
+      "ticker": "CLX",
+      "safe_ticker": "CLX",
+      "status": "ok",
+      "chunks": 177,
+      "path": "data/rag_chunks/CLX.jsonl"
+    },
+    {
+      "ticker": "CMCSA",
+      "safe_ticker": "CMCSA",
+      "status": "ok",
+      "chunks": 143,
+      "path": "data/rag_chunks/CMCSA.jsonl"
+    },
+    {
+      "ticker": "CME",
+      "safe_ticker": "CME",
+      "status": "ok",
+      "chunks": 221,
+      "path": "data/rag_chunks/CME.jsonl"
+    },
+    {
+      "ticker": "CMG",
+      "safe_ticker": "CMG",
+      "status": "ok",
+      "chunks": 89,
+      "path": "data/rag_chunks/CMG.jsonl"
+    },
+    {
+      "ticker": "CMI",
+      "safe_ticker": "CMI",
+      "status": "ok",
+      "chunks": 86,
+      "path": "data/rag_chunks/CMI.jsonl"
+    },
+    {
+      "ticker": "CMS",
+      "safe_ticker": "CMS",
+      "status": "ok",
+      "chunks": 131,
+      "path": "data/rag_chunks/CMS.jsonl"
+    },
+    {
+      "ticker": "CNC",
+      "safe_ticker": "CNC",
+      "status": "ok",
+      "chunks": 227,
+      "path": "data/rag_chunks/CNC.jsonl"
+    },
+    {
+      "ticker": "CNP",
+      "safe_ticker": "CNP",
+      "status": "ok",
+      "chunks": 337,
+      "path": "data/rag_chunks/CNP.jsonl"
+    },
+    {
+      "ticker": "COF",
+      "safe_ticker": "COF",
+      "status": "ok",
+      "chunks": 150,
+      "path": "data/rag_chunks/COF.jsonl"
+    },
+    {
+      "ticker": "COHR",
+      "safe_ticker": "COHR",
+      "status": "ok",
+      "chunks": 155,
+      "path": "data/rag_chunks/COHR.jsonl"
+    },
+    {
+      "ticker": "COIN",
+      "safe_ticker": "COIN",
+      "status": "ok",
+      "chunks": 355,
+      "path": "data/rag_chunks/COIN.jsonl"
+    },
+    {
+      "ticker": "COO",
+      "safe_ticker": "COO",
+      "status": "ok",
+      "chunks": 93,
+      "path": "data/rag_chunks/COO.jsonl"
+    },
+    {
+      "ticker": "COP",
+      "safe_ticker": "COP",
+      "status": "ok",
+      "chunks": 135,
+      "path": "data/rag_chunks/COP.jsonl"
+    },
+    {
+      "ticker": "COR",
+      "safe_ticker": "COR",
+      "status": "ok",
+      "chunks": 241,
+      "path": "data/rag_chunks/COR.jsonl"
+    },
+    {
+      "ticker": "COST",
+      "safe_ticker": "COST",
+      "status": "ok",
+      "chunks": 195,
+      "path": "data/rag_chunks/COST.jsonl"
+    },
+    {
+      "ticker": "CPAY",
+      "safe_ticker": "CPAY",
+      "status": "ok",
+      "chunks": 199,
+      "path": "data/rag_chunks/CPAY.jsonl"
+    },
+    {
+      "ticker": "CPB",
+      "safe_ticker": "CPB",
+      "status": "ok",
+      "chunks": 106,
+      "path": "data/rag_chunks/CPB.jsonl"
+    },
+    {
+      "ticker": "CPRT",
+      "safe_ticker": "CPRT",
+      "status": "ok",
+      "chunks": 77,
+      "path": "data/rag_chunks/CPRT.jsonl"
+    },
+    {
+      "ticker": "CPT",
+      "safe_ticker": "CPT",
+      "status": "ok",
+      "chunks": 41,
+      "path": "data/rag_chunks/CPT.jsonl"
+    },
+    {
+      "ticker": "CRH",
+      "safe_ticker": "CRH",
+      "status": "ok",
+      "chunks": 86,
+      "path": "data/rag_chunks/CRH.jsonl"
+    },
+    {
+      "ticker": "CRL",
+      "safe_ticker": "CRL",
+      "status": "ok",
+      "chunks": 246,
+      "path": "data/rag_chunks/CRL.jsonl"
+    },
+    {
+      "ticker": "CRM",
+      "safe_ticker": "CRM",
+      "status": "ok",
+      "chunks": 182,
+      "path": "data/rag_chunks/CRM.jsonl"
+    },
+    {
+      "ticker": "CRWD",
+      "safe_ticker": "CRWD",
+      "status": "ok",
+      "chunks": 232,
+      "path": "data/rag_chunks/CRWD.jsonl"
+    },
+    {
+      "ticker": "CSCO",
+      "safe_ticker": "CSCO",
+      "status": "ok",
+      "chunks": 200,
+      "path": "data/rag_chunks/CSCO.jsonl"
+    },
+    {
+      "ticker": "CSGP",
+      "safe_ticker": "CSGP",
+      "status": "ok",
+      "chunks": 231,
+      "path": "data/rag_chunks/CSGP.jsonl"
+    },
+    {
+      "ticker": "CSX",
+      "safe_ticker": "CSX",
+      "status": "ok",
+      "chunks": 121,
+      "path": "data/rag_chunks/CSX.jsonl"
+    },
+    {
+      "ticker": "CTAS",
+      "safe_ticker": "CTAS",
+      "status": "ok",
+      "chunks": 80,
+      "path": "data/rag_chunks/CTAS.jsonl"
+    },
+    {
+      "ticker": "CTSH",
+      "safe_ticker": "CTSH",
+      "status": "ok",
+      "chunks": 171,
+      "path": "data/rag_chunks/CTSH.jsonl"
+    },
+    {
+      "ticker": "CTVA",
+      "safe_ticker": "CTVA",
+      "status": "ok",
+      "chunks": 150,
+      "path": "data/rag_chunks/CTVA.jsonl"
+    },
+    {
+      "ticker": "CVNA",
+      "safe_ticker": "CVNA",
+      "status": "ok",
+      "chunks": 151,
+      "path": "data/rag_chunks/CVNA.jsonl"
+    },
+    {
+      "ticker": "CVS",
+      "safe_ticker": "CVS",
+      "status": "ok",
+      "chunks": 315,
+      "path": "data/rag_chunks/CVS.jsonl"
+    },
+    {
+      "ticker": "CVX",
+      "safe_ticker": "CVX",
+      "status": "ok",
+      "chunks": 159,
+      "path": "data/rag_chunks/CVX.jsonl"
+    },
+    {
+      "ticker": "D",
+      "safe_ticker": "D",
+      "status": "ok",
+      "chunks": 139,
+      "path": "data/rag_chunks/D.jsonl"
+    },
+    {
+      "ticker": "DAL",
+      "safe_ticker": "DAL",
+      "status": "ok",
+      "chunks": 106,
+      "path": "data/rag_chunks/DAL.jsonl"
+    },
+    {
+      "ticker": "DASH",
+      "safe_ticker": "DASH",
+      "status": "ok",
+      "chunks": 247,
+      "path": "data/rag_chunks/DASH.jsonl"
+    },
+    {
+      "ticker": "DD",
+      "safe_ticker": "DD",
+      "status": "ok",
+      "chunks": 141,
+      "path": "data/rag_chunks/DD.jsonl"
+    },
+    {
+      "ticker": "DDOG",
+      "safe_ticker": "DDOG",
+      "status": "ok",
+      "chunks": 157,
+      "path": "data/rag_chunks/DDOG.jsonl"
+    },
+    {
+      "ticker": "DE",
+      "safe_ticker": "DE",
+      "status": "ok",
+      "chunks": 171,
+      "path": "data/rag_chunks/DE.jsonl"
+    },
+    {
+      "ticker": "DECK",
+      "safe_ticker": "DECK",
+      "status": "ok",
+      "chunks": 142,
+      "path": "data/rag_chunks/DECK.jsonl"
+    },
+    {
+      "ticker": "DELL",
+      "safe_ticker": "DELL",
+      "status": "ok",
+      "chunks": 155,
+      "path": "data/rag_chunks/DELL.jsonl"
+    },
+    {
+      "ticker": "DG",
+      "safe_ticker": "DG",
+      "status": "ok",
+      "chunks": 110,
+      "path": "data/rag_chunks/DG.jsonl"
+    },
+    {
+      "ticker": "DGX",
+      "safe_ticker": "DGX",
+      "status": "ok",
+      "chunks": 198,
+      "path": "data/rag_chunks/DGX.jsonl"
+    },
+    {
+      "ticker": "DHI",
+      "safe_ticker": "DHI",
+      "status": "ok",
+      "chunks": 90,
+      "path": "data/rag_chunks/DHI.jsonl"
+    },
+    {
+      "ticker": "DHR",
+      "safe_ticker": "DHR",
+      "status": "ok",
+      "chunks": 242,
+      "path": "data/rag_chunks/DHR.jsonl"
+    },
+    {
+      "ticker": "DIS",
+      "safe_ticker": "DIS",
+      "status": "ok",
+      "chunks": 209,
+      "path": "data/rag_chunks/DIS.jsonl"
+    },
+    {
+      "ticker": "DLR",
+      "safe_ticker": "DLR",
+      "status": "ok",
+      "chunks": 123,
+      "path": "data/rag_chunks/DLR.jsonl"
+    },
+    {
+      "ticker": "DLTR",
+      "safe_ticker": "DLTR",
+      "status": "ok",
+      "chunks": 147,
+      "path": "data/rag_chunks/DLTR.jsonl"
+    },
+    {
+      "ticker": "DOC",
+      "safe_ticker": "DOC",
+      "status": "ok",
+      "chunks": 219,
+      "path": "data/rag_chunks/DOC.jsonl"
+    },
+    {
+      "ticker": "DOV",
+      "safe_ticker": "DOV",
+      "status": "ok",
+      "chunks": 106,
+      "path": "data/rag_chunks/DOV.jsonl"
+    },
+    {
+      "ticker": "DOW",
+      "safe_ticker": "DOW",
+      "status": "ok",
+      "chunks": 342,
+      "path": "data/rag_chunks/DOW.jsonl"
+    },
+    {
+      "ticker": "DPZ",
+      "safe_ticker": "DPZ",
+      "status": "ok",
+      "chunks": 211,
+      "path": "data/rag_chunks/DPZ.jsonl"
+    },
+    {
+      "ticker": "DRI",
+      "safe_ticker": "DRI",
+      "status": "ok",
+      "chunks": 71,
+      "path": "data/rag_chunks/DRI.jsonl"
+    },
+    {
+      "ticker": "DTE",
+      "safe_ticker": "DTE",
+      "status": "ok",
+      "chunks": 40,
+      "path": "data/rag_chunks/DTE.jsonl"
+    },
+    {
+      "ticker": "DUK",
+      "safe_ticker": "DUK",
+      "status": "ok",
+      "chunks": 183,
+      "path": "data/rag_chunks/DUK.jsonl"
+    },
+    {
+      "ticker": "DVA",
+      "safe_ticker": "DVA",
+      "status": "ok",
+      "chunks": 226,
+      "path": "data/rag_chunks/DVA.jsonl"
+    },
+    {
+      "ticker": "DVN",
+      "safe_ticker": "DVN",
+      "status": "ok",
+      "chunks": 82,
+      "path": "data/rag_chunks/DVN.jsonl"
+    },
+    {
+      "ticker": "DXCM",
+      "safe_ticker": "DXCM",
+      "status": "ok",
+      "chunks": 63,
+      "path": "data/rag_chunks/DXCM.jsonl"
+    },
+    {
+      "ticker": "EA",
+      "safe_ticker": "EA",
+      "status": "ok",
+      "chunks": 156,
+      "path": "data/rag_chunks/EA.jsonl"
+    },
+    {
+      "ticker": "EBAY",
+      "safe_ticker": "EBAY",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/EBAY.jsonl"
+    },
+    {
+      "ticker": "ECL",
+      "safe_ticker": "ECL",
+      "status": "ok",
+      "chunks": 184,
+      "path": "data/rag_chunks/ECL.jsonl"
+    },
+    {
+      "ticker": "ED",
+      "safe_ticker": "ED",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/ED.jsonl"
+    },
+    {
+      "ticker": "EFX",
+      "safe_ticker": "EFX",
+      "status": "ok",
+      "chunks": 186,
+      "path": "data/rag_chunks/EFX.jsonl"
+    },
+    {
+      "ticker": "EG",
+      "safe_ticker": "EG",
+      "status": "ok",
+      "chunks": 196,
+      "path": "data/rag_chunks/EG.jsonl"
+    },
+    {
+      "ticker": "EIX",
+      "safe_ticker": "EIX",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/EIX.jsonl"
+    },
+    {
+      "ticker": "EL",
+      "safe_ticker": "EL",
+      "status": "ok",
+      "chunks": 116,
+      "path": "data/rag_chunks/EL.jsonl"
+    },
+    {
+      "ticker": "ELV",
+      "safe_ticker": "ELV",
+      "status": "ok",
+      "chunks": 223,
+      "path": "data/rag_chunks/ELV.jsonl"
+    },
+    {
+      "ticker": "EME",
+      "safe_ticker": "EME",
+      "status": "ok",
+      "chunks": 107,
+      "path": "data/rag_chunks/EME.jsonl"
+    },
+    {
+      "ticker": "EMR",
+      "safe_ticker": "EMR",
+      "status": "ok",
+      "chunks": 74,
+      "path": "data/rag_chunks/EMR.jsonl"
+    },
+    {
+      "ticker": "EOG",
+      "safe_ticker": "EOG",
+      "status": "ok",
+      "chunks": 203,
+      "path": "data/rag_chunks/EOG.jsonl"
+    },
+    {
+      "ticker": "EPAM",
+      "safe_ticker": "EPAM",
+      "status": "ok",
+      "chunks": 145,
+      "path": "data/rag_chunks/EPAM.jsonl"
+    },
+    {
+      "ticker": "EQIX",
+      "safe_ticker": "EQIX",
+      "status": "ok",
+      "chunks": 101,
+      "path": "data/rag_chunks/EQIX.jsonl"
+    },
+    {
+      "ticker": "EQR",
+      "safe_ticker": "EQR",
+      "status": "ok",
+      "chunks": 210,
+      "path": "data/rag_chunks/EQR.jsonl"
+    },
+    {
+      "ticker": "EQT",
+      "safe_ticker": "EQT",
+      "status": "ok",
+      "chunks": 243,
+      "path": "data/rag_chunks/EQT.jsonl"
+    },
+    {
+      "ticker": "ERIE",
+      "safe_ticker": "ERIE",
+      "status": "ok",
+      "chunks": 66,
+      "path": "data/rag_chunks/ERIE.jsonl"
+    },
+    {
+      "ticker": "ES",
+      "safe_ticker": "ES",
+      "status": "ok",
+      "chunks": 210,
+      "path": "data/rag_chunks/ES.jsonl"
+    },
+    {
+      "ticker": "ESS",
+      "safe_ticker": "ESS",
+      "status": "ok",
+      "chunks": 229,
+      "path": "data/rag_chunks/ESS.jsonl"
+    },
+    {
+      "ticker": "ETN",
+      "safe_ticker": "ETN",
+      "status": "ok",
+      "chunks": 52,
+      "path": "data/rag_chunks/ETN.jsonl"
+    },
+    {
+      "ticker": "ETR",
+      "safe_ticker": "ETR",
+      "status": "ok",
+      "chunks": 558,
+      "path": "data/rag_chunks/ETR.jsonl"
+    },
+    {
+      "ticker": "EVRG",
+      "safe_ticker": "EVRG",
+      "status": "ok",
+      "chunks": 152,
+      "path": "data/rag_chunks/EVRG.jsonl"
+    },
+    {
+      "ticker": "EW",
+      "safe_ticker": "EW",
+      "status": "ok",
+      "chunks": 100,
+      "path": "data/rag_chunks/EW.jsonl"
+    },
+    {
+      "ticker": "EXC",
+      "safe_ticker": "EXC",
+      "status": "ok",
+      "chunks": 190,
+      "path": "data/rag_chunks/EXC.jsonl"
+    },
+    {
+      "ticker": "EXE",
+      "safe_ticker": "EXE",
+      "status": "ok",
+      "chunks": 157,
+      "path": "data/rag_chunks/EXE.jsonl"
+    },
+    {
+      "ticker": "EXPD",
+      "safe_ticker": "EXPD",
+      "status": "ok",
+      "chunks": 127,
+      "path": "data/rag_chunks/EXPD.jsonl"
+    },
+    {
+      "ticker": "EXPE",
+      "safe_ticker": "EXPE",
+      "status": "ok",
+      "chunks": 145,
+      "path": "data/rag_chunks/EXPE.jsonl"
+    },
+    {
+      "ticker": "EXR",
+      "safe_ticker": "EXR",
+      "status": "ok",
+      "chunks": 61,
+      "path": "data/rag_chunks/EXR.jsonl"
+    },
+    {
+      "ticker": "F",
+      "safe_ticker": "F",
+      "status": "ok",
+      "chunks": 168,
+      "path": "data/rag_chunks/F.jsonl"
+    },
+    {
+      "ticker": "FANG",
+      "safe_ticker": "FANG",
+      "status": "ok",
+      "chunks": 100,
+      "path": "data/rag_chunks/FANG.jsonl"
+    },
+    {
+      "ticker": "FAST",
+      "safe_ticker": "FAST",
+      "status": "ok",
+      "chunks": 73,
+      "path": "data/rag_chunks/FAST.jsonl"
+    },
+    {
+      "ticker": "FCX",
+      "safe_ticker": "FCX",
+      "status": "ok",
+      "chunks": 204,
+      "path": "data/rag_chunks/FCX.jsonl"
+    },
+    {
+      "ticker": "FDS",
+      "safe_ticker": "FDS",
+      "status": "ok",
+      "chunks": 199,
+      "path": "data/rag_chunks/FDS.jsonl"
+    },
+    {
+      "ticker": "FDX",
+      "safe_ticker": "FDX",
+      "status": "ok",
+      "chunks": 198,
+      "path": "data/rag_chunks/FDX.jsonl"
+    },
+    {
+      "ticker": "FE",
+      "safe_ticker": "FE",
+      "status": "ok",
+      "chunks": 218,
+      "path": "data/rag_chunks/FE.jsonl"
+    },
+    {
+      "ticker": "FFIV",
+      "safe_ticker": "FFIV",
+      "status": "ok",
+      "chunks": 159,
+      "path": "data/rag_chunks/FFIV.jsonl"
+    },
+    {
+      "ticker": "FICO",
+      "safe_ticker": "FICO",
+      "status": "ok",
+      "chunks": 145,
+      "path": "data/rag_chunks/FICO.jsonl"
+    },
+    {
+      "ticker": "FIS",
+      "safe_ticker": "FIS",
+      "status": "ok",
+      "chunks": 124,
+      "path": "data/rag_chunks/FIS.jsonl"
+    },
+    {
+      "ticker": "FISV",
+      "safe_ticker": "FISV",
+      "status": "ok",
+      "chunks": 135,
+      "path": "data/rag_chunks/FISV.jsonl"
+    },
+    {
+      "ticker": "FITB",
+      "safe_ticker": "FITB",
+      "status": "ok",
+      "chunks": 119,
+      "path": "data/rag_chunks/FITB.jsonl"
+    },
+    {
+      "ticker": "FIX",
+      "safe_ticker": "FIX",
+      "status": "ok",
+      "chunks": 105,
+      "path": "data/rag_chunks/FIX.jsonl"
+    },
+    {
+      "ticker": "FOX",
+      "safe_ticker": "FOX",
+      "status": "ok",
+      "chunks": 150,
+      "path": "data/rag_chunks/FOX.jsonl"
+    },
+    {
+      "ticker": "FOXA",
+      "safe_ticker": "FOXA",
+      "status": "ok",
+      "chunks": 150,
+      "path": "data/rag_chunks/FOXA.jsonl"
+    },
+    {
+      "ticker": "FRT",
+      "safe_ticker": "FRT",
+      "status": "ok",
+      "chunks": 135,
+      "path": "data/rag_chunks/FRT.jsonl"
+    },
+    {
+      "ticker": "FSLR",
+      "safe_ticker": "FSLR",
+      "status": "ok",
+      "chunks": 207,
+      "path": "data/rag_chunks/FSLR.jsonl"
+    },
+    {
+      "ticker": "FTNT",
+      "safe_ticker": "FTNT",
+      "status": "ok",
+      "chunks": 257,
+      "path": "data/rag_chunks/FTNT.jsonl"
+    },
+    {
+      "ticker": "FTV",
+      "safe_ticker": "FTV",
+      "status": "ok",
+      "chunks": 131,
+      "path": "data/rag_chunks/FTV.jsonl"
+    },
+    {
+      "ticker": "GD",
+      "safe_ticker": "GD",
+      "status": "ok",
+      "chunks": 94,
+      "path": "data/rag_chunks/GD.jsonl"
+    },
+    {
+      "ticker": "GDDY",
+      "safe_ticker": "GDDY",
+      "status": "ok",
+      "chunks": 280,
+      "path": "data/rag_chunks/GDDY.jsonl"
+    },
+    {
+      "ticker": "GE",
+      "safe_ticker": "GE",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/GE.jsonl"
+    },
+    {
+      "ticker": "GEHC",
+      "safe_ticker": "GEHC",
+      "status": "ok",
+      "chunks": 106,
+      "path": "data/rag_chunks/GEHC.jsonl"
+    },
+    {
+      "ticker": "GEN",
+      "safe_ticker": "GEN",
+      "status": "ok",
+      "chunks": 163,
+      "path": "data/rag_chunks/GEN.jsonl"
+    },
+    {
+      "ticker": "GEV",
+      "safe_ticker": "GEV",
+      "status": "ok",
+      "chunks": 108,
+      "path": "data/rag_chunks/GEV.jsonl"
+    },
+    {
+      "ticker": "GILD",
+      "safe_ticker": "GILD",
+      "status": "ok",
+      "chunks": 182,
+      "path": "data/rag_chunks/GILD.jsonl"
+    },
+    {
+      "ticker": "GIS",
+      "safe_ticker": "GIS",
+      "status": "ok",
+      "chunks": 68,
+      "path": "data/rag_chunks/GIS.jsonl"
+    },
+    {
+      "ticker": "GL",
+      "safe_ticker": "GL",
+      "status": "ok",
+      "chunks": 135,
+      "path": "data/rag_chunks/GL.jsonl"
+    },
+    {
+      "ticker": "GLW",
+      "safe_ticker": "GLW",
+      "status": "ok",
+      "chunks": 109,
+      "path": "data/rag_chunks/GLW.jsonl"
+    },
+    {
+      "ticker": "GM",
+      "safe_ticker": "GM",
+      "status": "ok",
+      "chunks": 185,
+      "path": "data/rag_chunks/GM.jsonl"
+    },
+    {
+      "ticker": "GNRC",
+      "safe_ticker": "GNRC",
+      "status": "ok",
+      "chunks": 253,
+      "path": "data/rag_chunks/GNRC.jsonl"
+    },
+    {
+      "ticker": "GOOG",
+      "safe_ticker": "GOOG",
+      "status": "ok",
+      "chunks": 202,
+      "path": "data/rag_chunks/GOOG.jsonl"
+    },
+    {
+      "ticker": "GOOGL",
+      "safe_ticker": "GOOGL",
+      "status": "ok",
+      "chunks": 202,
+      "path": "data/rag_chunks/GOOGL.jsonl"
+    },
+    {
+      "ticker": "GPC",
+      "safe_ticker": "GPC",
+      "status": "ok",
+      "chunks": 107,
+      "path": "data/rag_chunks/GPC.jsonl"
+    },
+    {
+      "ticker": "GPN",
+      "safe_ticker": "GPN",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/GPN.jsonl"
+    },
+    {
+      "ticker": "GRMN",
+      "safe_ticker": "GRMN",
+      "status": "ok",
+      "chunks": 210,
+      "path": "data/rag_chunks/GRMN.jsonl"
+    },
+    {
+      "ticker": "GS",
+      "safe_ticker": "GS",
+      "status": "ok",
+      "chunks": 393,
+      "path": "data/rag_chunks/GS.jsonl"
+    },
+    {
+      "ticker": "GWW",
+      "safe_ticker": "GWW",
+      "status": "ok",
+      "chunks": 97,
+      "path": "data/rag_chunks/GWW.jsonl"
+    },
+    {
+      "ticker": "HAL",
+      "safe_ticker": "HAL",
+      "status": "ok",
+      "chunks": 159,
+      "path": "data/rag_chunks/HAL.jsonl"
+    },
+    {
+      "ticker": "HAS",
+      "safe_ticker": "HAS",
+      "status": "ok",
+      "chunks": 122,
+      "path": "data/rag_chunks/HAS.jsonl"
+    },
+    {
+      "ticker": "HBAN",
+      "safe_ticker": "HBAN",
+      "status": "ok",
+      "chunks": 196,
+      "path": "data/rag_chunks/HBAN.jsonl"
+    },
+    {
+      "ticker": "HCA",
+      "safe_ticker": "HCA",
+      "status": "ok",
+      "chunks": 157,
+      "path": "data/rag_chunks/HCA.jsonl"
+    },
+    {
+      "ticker": "HD",
+      "safe_ticker": "HD",
+      "status": "ok",
+      "chunks": 152,
+      "path": "data/rag_chunks/HD.jsonl"
+    },
+    {
+      "ticker": "HIG",
+      "safe_ticker": "HIG",
+      "status": "ok",
+      "chunks": 195,
+      "path": "data/rag_chunks/HIG.jsonl"
+    },
+    {
+      "ticker": "HII",
+      "safe_ticker": "HII",
+      "status": "ok",
+      "chunks": 184,
+      "path": "data/rag_chunks/HII.jsonl"
+    },
+    {
+      "ticker": "HLT",
+      "safe_ticker": "HLT",
+      "status": "ok",
+      "chunks": 173,
+      "path": "data/rag_chunks/HLT.jsonl"
+    },
+    {
+      "ticker": "HON",
+      "safe_ticker": "HON",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/HON.jsonl"
+    },
+    {
+      "ticker": "HOOD",
+      "safe_ticker": "HOOD",
+      "status": "ok",
+      "chunks": 343,
+      "path": "data/rag_chunks/HOOD.jsonl"
+    },
+    {
+      "ticker": "HPE",
+      "safe_ticker": "HPE",
+      "status": "ok",
+      "chunks": 197,
+      "path": "data/rag_chunks/HPE.jsonl"
+    },
+    {
+      "ticker": "HPQ",
+      "safe_ticker": "HPQ",
+      "status": "ok",
+      "chunks": 146,
+      "path": "data/rag_chunks/HPQ.jsonl"
+    },
+    {
+      "ticker": "HRL",
+      "safe_ticker": "HRL",
+      "status": "ok",
+      "chunks": 86,
+      "path": "data/rag_chunks/HRL.jsonl"
+    },
+    {
+      "ticker": "HSIC",
+      "safe_ticker": "HSIC",
+      "status": "ok",
+      "chunks": 249,
+      "path": "data/rag_chunks/HSIC.jsonl"
+    },
+    {
+      "ticker": "HST",
+      "safe_ticker": "HST",
+      "status": "ok",
+      "chunks": 190,
+      "path": "data/rag_chunks/HST.jsonl"
+    },
+    {
+      "ticker": "HSY",
+      "safe_ticker": "HSY",
+      "status": "ok",
+      "chunks": 67,
+      "path": "data/rag_chunks/HSY.jsonl"
+    },
+    {
+      "ticker": "HUBB",
+      "safe_ticker": "HUBB",
+      "status": "ok",
+      "chunks": 89,
+      "path": "data/rag_chunks/HUBB.jsonl"
+    },
+    {
+      "ticker": "HUM",
+      "safe_ticker": "HUM",
+      "status": "ok",
+      "chunks": 94,
+      "path": "data/rag_chunks/HUM.jsonl"
+    },
+    {
+      "ticker": "HWM",
+      "safe_ticker": "HWM",
+      "status": "ok",
+      "chunks": 115,
+      "path": "data/rag_chunks/HWM.jsonl"
+    },
+    {
+      "ticker": "IBKR",
+      "safe_ticker": "IBKR",
+      "status": "ok",
+      "chunks": 184,
+      "path": "data/rag_chunks/IBKR.jsonl"
+    },
+    {
+      "ticker": "IBM",
+      "safe_ticker": "IBM",
+      "status": "ok",
+      "chunks": 22,
+      "path": "data/rag_chunks/IBM.jsonl"
+    },
+    {
+      "ticker": "ICE",
+      "safe_ticker": "ICE",
+      "status": "ok",
+      "chunks": 245,
+      "path": "data/rag_chunks/ICE.jsonl"
+    },
+    {
+      "ticker": "IDXX",
+      "safe_ticker": "IDXX",
+      "status": "ok",
+      "chunks": 168,
+      "path": "data/rag_chunks/IDXX.jsonl"
+    },
+    {
+      "ticker": "IEX",
+      "safe_ticker": "IEX",
+      "status": "ok",
+      "chunks": 69,
+      "path": "data/rag_chunks/IEX.jsonl"
+    },
+    {
+      "ticker": "IFF",
+      "safe_ticker": "IFF",
+      "status": "ok",
+      "chunks": 76,
+      "path": "data/rag_chunks/IFF.jsonl"
+    },
+    {
+      "ticker": "INCY",
+      "safe_ticker": "INCY",
+      "status": "ok",
+      "chunks": 155,
+      "path": "data/rag_chunks/INCY.jsonl"
+    },
+    {
+      "ticker": "INTC",
+      "safe_ticker": "INTC",
+      "status": "ok",
+      "chunks": 56,
+      "path": "data/rag_chunks/INTC.jsonl"
+    },
+    {
+      "ticker": "INTU",
+      "safe_ticker": "INTU",
+      "status": "ok",
+      "chunks": 196,
+      "path": "data/rag_chunks/INTU.jsonl"
+    },
+    {
+      "ticker": "INVH",
+      "safe_ticker": "INVH",
+      "status": "ok",
+      "chunks": 233,
+      "path": "data/rag_chunks/INVH.jsonl"
+    },
+    {
+      "ticker": "IP",
+      "safe_ticker": "IP",
+      "status": "ok",
+      "chunks": 132,
+      "path": "data/rag_chunks/IP.jsonl"
+    },
+    {
+      "ticker": "IQV",
+      "safe_ticker": "IQV",
+      "status": "ok",
+      "chunks": 67,
+      "path": "data/rag_chunks/IQV.jsonl"
+    },
+    {
+      "ticker": "IR",
+      "safe_ticker": "IR",
+      "status": "ok",
+      "chunks": 172,
+      "path": "data/rag_chunks/IR.jsonl"
+    },
+    {
+      "ticker": "IRM",
+      "safe_ticker": "IRM",
+      "status": "ok",
+      "chunks": 124,
+      "path": "data/rag_chunks/IRM.jsonl"
+    },
+    {
+      "ticker": "ISRG",
+      "safe_ticker": "ISRG",
+      "status": "ok",
+      "chunks": 255,
+      "path": "data/rag_chunks/ISRG.jsonl"
+    },
+    {
+      "ticker": "IT",
+      "safe_ticker": "IT",
+      "status": "ok",
+      "chunks": 103,
+      "path": "data/rag_chunks/IT.jsonl"
+    },
+    {
+      "ticker": "ITW",
+      "safe_ticker": "ITW",
+      "status": "ok",
+      "chunks": 51,
+      "path": "data/rag_chunks/ITW.jsonl"
+    },
+    {
+      "ticker": "IVZ",
+      "safe_ticker": "IVZ",
+      "status": "ok",
+      "chunks": 181,
+      "path": "data/rag_chunks/IVZ.jsonl"
+    },
+    {
+      "ticker": "J",
+      "safe_ticker": "J",
+      "status": "ok",
+      "chunks": 123,
+      "path": "data/rag_chunks/J.jsonl"
+    },
+    {
+      "ticker": "JBHT",
+      "safe_ticker": "JBHT",
+      "status": "ok",
+      "chunks": 33,
+      "path": "data/rag_chunks/JBHT.jsonl"
+    },
+    {
+      "ticker": "JBL",
+      "safe_ticker": "JBL",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/JBL.jsonl"
+    },
+    {
+      "ticker": "JCI",
+      "safe_ticker": "JCI",
+      "status": "ok",
+      "chunks": 139,
+      "path": "data/rag_chunks/JCI.jsonl"
+    },
+    {
+      "ticker": "JKHY",
+      "safe_ticker": "JKHY",
+      "status": "ok",
+      "chunks": 102,
+      "path": "data/rag_chunks/JKHY.jsonl"
+    },
+    {
+      "ticker": "JNJ",
+      "safe_ticker": "JNJ",
+      "status": "ok",
+      "chunks": 103,
+      "path": "data/rag_chunks/JNJ.jsonl"
+    },
+    {
+      "ticker": "JPM",
+      "safe_ticker": "JPM",
+      "status": "ok",
+      "chunks": 142,
+      "path": "data/rag_chunks/JPM.jsonl"
+    },
+    {
+      "ticker": "KDP",
+      "safe_ticker": "KDP",
+      "status": "ok",
+      "chunks": 82,
+      "path": "data/rag_chunks/KDP.jsonl"
+    },
+    {
+      "ticker": "KEY",
+      "safe_ticker": "KEY",
+      "status": "ok",
+      "chunks": 150,
+      "path": "data/rag_chunks/KEY.jsonl"
+    },
+    {
+      "ticker": "KEYS",
+      "safe_ticker": "KEYS",
+      "status": "ok",
+      "chunks": 98,
+      "path": "data/rag_chunks/KEYS.jsonl"
+    },
+    {
+      "ticker": "KHC",
+      "safe_ticker": "KHC",
+      "status": "ok",
+      "chunks": 110,
+      "path": "data/rag_chunks/KHC.jsonl"
+    },
+    {
+      "ticker": "KIM",
+      "safe_ticker": "KIM",
+      "status": "ok",
+      "chunks": 117,
+      "path": "data/rag_chunks/KIM.jsonl"
+    },
+    {
+      "ticker": "KKR",
+      "safe_ticker": "KKR",
+      "status": "ok",
+      "chunks": 438,
+      "path": "data/rag_chunks/KKR.jsonl"
+    },
+    {
+      "ticker": "KLAC",
+      "safe_ticker": "KLAC",
+      "status": "ok",
+      "chunks": 184,
+      "path": "data/rag_chunks/KLAC.jsonl"
+    },
+    {
+      "ticker": "KMB",
+      "safe_ticker": "KMB",
+      "status": "ok",
+      "chunks": 94,
+      "path": "data/rag_chunks/KMB.jsonl"
+    },
+    {
+      "ticker": "KMI",
+      "safe_ticker": "KMI",
+      "status": "ok",
+      "chunks": 114,
+      "path": "data/rag_chunks/KMI.jsonl"
+    },
+    {
+      "ticker": "KO",
+      "safe_ticker": "KO",
+      "status": "ok",
+      "chunks": 129,
+      "path": "data/rag_chunks/KO.jsonl"
+    },
+    {
+      "ticker": "KR",
+      "safe_ticker": "KR",
+      "status": "ok",
+      "chunks": 202,
+      "path": "data/rag_chunks/KR.jsonl"
+    },
+    {
+      "ticker": "KVUE",
+      "safe_ticker": "KVUE",
+      "status": "ok",
+      "chunks": 283,
+      "path": "data/rag_chunks/KVUE.jsonl"
+    },
+    {
+      "ticker": "L",
+      "safe_ticker": "L",
+      "status": "ok",
+      "chunks": 292,
+      "path": "data/rag_chunks/L.jsonl"
+    },
+    {
+      "ticker": "LDOS",
+      "safe_ticker": "LDOS",
+      "status": "ok",
+      "chunks": 196,
+      "path": "data/rag_chunks/LDOS.jsonl"
+    },
+    {
+      "ticker": "LEN",
+      "safe_ticker": "LEN",
+      "status": "ok",
+      "chunks": 149,
+      "path": "data/rag_chunks/LEN.jsonl"
+    },
+    {
+      "ticker": "LH",
+      "safe_ticker": "LH",
+      "status": "ok",
+      "chunks": 64,
+      "path": "data/rag_chunks/LH.jsonl"
+    },
+    {
+      "ticker": "LHX",
+      "safe_ticker": "LHX",
+      "status": "ok",
+      "chunks": 246,
+      "path": "data/rag_chunks/LHX.jsonl"
+    },
+    {
+      "ticker": "LII",
+      "safe_ticker": "LII",
+      "status": "ok",
+      "chunks": 103,
+      "path": "data/rag_chunks/LII.jsonl"
+    },
+    {
+      "ticker": "LIN",
+      "safe_ticker": "LIN",
+      "status": "ok",
+      "chunks": 40,
+      "path": "data/rag_chunks/LIN.jsonl"
+    },
+    {
+      "ticker": "LITE",
+      "safe_ticker": "LITE",
+      "status": "ok",
+      "chunks": 184,
+      "path": "data/rag_chunks/LITE.jsonl"
+    },
+    {
+      "ticker": "LLY",
+      "safe_ticker": "LLY",
+      "status": "ok",
+      "chunks": 89,
+      "path": "data/rag_chunks/LLY.jsonl"
+    },
+    {
+      "ticker": "LMT",
+      "safe_ticker": "LMT",
+      "status": "ok",
+      "chunks": 138,
+      "path": "data/rag_chunks/LMT.jsonl"
+    },
+    {
+      "ticker": "LNT",
+      "safe_ticker": "LNT",
+      "status": "ok",
+      "chunks": 109,
+      "path": "data/rag_chunks/LNT.jsonl"
+    },
+    {
+      "ticker": "LOW",
+      "safe_ticker": "LOW",
+      "status": "ok",
+      "chunks": 92,
+      "path": "data/rag_chunks/LOW.jsonl"
+    },
+    {
+      "ticker": "LRCX",
+      "safe_ticker": "LRCX",
+      "status": "ok",
+      "chunks": 75,
+      "path": "data/rag_chunks/LRCX.jsonl"
+    },
+    {
+      "ticker": "LULU",
+      "safe_ticker": "LULU",
+      "status": "ok",
+      "chunks": 145,
+      "path": "data/rag_chunks/LULU.jsonl"
+    },
+    {
+      "ticker": "LUV",
+      "safe_ticker": "LUV",
+      "status": "ok",
+      "chunks": 187,
+      "path": "data/rag_chunks/LUV.jsonl"
+    },
+    {
+      "ticker": "LVS",
+      "safe_ticker": "LVS",
+      "status": "ok",
+      "chunks": 165,
+      "path": "data/rag_chunks/LVS.jsonl"
+    },
+    {
+      "ticker": "LYB",
+      "safe_ticker": "LYB",
+      "status": "ok",
+      "chunks": 149,
+      "path": "data/rag_chunks/LYB.jsonl"
+    },
+    {
+      "ticker": "LYV",
+      "safe_ticker": "LYV",
+      "status": "ok",
+      "chunks": 83,
+      "path": "data/rag_chunks/LYV.jsonl"
+    },
+    {
+      "ticker": "MA",
+      "safe_ticker": "MA",
+      "status": "ok",
+      "chunks": 200,
+      "path": "data/rag_chunks/MA.jsonl"
+    },
+    {
+      "ticker": "MAA",
+      "safe_ticker": "MAA",
+      "status": "ok",
+      "chunks": 131,
+      "path": "data/rag_chunks/MAA.jsonl"
+    },
+    {
+      "ticker": "MAR",
+      "safe_ticker": "MAR",
+      "status": "ok",
+      "chunks": 89,
+      "path": "data/rag_chunks/MAR.jsonl"
+    },
+    {
+      "ticker": "MAS",
+      "safe_ticker": "MAS",
+      "status": "ok",
+      "chunks": 38,
+      "path": "data/rag_chunks/MAS.jsonl"
+    },
+    {
+      "ticker": "MCD",
+      "safe_ticker": "MCD",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/MCD.jsonl"
+    },
+    {
+      "ticker": "MCHP",
+      "safe_ticker": "MCHP",
+      "status": "ok",
+      "chunks": 198,
+      "path": "data/rag_chunks/MCHP.jsonl"
+    },
+    {
+      "ticker": "MCK",
+      "safe_ticker": "MCK",
+      "status": "ok",
+      "chunks": 186,
+      "path": "data/rag_chunks/MCK.jsonl"
+    },
+    {
+      "ticker": "MCO",
+      "safe_ticker": "MCO",
+      "status": "ok",
+      "chunks": 82,
+      "path": "data/rag_chunks/MCO.jsonl"
+    },
+    {
+      "ticker": "MDLZ",
+      "safe_ticker": "MDLZ",
+      "status": "ok",
+      "chunks": 151,
+      "path": "data/rag_chunks/MDLZ.jsonl"
+    },
+    {
+      "ticker": "MDT",
+      "safe_ticker": "MDT",
+      "status": "ok",
+      "chunks": 60,
+      "path": "data/rag_chunks/MDT.jsonl"
+    },
+    {
+      "ticker": "MET",
+      "safe_ticker": "MET",
+      "status": "ok",
+      "chunks": 258,
+      "path": "data/rag_chunks/MET.jsonl"
+    },
+    {
+      "ticker": "META",
+      "safe_ticker": "META",
+      "status": "ok",
+      "chunks": 152,
+      "path": "data/rag_chunks/META.jsonl"
+    },
+    {
+      "ticker": "MGM",
+      "safe_ticker": "MGM",
+      "status": "ok",
+      "chunks": 168,
+      "path": "data/rag_chunks/MGM.jsonl"
+    },
+    {
+      "ticker": "MKC",
+      "safe_ticker": "MKC",
+      "status": "ok",
+      "chunks": 75,
+      "path": "data/rag_chunks/MKC.jsonl"
+    },
+    {
+      "ticker": "MLM",
+      "safe_ticker": "MLM",
+      "status": "ok",
+      "chunks": 172,
+      "path": "data/rag_chunks/MLM.jsonl"
+    },
+    {
+      "ticker": "MMM",
+      "safe_ticker": "MMM",
+      "status": "ok",
+      "chunks": 87,
+      "path": "data/rag_chunks/MMM.jsonl"
+    },
+    {
+      "ticker": "MNST",
+      "safe_ticker": "MNST",
+      "status": "ok",
+      "chunks": 147,
+      "path": "data/rag_chunks/MNST.jsonl"
+    },
+    {
+      "ticker": "MO",
+      "safe_ticker": "MO",
+      "status": "ok",
+      "chunks": 233,
+      "path": "data/rag_chunks/MO.jsonl"
+    },
+    {
+      "ticker": "MOS",
+      "safe_ticker": "MOS",
+      "status": "ok",
+      "chunks": 178,
+      "path": "data/rag_chunks/MOS.jsonl"
+    },
+    {
+      "ticker": "MPC",
+      "safe_ticker": "MPC",
+      "status": "ok",
+      "chunks": 181,
+      "path": "data/rag_chunks/MPC.jsonl"
+    },
+    {
+      "ticker": "MPWR",
+      "safe_ticker": "MPWR",
+      "status": "ok",
+      "chunks": 155,
+      "path": "data/rag_chunks/MPWR.jsonl"
+    },
+    {
+      "ticker": "MRK",
+      "safe_ticker": "MRK",
+      "status": "ok",
+      "chunks": 233,
+      "path": "data/rag_chunks/MRK.jsonl"
+    },
+    {
+      "ticker": "MRNA",
+      "safe_ticker": "MRNA",
+      "status": "ok",
+      "chunks": 369,
+      "path": "data/rag_chunks/MRNA.jsonl"
+    },
+    {
+      "ticker": "MRSH",
+      "safe_ticker": "MRSH",
+      "status": "ok",
+      "chunks": 119,
+      "path": "data/rag_chunks/MRSH.jsonl"
+    },
+    {
+      "ticker": "MS",
+      "safe_ticker": "MS",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/MS.jsonl"
+    },
+    {
+      "ticker": "MSCI",
+      "safe_ticker": "MSCI",
+      "status": "ok",
+      "chunks": 201,
+      "path": "data/rag_chunks/MSCI.jsonl"
+    },
+    {
+      "ticker": "MSFT",
+      "safe_ticker": "MSFT",
+      "status": "ok",
+      "chunks": 76,
+      "path": "data/rag_chunks/MSFT.jsonl"
+    },
+    {
+      "ticker": "MSI",
+      "safe_ticker": "MSI",
+      "status": "ok",
+      "chunks": 143,
+      "path": "data/rag_chunks/MSI.jsonl"
+    },
+    {
+      "ticker": "MTB",
+      "safe_ticker": "MTB",
+      "status": "ok",
+      "chunks": 214,
+      "path": "data/rag_chunks/MTB.jsonl"
+    },
+    {
+      "ticker": "MTD",
+      "safe_ticker": "MTD",
+      "status": "ok",
+      "chunks": 113,
+      "path": "data/rag_chunks/MTD.jsonl"
+    },
+    {
+      "ticker": "MU",
+      "safe_ticker": "MU",
+      "status": "ok",
+      "chunks": 102,
+      "path": "data/rag_chunks/MU.jsonl"
+    },
+    {
+      "ticker": "NCLH",
+      "safe_ticker": "NCLH",
+      "status": "ok",
+      "chunks": 170,
+      "path": "data/rag_chunks/NCLH.jsonl"
+    },
+    {
+      "ticker": "NDAQ",
+      "safe_ticker": "NDAQ",
+      "status": "ok",
+      "chunks": 258,
+      "path": "data/rag_chunks/NDAQ.jsonl"
+    },
+    {
+      "ticker": "NDSN",
+      "safe_ticker": "NDSN",
+      "status": "ok",
+      "chunks": 48,
+      "path": "data/rag_chunks/NDSN.jsonl"
+    },
+    {
+      "ticker": "NEE",
+      "safe_ticker": "NEE",
+      "status": "ok",
+      "chunks": 189,
+      "path": "data/rag_chunks/NEE.jsonl"
+    },
+    {
+      "ticker": "NEM",
+      "safe_ticker": "NEM",
+      "status": "ok",
+      "chunks": 188,
+      "path": "data/rag_chunks/NEM.jsonl"
+    },
+    {
+      "ticker": "NFLX",
+      "safe_ticker": "NFLX",
+      "status": "ok",
+      "chunks": 71,
+      "path": "data/rag_chunks/NFLX.jsonl"
+    },
+    {
+      "ticker": "NI",
+      "safe_ticker": "NI",
+      "status": "ok",
+      "chunks": 208,
+      "path": "data/rag_chunks/NI.jsonl"
+    },
+    {
+      "ticker": "NKE",
+      "safe_ticker": "NKE",
+      "status": "ok",
+      "chunks": 113,
+      "path": "data/rag_chunks/NKE.jsonl"
+    },
+    {
+      "ticker": "NOC",
+      "safe_ticker": "NOC",
+      "status": "ok",
+      "chunks": 128,
+      "path": "data/rag_chunks/NOC.jsonl"
+    },
+    {
+      "ticker": "NOW",
+      "safe_ticker": "NOW",
+      "status": "ok",
+      "chunks": 131,
+      "path": "data/rag_chunks/NOW.jsonl"
+    },
+    {
+      "ticker": "NRG",
+      "safe_ticker": "NRG",
+      "status": "ok",
+      "chunks": 82,
+      "path": "data/rag_chunks/NRG.jsonl"
+    },
+    {
+      "ticker": "NSC",
+      "safe_ticker": "NSC",
+      "status": "ok",
+      "chunks": 141,
+      "path": "data/rag_chunks/NSC.jsonl"
+    },
+    {
+      "ticker": "NTAP",
+      "safe_ticker": "NTAP",
+      "status": "ok",
+      "chunks": 224,
+      "path": "data/rag_chunks/NTAP.jsonl"
+    },
+    {
+      "ticker": "NTRS",
+      "safe_ticker": "NTRS",
+      "status": "ok",
+      "chunks": 187,
+      "path": "data/rag_chunks/NTRS.jsonl"
+    },
+    {
+      "ticker": "NUE",
+      "safe_ticker": "NUE",
+      "status": "ok",
+      "chunks": 96,
+      "path": "data/rag_chunks/NUE.jsonl"
+    },
+    {
+      "ticker": "NVDA",
+      "safe_ticker": "NVDA",
+      "status": "ok",
+      "chunks": 93,
+      "path": "data/rag_chunks/NVDA.jsonl"
+    },
+    {
+      "ticker": "NVR",
+      "safe_ticker": "NVR",
+      "status": "ok",
+      "chunks": 64,
+      "path": "data/rag_chunks/NVR.jsonl"
+    },
+    {
+      "ticker": "NWS",
+      "safe_ticker": "NWS",
+      "status": "ok",
+      "chunks": 189,
+      "path": "data/rag_chunks/NWS.jsonl"
+    },
+    {
+      "ticker": "NWSA",
+      "safe_ticker": "NWSA",
+      "status": "ok",
+      "chunks": 189,
+      "path": "data/rag_chunks/NWSA.jsonl"
+    },
+    {
+      "ticker": "NXPI",
+      "safe_ticker": "NXPI",
+      "status": "ok",
+      "chunks": 189,
+      "path": "data/rag_chunks/NXPI.jsonl"
+    },
+    {
+      "ticker": "O",
+      "safe_ticker": "O",
+      "status": "ok",
+      "chunks": 168,
+      "path": "data/rag_chunks/O.jsonl"
+    },
+    {
+      "ticker": "ODFL",
+      "safe_ticker": "ODFL",
+      "status": "ok",
+      "chunks": 89,
+      "path": "data/rag_chunks/ODFL.jsonl"
+    },
+    {
+      "ticker": "OKE",
+      "safe_ticker": "OKE",
+      "status": "ok",
+      "chunks": 176,
+      "path": "data/rag_chunks/OKE.jsonl"
+    },
+    {
+      "ticker": "OMC",
+      "safe_ticker": "OMC",
+      "status": "ok",
+      "chunks": 102,
+      "path": "data/rag_chunks/OMC.jsonl"
+    },
+    {
+      "ticker": "ON",
+      "safe_ticker": "ON",
+      "status": "ok",
+      "chunks": 132,
+      "path": "data/rag_chunks/ON.jsonl"
+    },
+    {
+      "ticker": "ORCL",
+      "safe_ticker": "ORCL",
+      "status": "ok",
+      "chunks": 191,
+      "path": "data/rag_chunks/ORCL.jsonl"
+    },
+    {
+      "ticker": "ORLY",
+      "safe_ticker": "ORLY",
+      "status": "ok",
+      "chunks": 55,
+      "path": "data/rag_chunks/ORLY.jsonl"
+    },
+    {
+      "ticker": "OTIS",
+      "safe_ticker": "OTIS",
+      "status": "ok",
+      "chunks": 113,
+      "path": "data/rag_chunks/OTIS.jsonl"
+    },
+    {
+      "ticker": "OXY",
+      "safe_ticker": "OXY",
+      "status": "ok",
+      "chunks": 101,
+      "path": "data/rag_chunks/OXY.jsonl"
+    },
+    {
+      "ticker": "PANW",
+      "safe_ticker": "PANW",
+      "status": "ok",
+      "chunks": 208,
+      "path": "data/rag_chunks/PANW.jsonl"
+    },
+    {
+      "ticker": "PAYX",
+      "safe_ticker": "PAYX",
+      "status": "ok",
+      "chunks": 65,
+      "path": "data/rag_chunks/PAYX.jsonl"
+    },
+    {
+      "ticker": "PCAR",
+      "safe_ticker": "PCAR",
+      "status": "ok",
+      "chunks": 149,
+      "path": "data/rag_chunks/PCAR.jsonl"
+    },
+    {
+      "ticker": "PCG",
+      "safe_ticker": "PCG",
+      "status": "ok",
+      "chunks": 133,
+      "path": "data/rag_chunks/PCG.jsonl"
+    },
+    {
+      "ticker": "PEG",
+      "safe_ticker": "PEG",
+      "status": "ok",
+      "chunks": 181,
+      "path": "data/rag_chunks/PEG.jsonl"
+    },
+    {
+      "ticker": "PEP",
+      "safe_ticker": "PEP",
+      "status": "ok",
+      "chunks": 249,
+      "path": "data/rag_chunks/PEP.jsonl"
+    },
+    {
+      "ticker": "PFE",
+      "safe_ticker": "PFE",
+      "status": "ok",
+      "chunks": 117,
+      "path": "data/rag_chunks/PFE.jsonl"
+    },
+    {
+      "ticker": "PFG",
+      "safe_ticker": "PFG",
+      "status": "ok",
+      "chunks": 94,
+      "path": "data/rag_chunks/PFG.jsonl"
+    },
+    {
+      "ticker": "PG",
+      "safe_ticker": "PG",
+      "status": "ok",
+      "chunks": 65,
+      "path": "data/rag_chunks/PG.jsonl"
+    },
+    {
+      "ticker": "PGR",
+      "safe_ticker": "PGR",
+      "status": "ok",
+      "chunks": 108,
+      "path": "data/rag_chunks/PGR.jsonl"
+    },
+    {
+      "ticker": "PH",
+      "safe_ticker": "PH",
+      "status": "ok",
+      "chunks": 46,
+      "path": "data/rag_chunks/PH.jsonl"
+    },
+    {
+      "ticker": "PHM",
+      "safe_ticker": "PHM",
+      "status": "ok",
+      "chunks": 43,
+      "path": "data/rag_chunks/PHM.jsonl"
+    },
+    {
+      "ticker": "PKG",
+      "safe_ticker": "PKG",
+      "status": "ok",
+      "chunks": 181,
+      "path": "data/rag_chunks/PKG.jsonl"
+    },
+    {
+      "ticker": "PLD",
+      "safe_ticker": "PLD",
+      "status": "ok",
+      "chunks": 113,
+      "path": "data/rag_chunks/PLD.jsonl"
+    },
+    {
+      "ticker": "PLTR",
+      "safe_ticker": "PLTR",
+      "status": "ok",
+      "chunks": 339,
+      "path": "data/rag_chunks/PLTR.jsonl"
+    },
+    {
+      "ticker": "PM",
+      "safe_ticker": "PM",
+      "status": "ok",
+      "chunks": 215,
+      "path": "data/rag_chunks/PM.jsonl"
+    },
+    {
+      "ticker": "PNC",
+      "safe_ticker": "PNC",
+      "status": "ok",
+      "chunks": 192,
+      "path": "data/rag_chunks/PNC.jsonl"
+    },
+    {
+      "ticker": "PNR",
+      "safe_ticker": "PNR",
+      "status": "ok",
+      "chunks": 65,
+      "path": "data/rag_chunks/PNR.jsonl"
+    },
+    {
+      "ticker": "PNW",
+      "safe_ticker": "PNW",
+      "status": "ok",
+      "chunks": 181,
+      "path": "data/rag_chunks/PNW.jsonl"
+    },
+    {
+      "ticker": "PODD",
+      "safe_ticker": "PODD",
+      "status": "ok",
+      "chunks": 85,
+      "path": "data/rag_chunks/PODD.jsonl"
+    },
+    {
+      "ticker": "POOL",
+      "safe_ticker": "POOL",
+      "status": "ok",
+      "chunks": 209,
+      "path": "data/rag_chunks/POOL.jsonl"
+    },
+    {
+      "ticker": "PPG",
+      "safe_ticker": "PPG",
+      "status": "ok",
+      "chunks": 45,
+      "path": "data/rag_chunks/PPG.jsonl"
+    },
+    {
+      "ticker": "PPL",
+      "safe_ticker": "PPL",
+      "status": "ok",
+      "chunks": 218,
+      "path": "data/rag_chunks/PPL.jsonl"
+    },
+    {
+      "ticker": "PRU",
+      "safe_ticker": "PRU",
+      "status": "ok",
+      "chunks": 160,
+      "path": "data/rag_chunks/PRU.jsonl"
+    },
+    {
+      "ticker": "PSA",
+      "safe_ticker": "PSA",
+      "status": "ok",
+      "chunks": 125,
+      "path": "data/rag_chunks/PSA.jsonl"
+    },
+    {
+      "ticker": "PSKY",
+      "safe_ticker": "PSKY",
+      "status": "ok",
+      "chunks": 224,
+      "path": "data/rag_chunks/PSKY.jsonl"
+    },
+    {
+      "ticker": "PSX",
+      "safe_ticker": "PSX",
+      "status": "ok",
+      "chunks": 179,
+      "path": "data/rag_chunks/PSX.jsonl"
+    },
+    {
+      "ticker": "PTC",
+      "safe_ticker": "PTC",
+      "status": "ok",
+      "chunks": 149,
+      "path": "data/rag_chunks/PTC.jsonl"
+    },
+    {
+      "ticker": "PWR",
+      "safe_ticker": "PWR",
+      "status": "ok",
+      "chunks": 145,
+      "path": "data/rag_chunks/PWR.jsonl"
+    },
+    {
+      "ticker": "PYPL",
+      "safe_ticker": "PYPL",
+      "status": "ok",
+      "chunks": 125,
+      "path": "data/rag_chunks/PYPL.jsonl"
+    },
+    {
+      "ticker": "Q",
+      "safe_ticker": "Q",
+      "status": "ok",
+      "chunks": 181,
+      "path": "data/rag_chunks/Q.jsonl"
+    },
+    {
+      "ticker": "QCOM",
+      "safe_ticker": "QCOM",
+      "status": "ok",
+      "chunks": 211,
+      "path": "data/rag_chunks/QCOM.jsonl"
+    },
+    {
+      "ticker": "RCL",
+      "safe_ticker": "RCL",
+      "status": "ok",
+      "chunks": 172,
+      "path": "data/rag_chunks/RCL.jsonl"
+    },
+    {
+      "ticker": "REG",
+      "safe_ticker": "REG",
+      "status": "ok",
+      "chunks": 157,
+      "path": "data/rag_chunks/REG.jsonl"
+    },
+    {
+      "ticker": "REGN",
+      "safe_ticker": "REGN",
+      "status": "ok",
+      "chunks": 267,
+      "path": "data/rag_chunks/REGN.jsonl"
+    },
+    {
+      "ticker": "RF",
+      "safe_ticker": "RF",
+      "status": "ok",
+      "chunks": 348,
+      "path": "data/rag_chunks/RF.jsonl"
+    },
+    {
+      "ticker": "RJF",
+      "safe_ticker": "RJF",
+      "status": "ok",
+      "chunks": 192,
+      "path": "data/rag_chunks/RJF.jsonl"
+    },
+    {
+      "ticker": "RL",
+      "safe_ticker": "RL",
+      "status": "ok",
+      "chunks": 199,
+      "path": "data/rag_chunks/RL.jsonl"
+    },
+    {
+      "ticker": "RMD",
+      "safe_ticker": "RMD",
+      "status": "ok",
+      "chunks": 130,
+      "path": "data/rag_chunks/RMD.jsonl"
+    },
+    {
+      "ticker": "ROK",
+      "safe_ticker": "ROK",
+      "status": "ok",
+      "chunks": 115,
+      "path": "data/rag_chunks/ROK.jsonl"
+    },
+    {
+      "ticker": "ROL",
+      "safe_ticker": "ROL",
+      "status": "ok",
+      "chunks": 162,
+      "path": "data/rag_chunks/ROL.jsonl"
+    },
+    {
+      "ticker": "ROP",
+      "safe_ticker": "ROP",
+      "status": "ok",
+      "chunks": 46,
+      "path": "data/rag_chunks/ROP.jsonl"
+    },
+    {
+      "ticker": "ROST",
+      "safe_ticker": "ROST",
+      "status": "ok",
+      "chunks": 64,
+      "path": "data/rag_chunks/ROST.jsonl"
+    },
+    {
+      "ticker": "RSG",
+      "safe_ticker": "RSG",
+      "status": "ok",
+      "chunks": 204,
+      "path": "data/rag_chunks/RSG.jsonl"
+    },
+    {
+      "ticker": "RTX",
+      "safe_ticker": "RTX",
+      "status": "ok",
+      "chunks": 198,
+      "path": "data/rag_chunks/RTX.jsonl"
+    },
+    {
+      "ticker": "RVTY",
+      "safe_ticker": "RVTY",
+      "status": "ok",
+      "chunks": 61,
+      "path": "data/rag_chunks/RVTY.jsonl"
+    },
+    {
+      "ticker": "SATS",
+      "safe_ticker": "SATS",
+      "status": "ok",
+      "chunks": 299,
+      "path": "data/rag_chunks/SATS.jsonl"
+    },
+    {
+      "ticker": "SBAC",
+      "safe_ticker": "SBAC",
+      "status": "ok",
+      "chunks": 130,
+      "path": "data/rag_chunks/SBAC.jsonl"
+    },
+    {
+      "ticker": "SBUX",
+      "safe_ticker": "SBUX",
+      "status": "ok",
+      "chunks": 102,
+      "path": "data/rag_chunks/SBUX.jsonl"
+    },
+    {
+      "ticker": "SCHW",
+      "safe_ticker": "SCHW",
+      "status": "ok",
+      "chunks": 127,
+      "path": "data/rag_chunks/SCHW.jsonl"
+    },
+    {
+      "ticker": "SHW",
+      "safe_ticker": "SHW",
+      "status": "ok",
+      "chunks": 168,
+      "path": "data/rag_chunks/SHW.jsonl"
+    },
+    {
+      "ticker": "SJM",
+      "safe_ticker": "SJM",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/SJM.jsonl"
+    },
+    {
+      "ticker": "SLB",
+      "safe_ticker": "SLB",
+      "status": "ok",
+      "chunks": 68,
+      "path": "data/rag_chunks/SLB.jsonl"
+    },
+    {
+      "ticker": "SMCI",
+      "safe_ticker": "SMCI",
+      "status": "ok",
+      "chunks": 161,
+      "path": "data/rag_chunks/SMCI.jsonl"
+    },
+    {
+      "ticker": "SNA",
+      "safe_ticker": "SNA",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/SNA.jsonl"
+    },
+    {
+      "ticker": "SNDK",
+      "safe_ticker": "SNDK",
+      "status": "ok",
+      "chunks": 176,
+      "path": "data/rag_chunks/SNDK.jsonl"
+    },
+    {
+      "ticker": "SNPS",
+      "safe_ticker": "SNPS",
+      "status": "ok",
+      "chunks": 196,
+      "path": "data/rag_chunks/SNPS.jsonl"
+    },
+    {
+      "ticker": "SO",
+      "safe_ticker": "SO",
+      "status": "ok",
+      "chunks": 195,
+      "path": "data/rag_chunks/SO.jsonl"
+    },
+    {
+      "ticker": "SOLV",
+      "safe_ticker": "SOLV",
+      "status": "ok",
+      "chunks": 200,
+      "path": "data/rag_chunks/SOLV.jsonl"
+    },
+    {
+      "ticker": "SPG",
+      "safe_ticker": "SPG",
+      "status": "ok",
+      "chunks": 114,
+      "path": "data/rag_chunks/SPG.jsonl"
+    },
+    {
+      "ticker": "SPGI",
+      "safe_ticker": "SPGI",
+      "status": "ok",
+      "chunks": 188,
+      "path": "data/rag_chunks/SPGI.jsonl"
+    },
+    {
+      "ticker": "SRE",
+      "safe_ticker": "SRE",
+      "status": "ok",
+      "chunks": 247,
+      "path": "data/rag_chunks/SRE.jsonl"
+    },
+    {
+      "ticker": "STE",
+      "safe_ticker": "STE",
+      "status": "ok",
+      "chunks": 93,
+      "path": "data/rag_chunks/STE.jsonl"
+    },
+    {
+      "ticker": "STLD",
+      "safe_ticker": "STLD",
+      "status": "ok",
+      "chunks": 182,
+      "path": "data/rag_chunks/STLD.jsonl"
+    },
+    {
+      "ticker": "STT",
+      "safe_ticker": "STT",
+      "status": "ok",
+      "chunks": 264,
+      "path": "data/rag_chunks/STT.jsonl"
+    },
+    {
+      "ticker": "STX",
+      "safe_ticker": "STX",
+      "status": "ok",
+      "chunks": 108,
+      "path": "data/rag_chunks/STX.jsonl"
+    },
+    {
+      "ticker": "STZ",
+      "safe_ticker": "STZ",
+      "status": "ok",
+      "chunks": 76,
+      "path": "data/rag_chunks/STZ.jsonl"
+    },
+    {
+      "ticker": "SW",
+      "safe_ticker": "SW",
+      "status": "ok",
+      "chunks": 144,
+      "path": "data/rag_chunks/SW.jsonl"
+    },
+    {
+      "ticker": "SWK",
+      "safe_ticker": "SWK",
+      "status": "ok",
+      "chunks": 93,
+      "path": "data/rag_chunks/SWK.jsonl"
+    },
+    {
+      "ticker": "SWKS",
+      "safe_ticker": "SWKS",
+      "status": "ok",
+      "chunks": 155,
+      "path": "data/rag_chunks/SWKS.jsonl"
+    },
+    {
+      "ticker": "SYF",
+      "safe_ticker": "SYF",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/SYF.jsonl"
+    },
+    {
+      "ticker": "SYK",
+      "safe_ticker": "SYK",
+      "status": "ok",
+      "chunks": 60,
+      "path": "data/rag_chunks/SYK.jsonl"
+    },
+    {
+      "ticker": "SYY",
+      "safe_ticker": "SYY",
+      "status": "ok",
+      "chunks": 133,
+      "path": "data/rag_chunks/SYY.jsonl"
+    },
+    {
+      "ticker": "T",
+      "safe_ticker": "T",
+      "status": "ok",
+      "chunks": 61,
+      "path": "data/rag_chunks/T.jsonl"
+    },
+    {
+      "ticker": "TAP",
+      "safe_ticker": "TAP",
+      "status": "ok",
+      "chunks": 123,
+      "path": "data/rag_chunks/TAP.jsonl"
+    },
+    {
+      "ticker": "TDG",
+      "safe_ticker": "TDG",
+      "status": "ok",
+      "chunks": 60,
+      "path": "data/rag_chunks/TDG.jsonl"
+    },
+    {
+      "ticker": "TDY",
+      "safe_ticker": "TDY",
+      "status": "ok",
+      "chunks": 183,
+      "path": "data/rag_chunks/TDY.jsonl"
+    },
+    {
+      "ticker": "TECH",
+      "safe_ticker": "TECH",
+      "status": "ok",
+      "chunks": 77,
+      "path": "data/rag_chunks/TECH.jsonl"
+    },
+    {
+      "ticker": "TEL",
+      "safe_ticker": "TEL",
+      "status": "ok",
+      "chunks": 106,
+      "path": "data/rag_chunks/TEL.jsonl"
+    },
+    {
+      "ticker": "TER",
+      "safe_ticker": "TER",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/TER.jsonl"
+    },
+    {
+      "ticker": "TFC",
+      "safe_ticker": "TFC",
+      "status": "ok",
+      "chunks": 206,
+      "path": "data/rag_chunks/TFC.jsonl"
+    },
+    {
+      "ticker": "TGT",
+      "safe_ticker": "TGT",
+      "status": "ok",
+      "chunks": 84,
+      "path": "data/rag_chunks/TGT.jsonl"
+    },
+    {
+      "ticker": "TJX",
+      "safe_ticker": "TJX",
+      "status": "ok",
+      "chunks": 109,
+      "path": "data/rag_chunks/TJX.jsonl"
+    },
+    {
+      "ticker": "TKO",
+      "safe_ticker": "TKO",
+      "status": "ok",
+      "chunks": 229,
+      "path": "data/rag_chunks/TKO.jsonl"
+    },
+    {
+      "ticker": "TMO",
+      "safe_ticker": "TMO",
+      "status": "ok",
+      "chunks": 124,
+      "path": "data/rag_chunks/TMO.jsonl"
+    },
+    {
+      "ticker": "TMUS",
+      "safe_ticker": "TMUS",
+      "status": "ok",
+      "chunks": 142,
+      "path": "data/rag_chunks/TMUS.jsonl"
+    },
+    {
+      "ticker": "TPL",
+      "safe_ticker": "TPL",
+      "status": "ok",
+      "chunks": 107,
+      "path": "data/rag_chunks/TPL.jsonl"
+    },
+    {
+      "ticker": "TPR",
+      "safe_ticker": "TPR",
+      "status": "ok",
+      "chunks": 127,
+      "path": "data/rag_chunks/TPR.jsonl"
+    },
+    {
+      "ticker": "TRGP",
+      "safe_ticker": "TRGP",
+      "status": "ok",
+      "chunks": 192,
+      "path": "data/rag_chunks/TRGP.jsonl"
+    },
+    {
+      "ticker": "TRMB",
+      "safe_ticker": "TRMB",
+      "status": "ok",
+      "chunks": 137,
+      "path": "data/rag_chunks/TRMB.jsonl"
+    },
+    {
+      "ticker": "TROW",
+      "safe_ticker": "TROW",
+      "status": "ok",
+      "chunks": 128,
+      "path": "data/rag_chunks/TROW.jsonl"
+    },
+    {
+      "ticker": "TRV",
+      "safe_ticker": "TRV",
+      "status": "ok",
+      "chunks": 304,
+      "path": "data/rag_chunks/TRV.jsonl"
+    },
+    {
+      "ticker": "TSCO",
+      "safe_ticker": "TSCO",
+      "status": "ok",
+      "chunks": 101,
+      "path": "data/rag_chunks/TSCO.jsonl"
+    },
+    {
+      "ticker": "TSLA",
+      "safe_ticker": "TSLA",
+      "status": "ok",
+      "chunks": 148,
+      "path": "data/rag_chunks/TSLA.jsonl"
+    },
+    {
+      "ticker": "TSN",
+      "safe_ticker": "TSN",
+      "status": "ok",
+      "chunks": 75,
+      "path": "data/rag_chunks/TSN.jsonl"
+    },
+    {
+      "ticker": "TT",
+      "safe_ticker": "TT",
+      "status": "ok",
+      "chunks": 190,
+      "path": "data/rag_chunks/TT.jsonl"
+    },
+    {
+      "ticker": "TTD",
+      "safe_ticker": "TTD",
+      "status": "ok",
+      "chunks": 182,
+      "path": "data/rag_chunks/TTD.jsonl"
+    },
+    {
+      "ticker": "TTWO",
+      "safe_ticker": "TTWO",
+      "status": "ok",
+      "chunks": 242,
+      "path": "data/rag_chunks/TTWO.jsonl"
+    },
+    {
+      "ticker": "TXN",
+      "safe_ticker": "TXN",
+      "status": "ok",
+      "chunks": 32,
+      "path": "data/rag_chunks/TXN.jsonl"
+    },
+    {
+      "ticker": "TXT",
+      "safe_ticker": "TXT",
+      "status": "ok",
+      "chunks": 106,
+      "path": "data/rag_chunks/TXT.jsonl"
+    },
+    {
+      "ticker": "TYL",
+      "safe_ticker": "TYL",
+      "status": "ok",
+      "chunks": 101,
+      "path": "data/rag_chunks/TYL.jsonl"
+    },
+    {
+      "ticker": "UAL",
+      "safe_ticker": "UAL",
+      "status": "ok",
+      "chunks": 207,
+      "path": "data/rag_chunks/UAL.jsonl"
+    },
+    {
+      "ticker": "UBER",
+      "safe_ticker": "UBER",
+      "status": "ok",
+      "chunks": 271,
+      "path": "data/rag_chunks/UBER.jsonl"
+    },
+    {
+      "ticker": "UDR",
+      "safe_ticker": "UDR",
+      "status": "ok",
+      "chunks": 222,
+      "path": "data/rag_chunks/UDR.jsonl"
+    },
+    {
+      "ticker": "UHS",
+      "safe_ticker": "UHS",
+      "status": "ok",
+      "chunks": 275,
+      "path": "data/rag_chunks/UHS.jsonl"
+    },
+    {
+      "ticker": "ULTA",
+      "safe_ticker": "ULTA",
+      "status": "ok",
+      "chunks": 124,
+      "path": "data/rag_chunks/ULTA.jsonl"
+    },
+    {
+      "ticker": "UNH",
+      "safe_ticker": "UNH",
+      "status": "ok",
+      "chunks": 125,
+      "path": "data/rag_chunks/UNH.jsonl"
+    },
+    {
+      "ticker": "UNP",
+      "safe_ticker": "UNP",
+      "status": "ok",
+      "chunks": 103,
+      "path": "data/rag_chunks/UNP.jsonl"
+    },
+    {
+      "ticker": "UPS",
+      "safe_ticker": "UPS",
+      "status": "ok",
+      "chunks": 92,
+      "path": "data/rag_chunks/UPS.jsonl"
+    },
+    {
+      "ticker": "URI",
+      "safe_ticker": "URI",
+      "status": "ok",
+      "chunks": 153,
+      "path": "data/rag_chunks/URI.jsonl"
+    },
+    {
+      "ticker": "USB",
+      "safe_ticker": "USB",
+      "status": "ok",
+      "chunks": 78,
+      "path": "data/rag_chunks/USB.jsonl"
+    },
+    {
+      "ticker": "V",
+      "safe_ticker": "V",
+      "status": "ok",
+      "chunks": 93,
+      "path": "data/rag_chunks/V.jsonl"
+    },
+    {
+      "ticker": "VEEV",
+      "safe_ticker": "VEEV",
+      "status": "ok",
+      "chunks": 158,
+      "path": "data/rag_chunks/VEEV.jsonl"
+    },
+    {
+      "ticker": "VICI",
+      "safe_ticker": "VICI",
+      "status": "ok",
+      "chunks": 178,
+      "path": "data/rag_chunks/VICI.jsonl"
+    },
+    {
+      "ticker": "VLO",
+      "safe_ticker": "VLO",
+      "status": "ok",
+      "chunks": 193,
+      "path": "data/rag_chunks/VLO.jsonl"
+    },
+    {
+      "ticker": "VLTO",
+      "safe_ticker": "VLTO",
+      "status": "ok",
+      "chunks": 176,
+      "path": "data/rag_chunks/VLTO.jsonl"
+    },
+    {
+      "ticker": "VMC",
+      "safe_ticker": "VMC",
+      "status": "ok",
+      "chunks": 131,
+      "path": "data/rag_chunks/VMC.jsonl"
+    },
+    {
+      "ticker": "VRSK",
+      "safe_ticker": "VRSK",
+      "status": "ok",
+      "chunks": 224,
+      "path": "data/rag_chunks/VRSK.jsonl"
+    },
+    {
+      "ticker": "VRSN",
+      "safe_ticker": "VRSN",
+      "status": "ok",
+      "chunks": 58,
+      "path": "data/rag_chunks/VRSN.jsonl"
+    },
+    {
+      "ticker": "VRT",
+      "safe_ticker": "VRT",
+      "status": "ok",
+      "chunks": 134,
+      "path": "data/rag_chunks/VRT.jsonl"
+    },
+    {
+      "ticker": "VRTX",
+      "safe_ticker": "VRTX",
+      "status": "ok",
+      "chunks": 68,
+      "path": "data/rag_chunks/VRTX.jsonl"
+    },
+    {
+      "ticker": "VST",
+      "safe_ticker": "VST",
+      "status": "ok",
+      "chunks": 225,
+      "path": "data/rag_chunks/VST.jsonl"
+    },
+    {
+      "ticker": "VTR",
+      "safe_ticker": "VTR",
+      "status": "ok",
+      "chunks": 226,
+      "path": "data/rag_chunks/VTR.jsonl"
+    },
+    {
+      "ticker": "VTRS",
+      "safe_ticker": "VTRS",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/VTRS.jsonl"
+    },
+    {
+      "ticker": "VZ",
+      "safe_ticker": "VZ",
+      "status": "ok",
+      "chunks": 224,
+      "path": "data/rag_chunks/VZ.jsonl"
+    },
+    {
+      "ticker": "WAB",
+      "safe_ticker": "WAB",
+      "status": "ok",
+      "chunks": 125,
+      "path": "data/rag_chunks/WAB.jsonl"
+    },
+    {
+      "ticker": "WAT",
+      "safe_ticker": "WAT",
+      "status": "ok",
+      "chunks": 112,
+      "path": "data/rag_chunks/WAT.jsonl"
+    },
+    {
+      "ticker": "WBD",
+      "safe_ticker": "WBD",
+      "status": "ok",
+      "chunks": 169,
+      "path": "data/rag_chunks/WBD.jsonl"
+    },
+    {
+      "ticker": "WDAY",
+      "safe_ticker": "WDAY",
+      "status": "ok",
+      "chunks": 161,
+      "path": "data/rag_chunks/WDAY.jsonl"
+    },
+    {
+      "ticker": "WDC",
+      "safe_ticker": "WDC",
+      "status": "ok",
+      "chunks": 78,
+      "path": "data/rag_chunks/WDC.jsonl"
+    },
+    {
+      "ticker": "WEC",
+      "safe_ticker": "WEC",
+      "status": "ok",
+      "chunks": 248,
+      "path": "data/rag_chunks/WEC.jsonl"
+    },
+    {
+      "ticker": "WELL",
+      "safe_ticker": "WELL",
+      "status": "ok",
+      "chunks": 361,
+      "path": "data/rag_chunks/WELL.jsonl"
+    },
+    {
+      "ticker": "WFC",
+      "safe_ticker": "WFC",
+      "status": "ok",
+      "chunks": 45,
+      "path": "data/rag_chunks/WFC.jsonl"
+    },
+    {
+      "ticker": "WM",
+      "safe_ticker": "WM",
+      "status": "ok",
+      "chunks": 161,
+      "path": "data/rag_chunks/WM.jsonl"
+    },
+    {
+      "ticker": "WMB",
+      "safe_ticker": "WMB",
+      "status": "ok",
+      "chunks": 127,
+      "path": "data/rag_chunks/WMB.jsonl"
+    },
+    {
+      "ticker": "WMT",
+      "safe_ticker": "WMT",
+      "status": "ok",
+      "chunks": 126,
+      "path": "data/rag_chunks/WMT.jsonl"
+    },
+    {
+      "ticker": "WRB",
+      "safe_ticker": "WRB",
+      "status": "ok",
+      "chunks": 167,
+      "path": "data/rag_chunks/WRB.jsonl"
+    },
+    {
+      "ticker": "WSM",
+      "safe_ticker": "WSM",
+      "status": "ok",
+      "chunks": 128,
+      "path": "data/rag_chunks/WSM.jsonl"
+    },
+    {
+      "ticker": "WST",
+      "safe_ticker": "WST",
+      "status": "ok",
+      "chunks": 92,
+      "path": "data/rag_chunks/WST.jsonl"
+    },
+    {
+      "ticker": "WTW",
+      "safe_ticker": "WTW",
+      "status": "ok",
+      "chunks": 125,
+      "path": "data/rag_chunks/WTW.jsonl"
+    },
+    {
+      "ticker": "WY",
+      "safe_ticker": "WY",
+      "status": "ok",
+      "chunks": 157,
+      "path": "data/rag_chunks/WY.jsonl"
+    },
+    {
+      "ticker": "WYNN",
+      "safe_ticker": "WYNN",
+      "status": "ok",
+      "chunks": 116,
+      "path": "data/rag_chunks/WYNN.jsonl"
+    },
+    {
+      "ticker": "XEL",
+      "safe_ticker": "XEL",
+      "status": "ok",
+      "chunks": 140,
+      "path": "data/rag_chunks/XEL.jsonl"
+    },
+    {
+      "ticker": "XOM",
+      "safe_ticker": "XOM",
+      "status": "ok",
+      "chunks": 168,
+      "path": "data/rag_chunks/XOM.jsonl"
+    },
+    {
+      "ticker": "XYL",
+      "safe_ticker": "XYL",
+      "status": "ok",
+      "chunks": 122,
+      "path": "data/rag_chunks/XYL.jsonl"
+    },
+    {
+      "ticker": "XYZ",
+      "safe_ticker": "XYZ",
+      "status": "ok",
+      "chunks": 233,
+      "path": "data/rag_chunks/XYZ.jsonl"
+    },
+    {
+      "ticker": "YUM",
+      "safe_ticker": "YUM",
+      "status": "ok",
+      "chunks": 196,
+      "path": "data/rag_chunks/YUM.jsonl"
+    },
+    {
+      "ticker": "ZBH",
+      "safe_ticker": "ZBH",
+      "status": "ok",
+      "chunks": 101,
+      "path": "data/rag_chunks/ZBH.jsonl"
+    },
+    {
+      "ticker": "ZBRA",
+      "safe_ticker": "ZBRA",
+      "status": "ok",
+      "chunks": 103,
+      "path": "data/rag_chunks/ZBRA.jsonl"
+    },
+    {
+      "ticker": "ZTS",
+      "safe_ticker": "ZTS",
+      "status": "ok",
+      "chunks": 168,
+      "path": "data/rag_chunks/ZTS.jsonl"
+    }
+  ]
+}

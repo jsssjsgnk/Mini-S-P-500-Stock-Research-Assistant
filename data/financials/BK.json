@@ -1,0 +1,94 @@
+{
+  "ticker": "BK",
+  "company": "BNY Mellon",
+  "cik": "0001390777",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001390777.json",
+  "collected_at": "2026-05-20T10:02:04.825714+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001390777.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 15931000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3759000000,
+      "total_assets": 444438000000,
+      "total_liabilities": 401047000000,
+      "operating_cash_flow": 2838000000,
+      "capital_expenditure": 1215000000,
+      "free_cash_flow": 1623000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 16377000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2573000000,
+      "total_assets": 405783000000,
+      "total_liabilities": 364933000000,
+      "operating_cash_flow": 15068000000,
+      "capital_expenditure": 1346000000,
+      "free_cash_flow": 13722000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 17502000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3286000000,
+      "total_assets": 409953000000,
+      "total_liabilities": 368944000000,
+      "operating_cash_flow": 5912000000,
+      "capital_expenditure": 1220000000,
+      "free_cash_flow": 4692000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 18619000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4530000000,
+      "total_assets": 416064000000,
+      "total_liabilities": 374300000000,
+      "operating_cash_flow": 687000000,
+      "capital_expenditure": 1469000000,
+      "free_cash_flow": -782000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 20080000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5549000000,
+      "total_assets": 472300000000,
+      "total_liabilities": 427492000000,
+      "operating_cash_flow": 6730000000,
+      "capital_expenditure": 1553000000,
+      "free_cash_flow": 5177000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

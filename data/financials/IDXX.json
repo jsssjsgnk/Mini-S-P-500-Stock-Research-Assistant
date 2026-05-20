@@ -1,0 +1,94 @@
+{
+  "ticker": "IDXX",
+  "company": "Idexx Laboratories",
+  "cik": "0000874716",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874716.json",
+  "collected_at": "2026-05-20T10:04:13.568800+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874716.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3215360000,
+      "gross_profit": 1889432000,
+      "operating_income": 932028000,
+      "net_income": 744845000,
+      "total_assets": 2437203000,
+      "total_liabilities": 1747211000,
+      "operating_cash_flow": 755546000,
+      "capital_expenditure": 119549000,
+      "free_cash_flow": 635997000,
+      "r_and_d_expense": 161009000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3367324000,
+      "gross_profit": 2004338000,
+      "operating_income": 898765000,
+      "net_income": 679089000,
+      "total_assets": 2746765000,
+      "total_liabilities": 2138028000,
+      "operating_cash_flow": 542984000,
+      "capital_expenditure": 148838000,
+      "free_cash_flow": 394146000,
+      "r_and_d_expense": 254820000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3660953000,
+      "gross_profit": 2189970000,
+      "operating_income": 1097128000,
+      "net_income": 845042000,
+      "total_assets": 3259925000,
+      "total_liabilities": 1775395000,
+      "operating_cash_flow": 906510000,
+      "capital_expenditure": 133631000,
+      "free_cash_flow": 772879000,
+      "r_and_d_expense": 190951000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3897504000,
+      "gross_profit": 2378927000,
+      "operating_income": 1128337000,
+      "net_income": 887867000,
+      "total_assets": 3293443000,
+      "total_liabilities": 1698130000,
+      "operating_cash_flow": 929001000,
+      "capital_expenditure": 120922000,
+      "free_cash_flow": 808079000,
+      "r_and_d_expense": 219792000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4303702000,
+      "gross_profit": 2659579000,
+      "operating_income": 1360031000,
+      "net_income": 1059464000,
+      "total_assets": 3350759000,
+      "total_liabilities": 1745376000,
+      "operating_cash_flow": 1181805000,
+      "capital_expenditure": 124676000,
+      "free_cash_flow": 1057129000,
+      "r_and_d_expense": 251207000
+    }
+  ]
+}

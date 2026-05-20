@@ -1,0 +1,94 @@
+{
+  "ticker": "STX",
+  "company": "Seagate Technology",
+  "cik": "0001137789",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001137789.json",
+  "collected_at": "2026-05-20T10:06:14.002927+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001137789.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2027
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 10681000000,
+      "gross_profit": null,
+      "operating_income": 1492000000,
+      "net_income": 1314000000,
+      "total_assets": 8675000000,
+      "total_liabilities": 8044000000,
+      "operating_cash_flow": 1626000000,
+      "capital_expenditure": 498000000,
+      "free_cash_flow": 1128000000,
+      "r_and_d_expense": 903000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 11661000000,
+      "gross_profit": null,
+      "operating_income": 1955000000,
+      "net_income": 1649000000,
+      "total_assets": 8944000000,
+      "total_liabilities": 8835000000,
+      "operating_cash_flow": 1657000000,
+      "capital_expenditure": 381000000,
+      "free_cash_flow": 1276000000,
+      "r_and_d_expense": 941000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7384000000,
+      "gross_profit": null,
+      "operating_income": -342000000,
+      "net_income": -529000000,
+      "total_assets": 7556000000,
+      "total_liabilities": 8755000000,
+      "operating_cash_flow": 942000000,
+      "capital_expenditure": 316000000,
+      "free_cash_flow": 626000000,
+      "r_and_d_expense": 797000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6551000000,
+      "gross_profit": null,
+      "operating_income": 452000000,
+      "net_income": 335000000,
+      "total_assets": 7739000000,
+      "total_liabilities": 9230000000,
+      "operating_cash_flow": 918000000,
+      "capital_expenditure": 254000000,
+      "free_cash_flow": 664000000,
+      "r_and_d_expense": 654000000
+    },
+    {
+      "fiscal_year": 2027,
+      "revenue": 9097000000,
+      "gross_profit": null,
+      "operating_income": 1890000000,
+      "net_income": 1469000000,
+      "total_assets": 8023000000,
+      "total_liabilities": 8476000000,
+      "operating_cash_flow": 1083000000,
+      "capital_expenditure": 265000000,
+      "free_cash_flow": 818000000,
+      "r_and_d_expense": 724000000
+    }
+  ]
+}

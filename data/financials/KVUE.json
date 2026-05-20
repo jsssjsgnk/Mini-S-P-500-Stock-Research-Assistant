@@ -1,0 +1,66 @@
+{
+  "ticker": "KVUE",
+  "company": "Kenvue",
+  "cik": "0001944048",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001944048.json",
+  "collected_at": "2026-05-20T10:04:28.955621+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001944048.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2023,
+      "revenue": 3666000000,
+      "gross_profit": 2043000000,
+      "operating_income": 2512000000,
+      "net_income": 327000000,
+      "total_assets": 27851000000,
+      "total_liabilities": 16640000000,
+      "operating_cash_flow": 3168000000,
+      "capital_expenditure": 469000000,
+      "free_cash_flow": 2699000000,
+      "r_and_d_expense": 399000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15455000000,
+      "gross_profit": 8959000000,
+      "operating_income": 1841000000,
+      "net_income": 1030000000,
+      "total_assets": 25601000000,
+      "total_liabilities": 15933000000,
+      "operating_cash_flow": 1769000000,
+      "capital_expenditure": 434000000,
+      "free_cash_flow": 1335000000,
+      "r_and_d_expense": 408000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 15124000000,
+      "gross_profit": 8792000000,
+      "operating_income": 2414000000,
+      "net_income": 1470000000,
+      "total_assets": 27076000000,
+      "total_liabilities": 16311000000,
+      "operating_cash_flow": 2197000000,
+      "capital_expenditure": 475000000,
+      "free_cash_flow": 1722000000,
+      "r_and_d_expense": 382000000
+    }
+  ]
+}

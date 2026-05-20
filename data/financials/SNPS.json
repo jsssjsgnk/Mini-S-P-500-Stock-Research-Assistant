@@ -1,0 +1,94 @@
+{
+  "ticker": "SNPS",
+  "company": "Synopsys",
+  "cik": "0000883241",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000883241.json",
+  "collected_at": "2026-05-20T10:06:27.055652+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000883241.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4204193000,
+      "gross_profit": 3342416000,
+      "operating_income": 734790000,
+      "net_income": 757516000,
+      "total_assets": 8752260000,
+      "total_liabilities": 3453317000,
+      "operating_cash_flow": 1492622000,
+      "capital_expenditure": 93764000,
+      "free_cash_flow": 1398858000,
+      "r_and_d_expense": 1504823000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5081542000,
+      "gross_profit": 4017845000,
+      "operating_income": 1162038000,
+      "net_income": 984594000,
+      "total_assets": 9418087000,
+      "total_liabilities": 3858897000,
+      "operating_cash_flow": 1738900000,
+      "capital_expenditure": 136589000,
+      "free_cash_flow": 1602311000,
+      "r_and_d_expense": 1680379000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5842619000,
+      "gross_profit": 4620426000,
+      "operating_income": 1269259000,
+      "net_income": 1229888000,
+      "total_assets": 10333131000,
+      "total_liabilities": 4148830000,
+      "operating_cash_flow": 1703274000,
+      "capital_expenditure": 189618000,
+      "free_cash_flow": 1513656000,
+      "r_and_d_expense": 1946813000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6127436000,
+      "gross_profit": 4882147000,
+      "operating_income": 1355711000,
+      "net_income": 2263380000,
+      "total_assets": 13073561000,
+      "total_liabilities": 4050355000,
+      "operating_cash_flow": 1407029000,
+      "capital_expenditure": 123161000,
+      "free_cash_flow": 1283868000,
+      "r_and_d_expense": 2082360000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 7054178000,
+      "gross_profit": 5430629000,
+      "operating_income": 914927000,
+      "net_income": 1332220000,
+      "total_assets": 48224461000,
+      "total_liabilities": 19897446000,
+      "operating_cash_flow": 1518608000,
+      "capital_expenditure": 169454000,
+      "free_cash_flow": 1349154000,
+      "r_and_d_expense": 2479338000
+    }
+  ]
+}

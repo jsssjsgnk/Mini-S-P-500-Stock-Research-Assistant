@@ -1,0 +1,94 @@
+{
+  "ticker": "ORCL",
+  "company": "Oracle Corporation",
+  "cik": "0001341439",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+  "collected_at": "2026-05-20T10:05:31.939186+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 40479000000,
+      "gross_profit": null,
+      "operating_income": 15213000000,
+      "net_income": 13746000000,
+      "total_assets": 131107000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 15887000000,
+      "capital_expenditure": 2135000000,
+      "free_cash_flow": 13752000000,
+      "r_and_d_expense": 6527000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 42440000000,
+      "gross_profit": null,
+      "operating_income": 10926000000,
+      "net_income": 6717000000,
+      "total_assets": 109297000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9539000000,
+      "capital_expenditure": 4511000000,
+      "free_cash_flow": 5028000000,
+      "r_and_d_expense": 7219000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 49954000000,
+      "gross_profit": null,
+      "operating_income": 13093000000,
+      "net_income": 8503000000,
+      "total_assets": 134384000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 17165000000,
+      "capital_expenditure": 8695000000,
+      "free_cash_flow": 8470000000,
+      "r_and_d_expense": 8623000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 52961000000,
+      "gross_profit": null,
+      "operating_income": 15353000000,
+      "net_income": 10467000000,
+      "total_assets": 140976000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 18673000000,
+      "capital_expenditure": 6866000000,
+      "free_cash_flow": 11807000000,
+      "r_and_d_expense": 8915000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 57399000000,
+      "gross_profit": null,
+      "operating_income": 17678000000,
+      "net_income": 12443000000,
+      "total_assets": 168361000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 20821000000,
+      "capital_expenditure": 21215000000,
+      "free_cash_flow": -394000000,
+      "r_and_d_expense": 9860000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CVS",
+  "company": "CVS Health",
+  "cik": "0000064803",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064803.json",
+  "collected_at": "2026-05-20T10:02:57.095227+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064803.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 292111000000,
+      "gross_profit": null,
+      "operating_income": 13193000000,
+      "net_income": 7910000000,
+      "total_assets": 232999000000,
+      "total_liabilities": 157618000000,
+      "operating_cash_flow": 18265000000,
+      "capital_expenditure": 2520000000,
+      "free_cash_flow": 15745000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 322467000000,
+      "gross_profit": null,
+      "operating_income": 7746000000,
+      "net_income": 4149000000,
+      "total_assets": 228275000000,
+      "total_liabilities": 156960000000,
+      "operating_cash_flow": 16177000000,
+      "capital_expenditure": 2727000000,
+      "free_cash_flow": 13450000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 357776000000,
+      "gross_profit": null,
+      "operating_income": 13743000000,
+      "net_income": 8344000000,
+      "total_assets": 249728000000,
+      "total_liabilities": 173092000000,
+      "operating_cash_flow": 13426000000,
+      "capital_expenditure": 3031000000,
+      "free_cash_flow": 10395000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 372809000000,
+      "gross_profit": null,
+      "operating_income": 8516000000,
+      "net_income": 4614000000,
+      "total_assets": 253215000000,
+      "total_liabilities": 177485000000,
+      "operating_cash_flow": 9107000000,
+      "capital_expenditure": 2781000000,
+      "free_cash_flow": 6326000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 402067000000,
+      "gross_profit": null,
+      "operating_income": 4660000000,
+      "net_income": 1768000000,
+      "total_assets": 253538000000,
+      "total_liabilities": 178156000000,
+      "operating_cash_flow": 10639000000,
+      "capital_expenditure": 2832000000,
+      "free_cash_flow": 7807000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

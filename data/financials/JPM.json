@@ -1,0 +1,94 @@
+{
+  "ticker": "JPM",
+  "company": "JPMorgan Chase",
+  "cik": "0000019617",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+  "collected_at": "2026-05-20T10:04:28.494335+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 121649000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 48334000000,
+      "total_assets": 3743567000000,
+      "total_liabilities": 3449440000000,
+      "operating_cash_flow": 78084000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 128695000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 37676000000,
+      "total_assets": 3665743000000,
+      "total_liabilities": 3373411000000,
+      "operating_cash_flow": 107119000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 158104000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 49552000000,
+      "total_assets": 3875393000000,
+      "total_liabilities": 3547515000000,
+      "operating_cash_flow": 12974000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 177556000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 58471000000,
+      "total_assets": 4002814000000,
+      "total_liabilities": 3658056000000,
+      "operating_cash_flow": -42012000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 182447000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 57048000000,
+      "total_assets": 4424900000000,
+      "total_liabilities": 4062462000000,
+      "operating_cash_flow": -147782000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

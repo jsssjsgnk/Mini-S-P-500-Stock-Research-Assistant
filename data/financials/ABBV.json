@@ -1,0 +1,94 @@
+{
+  "ticker": "ABBV",
+  "company": "AbbVie",
+  "cik": "0001551152",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json",
+  "collected_at": "2026-05-20T10:01:18.337551+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 56197000000,
+      "gross_profit": 10566000000,
+      "operating_income": 17924000000,
+      "net_income": 4044000000,
+      "total_assets": 146529000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 22777000000,
+      "capital_expenditure": 787000000,
+      "free_cash_flow": 21990000000,
+      "r_and_d_expense": 7084000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 58054000000,
+      "gross_profit": 10951000000,
+      "operating_income": 18117000000,
+      "net_income": 2473000000,
+      "total_assets": 138805000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 24943000000,
+      "capital_expenditure": 695000000,
+      "free_cash_flow": 24248000000,
+      "r_and_d_expense": 6510000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 54318000000,
+      "gross_profit": 8597000000,
+      "operating_income": 12757000000,
+      "net_income": 822000000,
+      "total_assets": 134711000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 22839000000,
+      "capital_expenditure": 777000000,
+      "free_cash_flow": 22062000000,
+      "r_and_d_expense": 7675000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 56334000000,
+      "gross_profit": 10706000000,
+      "operating_income": 9137000000,
+      "net_income": -22000000,
+      "total_assets": 135161000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 18806000000,
+      "capital_expenditure": 974000000,
+      "free_cash_flow": 17832000000,
+      "r_and_d_expense": 12791000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 61160000000,
+      "gross_profit": 12066000000,
+      "operating_income": 15075000000,
+      "net_income": 1816000000,
+      "total_assets": 133960000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 19030000000,
+      "capital_expenditure": 1214000000,
+      "free_cash_flow": 17816000000,
+      "r_and_d_expense": 9096000000
+    }
+  ]
+}

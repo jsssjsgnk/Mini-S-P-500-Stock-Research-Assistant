@@ -1,0 +1,94 @@
+{
+  "ticker": "TMO",
+  "company": "Thermo Fisher Scientific",
+  "cik": "0000097745",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097745.json",
+  "collected_at": "2026-05-20T10:06:36.889477+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097745.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 39211000000,
+      "gross_profit": null,
+      "operating_income": 10028000000,
+      "net_income": 7728000000,
+      "total_assets": 95123000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9312000000,
+      "capital_expenditure": 2523000000,
+      "free_cash_flow": 6789000000,
+      "r_and_d_expense": 1406000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 44915000000,
+      "gross_profit": null,
+      "operating_income": 8393000000,
+      "net_income": 6960000000,
+      "total_assets": 97154000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9154000000,
+      "capital_expenditure": 2243000000,
+      "free_cash_flow": 6911000000,
+      "r_and_d_expense": 1471000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 42857000000,
+      "gross_profit": null,
+      "operating_income": 6859000000,
+      "net_income": 5955000000,
+      "total_assets": 98726000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8406000000,
+      "capital_expenditure": 1479000000,
+      "free_cash_flow": 6927000000,
+      "r_and_d_expense": 1337000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 42879000000,
+      "gross_profit": null,
+      "operating_income": 7337000000,
+      "net_income": 6338000000,
+      "total_assets": 97321000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8667000000,
+      "capital_expenditure": 1400000000,
+      "free_cash_flow": 7267000000,
+      "r_and_d_expense": 1390000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 44556000000,
+      "gross_profit": null,
+      "operating_income": 7746000000,
+      "net_income": 6704000000,
+      "total_assets": 110343000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7818000000,
+      "capital_expenditure": 1525000000,
+      "free_cash_flow": 6293000000,
+      "r_and_d_expense": 1397000000
+    }
+  ]
+}

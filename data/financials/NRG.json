@@ -1,0 +1,94 @@
+{
+  "ticker": "NRG",
+  "company": "NRG Energy",
+  "cik": "0001013871",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001013871.json",
+  "collected_at": "2026-05-20T10:05:23.386562+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001013871.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 26777000000,
+      "gross_profit": null,
+      "operating_income": 3341000000,
+      "net_income": 2187000000,
+      "total_assets": 23182000000,
+      "total_liabilities": 19582000000,
+      "operating_cash_flow": 493000000,
+      "capital_expenditure": 269000000,
+      "free_cash_flow": 224000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 31488000000,
+      "gross_profit": null,
+      "operating_income": 2018000000,
+      "net_income": 1221000000,
+      "total_assets": 29146000000,
+      "total_liabilities": 25318000000,
+      "operating_cash_flow": 360000000,
+      "capital_expenditure": 367000000,
+      "free_cash_flow": -7000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 28256000000,
+      "gross_profit": null,
+      "operating_income": 384000000,
+      "net_income": -202000000,
+      "total_assets": 26038000000,
+      "total_liabilities": 23132000000,
+      "operating_cash_flow": -221000000,
+      "capital_expenditure": 598000000,
+      "free_cash_flow": -819000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 27748000000,
+      "gross_profit": null,
+      "operating_income": 2424000000,
+      "net_income": 1125000000,
+      "total_assets": 24022000000,
+      "total_liabilities": 21544000000,
+      "operating_cash_flow": 2306000000,
+      "capital_expenditure": 472000000,
+      "free_cash_flow": 1834000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 30347000000,
+      "gross_profit": null,
+      "operating_income": 1845000000,
+      "net_income": 864000000,
+      "total_assets": 29140000000,
+      "total_liabilities": 27459000000,
+      "operating_cash_flow": 1913000000,
+      "capital_expenditure": 1147000000,
+      "free_cash_flow": 766000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

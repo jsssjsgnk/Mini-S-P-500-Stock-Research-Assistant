@@ -1,0 +1,94 @@
+{
+  "ticker": "ULTA",
+  "company": "Ulta Beauty",
+  "cik": "0001403568",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403568.json",
+  "collected_at": "2026-05-20T10:06:47.326605+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403568.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 8630889000,
+      "gross_profit": 3368554000,
+      "operating_income": 1297492000,
+      "net_income": 985837000,
+      "total_assets": 4764379000,
+      "total_liabilities": 3229006000,
+      "operating_cash_flow": 1059265000,
+      "capital_expenditure": 172187000,
+      "free_cash_flow": 887078000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 10208580000,
+      "gross_profit": 4044510000,
+      "operating_income": 1638610000,
+      "net_income": 1242408000,
+      "total_assets": 5370411000,
+      "total_liabilities": 3410600000,
+      "operating_cash_flow": 1481915000,
+      "capital_expenditure": 312126000,
+      "free_cash_flow": 1169789000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 11207303000,
+      "gross_profit": 4381100000,
+      "operating_income": 1678029000,
+      "net_income": 1291005000,
+      "total_assets": 5707011000,
+      "total_liabilities": 3427683000,
+      "operating_cash_flow": 1476266000,
+      "capital_expenditure": 435267000,
+      "free_cash_flow": 1040999000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11295654000,
+      "gross_profit": 4387253000,
+      "operating_income": 1564972000,
+      "net_income": 1201118000,
+      "total_assets": 6001693000,
+      "total_liabilities": 3513340000,
+      "operating_cash_flow": 1338605000,
+      "capital_expenditure": 374458000,
+      "free_cash_flow": 964147000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12392820000,
+      "gross_profit": 4845224000,
+      "operating_income": 1532992000,
+      "net_income": 1153479000,
+      "total_assets": 6999294000,
+      "total_liabilities": 4195843000,
+      "operating_cash_flow": 1502780000,
+      "capital_expenditure": 434829000,
+      "free_cash_flow": 1067951000,
+      "r_and_d_expense": null
+    }
+  ]
+}

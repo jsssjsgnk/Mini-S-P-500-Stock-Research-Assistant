@@ -1,0 +1,94 @@
+{
+  "ticker": "WDC",
+  "company": "Western Digital",
+  "cik": "0000106040",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000106040.json",
+  "collected_at": "2026-05-20T10:07:10.915960+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000106040.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16922000000,
+      "gross_profit": 4521000000,
+      "operating_income": 1220000000,
+      "net_income": 821000000,
+      "total_assets": 26132000000,
+      "total_liabilities": 15411000000,
+      "operating_cash_flow": 1898000000,
+      "capital_expenditure": 1146000000,
+      "free_cash_flow": 752000000,
+      "r_and_d_expense": 2243000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 18793000000,
+      "gross_profit": 5874000000,
+      "operating_income": 2391000000,
+      "net_income": 1500000000,
+      "total_assets": 26259000000,
+      "total_liabilities": 14038000000,
+      "operating_cash_flow": 1880000000,
+      "capital_expenditure": 1122000000,
+      "free_cash_flow": 758000000,
+      "r_and_d_expense": 2323000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12318000000,
+      "gross_profit": 1887000000,
+      "operating_income": -1285000000,
+      "net_income": -1706000000,
+      "total_assets": 24429000000,
+      "total_liabilities": 12706000000,
+      "operating_cash_flow": -408000000,
+      "capital_expenditure": 821000000,
+      "free_cash_flow": -1229000000,
+      "r_and_d_expense": 2009000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13003000000,
+      "gross_profit": 2945000000,
+      "operating_income": -317000000,
+      "net_income": -798000000,
+      "total_assets": 24188000000,
+      "total_liabilities": 13141000000,
+      "operating_cash_flow": -294000000,
+      "capital_expenditure": 487000000,
+      "free_cash_flow": -781000000,
+      "r_and_d_expense": 1907000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2605000000,
+      "gross_profit": 1067000000,
+      "operating_income": 2334000000,
+      "net_income": 282000000,
+      "total_assets": 14002000000,
+      "total_liabilities": 8462000000,
+      "operating_cash_flow": 1691000000,
+      "capital_expenditure": 412000000,
+      "free_cash_flow": 1279000000,
+      "r_and_d_expense": 994000000
+    }
+  ]
+}

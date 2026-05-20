@@ -1,0 +1,94 @@
+{
+  "ticker": "FDX",
+  "company": "FedEx",
+  "cik": "0001048911",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+  "collected_at": "2026-05-20T10:03:38.641404+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 83959000000,
+      "gross_profit": null,
+      "operating_income": 5857000000,
+      "net_income": 5231000000,
+      "total_assets": 82777000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 10135000000,
+      "capital_expenditure": 5884000000,
+      "free_cash_flow": 4251000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 93512000000,
+      "gross_profit": null,
+      "operating_income": 6245000000,
+      "net_income": 3826000000,
+      "total_assets": 85994000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9832000000,
+      "capital_expenditure": 6763000000,
+      "free_cash_flow": 3069000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 90155000000,
+      "gross_profit": null,
+      "operating_income": 4912000000,
+      "net_income": 3972000000,
+      "total_assets": 87143000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8848000000,
+      "capital_expenditure": 6174000000,
+      "free_cash_flow": 2674000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 87693000000,
+      "gross_profit": null,
+      "operating_income": 5559000000,
+      "net_income": 4331000000,
+      "total_assets": 87007000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8312000000,
+      "capital_expenditure": 5176000000,
+      "free_cash_flow": 3136000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 87926000000,
+      "gross_profit": null,
+      "operating_income": 5217000000,
+      "net_income": 4092000000,
+      "total_assets": 87627000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7036000000,
+      "capital_expenditure": 4055000000,
+      "free_cash_flow": 2981000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

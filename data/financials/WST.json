@@ -1,0 +1,94 @@
+{
+  "ticker": "WST",
+  "company": "West Pharmaceutical Services",
+  "cik": "0000105770",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000105770.json",
+  "collected_at": "2026-05-20T10:07:10.298840+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000105770.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2831600000,
+      "gross_profit": 1175800000,
+      "operating_income": 752300000,
+      "net_income": 661800000,
+      "total_assets": 3313800000,
+      "total_liabilities": 978400000,
+      "operating_cash_flow": 584000000,
+      "capital_expenditure": 253400000,
+      "free_cash_flow": 330600000,
+      "r_and_d_expense": 52800000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 2886900000,
+      "gross_profit": 1136200000,
+      "operating_income": 734000000,
+      "net_income": 585900000,
+      "total_assets": 3616800000,
+      "total_liabilities": 931900000,
+      "operating_cash_flow": 724000000,
+      "capital_expenditure": 284600000,
+      "free_cash_flow": 439400000,
+      "r_and_d_expense": 58500000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2949800000,
+      "gross_profit": 1129200000,
+      "operating_income": 676000000,
+      "net_income": 593400000,
+      "total_assets": 3829500000,
+      "total_liabilities": 948500000,
+      "operating_cash_flow": 776500000,
+      "capital_expenditure": 362000000,
+      "free_cash_flow": 414500000,
+      "r_and_d_expense": 68400000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2893200000,
+      "gross_profit": 998500000,
+      "operating_income": 569900000,
+      "net_income": 492700000,
+      "total_assets": 3643400000,
+      "total_liabilities": 961100000,
+      "operating_cash_flow": 653400000,
+      "capital_expenditure": 377000000,
+      "free_cash_flow": 276400000,
+      "r_and_d_expense": 69100000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3074100000,
+      "gross_profit": 1104000000,
+      "operating_income": 584900000,
+      "net_income": 493700000,
+      "total_assets": 4270000000,
+      "total_liabilities": 1094000000,
+      "operating_cash_flow": 754800000,
+      "capital_expenditure": 285900000,
+      "free_cash_flow": 468900000,
+      "r_and_d_expense": 74300000
+    }
+  ]
+}

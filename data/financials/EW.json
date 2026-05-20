@@ -1,0 +1,94 @@
+{
+  "ticker": "EW",
+  "company": "Edwards Lifesciences",
+  "cik": "0001099800",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001099800.json",
+  "collected_at": "2026-05-20T10:03:18.660562+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001099800.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5232500000,
+      "gross_profit": 3983600000,
+      "operating_income": 1690300000,
+      "net_income": null,
+      "total_assets": 8502600000,
+      "total_liabilities": 2666700000,
+      "operating_cash_flow": 1732100000,
+      "capital_expenditure": 325800000,
+      "free_cash_flow": 1406300000,
+      "r_and_d_expense": 903100000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5382400000,
+      "gross_profit": 4302000000,
+      "operating_income": 1748500000,
+      "net_income": null,
+      "total_assets": 8292500000,
+      "total_liabilities": 2485800000,
+      "operating_cash_flow": 1218200000,
+      "capital_expenditure": 244600000,
+      "free_cash_flow": 973600000,
+      "r_and_d_expense": 945200000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6004800000,
+      "gross_profit": 4625000000,
+      "operating_income": 1534100000,
+      "net_income": 1402400000,
+      "total_assets": 9363200000,
+      "total_liabilities": 2643800000,
+      "operating_cash_flow": 895800000,
+      "capital_expenditure": 253000000,
+      "free_cash_flow": 642800000,
+      "r_and_d_expense": 1071800000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1385800000,
+      "gross_profit": 1093600000,
+      "operating_income": 1378700000,
+      "net_income": 385600000,
+      "total_assets": 13055300000,
+      "total_liabilities": 2992400000,
+      "operating_cash_flow": 542300000,
+      "capital_expenditure": 252400000,
+      "free_cash_flow": 289900000,
+      "r_and_d_expense": 1053000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6067600000,
+      "gross_profit": 4733400000,
+      "operating_income": 1264200000,
+      "net_income": 1073500000,
+      "total_assets": 13697200000,
+      "total_liabilities": 3359600000,
+      "operating_cash_flow": 1595200000,
+      "capital_expenditure": 260200000,
+      "free_cash_flow": 1335000000,
+      "r_and_d_expense": 1079200000
+    }
+  ]
+}

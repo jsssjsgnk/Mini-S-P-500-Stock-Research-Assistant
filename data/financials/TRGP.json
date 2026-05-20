@@ -1,0 +1,94 @@
+{
+  "ticker": "TRGP",
+  "company": "Targa Resources",
+  "cik": "0001389170",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001389170.json",
+  "collected_at": "2026-05-20T10:06:30.761310+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001389170.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2020,
+      "revenue": 6874100000,
+      "gross_profit": null,
+      "operating_income": -1303700000,
+      "net_income": -1553900000,
+      "total_assets": 15875700000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1744500000,
+      "capital_expenditure": 951600000,
+      "free_cash_flow": 792900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue": 19820700000,
+      "gross_profit": null,
+      "operating_income": 1729000000,
+      "net_income": 1195500000,
+      "total_assets": 19560000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2380800000,
+      "capital_expenditure": 1334300000,
+      "free_cash_flow": 1046500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13521000000,
+      "gross_profit": null,
+      "operating_income": 2626200000,
+      "net_income": 1345900000,
+      "total_assets": 20671800000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3211600000,
+      "capital_expenditure": 2385400000,
+      "free_cash_flow": 826200000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 14137200000,
+      "gross_profit": null,
+      "operating_income": 2695400000,
+      "net_income": 1312000000,
+      "total_assets": 22734100000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3649700000,
+      "capital_expenditure": 2965800000,
+      "free_cash_flow": 683900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17028300000,
+      "gross_profit": null,
+      "operating_income": 3331200000,
+      "net_income": 1923000000,
+      "total_assets": 25218400000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3917400000,
+      "capital_expenditure": 3333300000,
+      "free_cash_flow": 584100000,
+      "r_and_d_expense": null
+    }
+  ]
+}

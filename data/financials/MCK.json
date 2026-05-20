@@ -1,0 +1,94 @@
+{
+  "ticker": "MCK",
+  "company": "McKesson Corporation",
+  "cik": "0000927653",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927653.json",
+  "collected_at": "2026-05-20T10:04:57.909127+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927653.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "revenue": 263966000000,
+      "gross_profit": 13130000000,
+      "operating_income": 2038000000,
+      "net_income": 1114000000,
+      "total_assets": 63298000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4434000000,
+      "capital_expenditure": 388000000,
+      "free_cash_flow": 4046000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 276711000000,
+      "gross_profit": 12358000000,
+      "operating_income": 4381000000,
+      "net_income": 3560000000,
+      "total_assets": 62320000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5159000000,
+      "capital_expenditure": 390000000,
+      "free_cash_flow": 4769000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 308951000000,
+      "gross_profit": 12828000000,
+      "operating_income": 3909000000,
+      "net_income": 3002000000,
+      "total_assets": 67443000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4314000000,
+      "capital_expenditure": 431000000,
+      "free_cash_flow": 3883000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 359051000000,
+      "gross_profit": 13323000000,
+      "operating_income": 4422000000,
+      "net_income": 3295000000,
+      "total_assets": 75140000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6085000000,
+      "capital_expenditure": 537000000,
+      "free_cash_flow": 5548000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": 403430000000,
+      "gross_profit": 14550000000,
+      "operating_income": 6212000000,
+      "net_income": 4762000000,
+      "total_assets": 82323000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6155000000,
+      "capital_expenditure": 436000000,
+      "free_cash_flow": 5719000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

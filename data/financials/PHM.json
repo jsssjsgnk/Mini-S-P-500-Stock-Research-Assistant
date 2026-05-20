@@ -1,0 +1,94 @@
+{
+  "ticker": "PHM",
+  "company": "PulteGroup",
+  "cik": "0000822416",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000822416.json",
+  "collected_at": "2026-05-20T10:05:52.983447+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000822416.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 13926882000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1946320000,
+      "total_assets": 13352631000,
+      "total_liabilities": 5863116000,
+      "operating_cash_flow": 1004021000,
+      "capital_expenditure": 72781000,
+      "free_cash_flow": 931240000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 16228995000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2617317000,
+      "total_assets": 14796515000,
+      "total_liabilities": 5882417000,
+      "operating_cash_flow": 668466000,
+      "capital_expenditure": 112661000,
+      "free_cash_flow": 555805000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 16061578000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2602372000,
+      "total_assets": 16087050000,
+      "total_liabilities": 5703793000,
+      "operating_cash_flow": 2196762000,
+      "capital_expenditure": 92201000,
+      "free_cash_flow": 2104561000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 17946950000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3083262000,
+      "total_assets": 17363763000,
+      "total_liabilities": 5241799000,
+      "operating_cash_flow": 1680794000,
+      "capital_expenditure": 118545000,
+      "free_cash_flow": 1562249000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17311953000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2218730000,
+      "total_assets": 18048423000,
+      "total_liabilities": 5062981000,
+      "operating_cash_flow": 1871249000,
+      "capital_expenditure": 122716000,
+      "free_cash_flow": 1748533000,
+      "r_and_d_expense": null
+    }
+  ]
+}

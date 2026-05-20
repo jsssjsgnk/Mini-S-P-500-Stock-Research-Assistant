@@ -1,0 +1,94 @@
+{
+  "ticker": "CTSH",
+  "company": "Cognizant",
+  "cik": "0001058290",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058290.json",
+  "collected_at": "2026-05-20T10:02:39.339652+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058290.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 18507000000,
+      "gross_profit": null,
+      "operating_income": 2826000000,
+      "net_income": 2137000000,
+      "total_assets": 17852000000,
+      "total_liabilities": 5861000000,
+      "operating_cash_flow": 2495000000,
+      "capital_expenditure": 279000000,
+      "free_cash_flow": 2216000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 19428000000,
+      "gross_profit": null,
+      "operating_income": 2968000000,
+      "net_income": 2290000000,
+      "total_assets": 17852000000,
+      "total_liabilities": 5543000000,
+      "operating_cash_flow": 2568000000,
+      "capital_expenditure": 332000000,
+      "free_cash_flow": 2236000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 19353000000,
+      "gross_profit": null,
+      "operating_income": 2689000000,
+      "net_income": 2126000000,
+      "total_assets": 18483000000,
+      "total_liabilities": 5256000000,
+      "operating_cash_flow": 2330000000,
+      "capital_expenditure": 317000000,
+      "free_cash_flow": 2013000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 19736000000,
+      "gross_profit": null,
+      "operating_income": 2892000000,
+      "net_income": 2240000000,
+      "total_assets": 19966000000,
+      "total_liabilities": 5558000000,
+      "operating_cash_flow": 2124000000,
+      "capital_expenditure": 297000000,
+      "free_cash_flow": 1827000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 21108000000,
+      "gross_profit": null,
+      "operating_income": 3389000000,
+      "net_income": 2230000000,
+      "total_assets": 20692000000,
+      "total_liabilities": 5677000000,
+      "operating_cash_flow": 2883000000,
+      "capital_expenditure": 288000000,
+      "free_cash_flow": 2595000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

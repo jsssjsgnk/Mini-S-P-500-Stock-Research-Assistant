@@ -1,0 +1,94 @@
+{
+  "ticker": "PFG",
+  "company": "Principal Financial Group",
+  "cik": "0001126328",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001126328.json",
+  "collected_at": "2026-05-20T10:05:47.449077+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001126328.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 14262700000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1710600000,
+      "total_assets": 304657200000,
+      "total_liabilities": 288198900000,
+      "operating_cash_flow": 3218800000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17491600000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4811600000,
+      "total_assets": 292239600000,
+      "total_liabilities": 281934800000,
+      "operating_cash_flow": 3172900000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13665800000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 623200000,
+      "total_assets": 305046700000,
+      "total_liabilities": 293836100000,
+      "operating_cash_flow": 3792400000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 16127700000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1571000000,
+      "total_assets": 313663600000,
+      "total_liabilities": 302194600000,
+      "operating_cash_flow": 4602900000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 15625500000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1185100000,
+      "total_assets": 341376500000,
+      "total_liabilities": 328985200000,
+      "operating_cash_flow": 4536700000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

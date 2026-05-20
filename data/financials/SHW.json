@@ -1,0 +1,94 @@
+{
+  "ticker": "SHW",
+  "company": "Sherwin-Williams",
+  "cik": "0000089800",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000089800.json",
+  "collected_at": "2026-05-20T10:06:16.297095+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000089800.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4762100000,
+      "gross_profit": 1879700000,
+      "operating_income": 3083700000,
+      "net_income": 304000000,
+      "total_assets": 20666700000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2244600000,
+      "capital_expenditure": 372000000,
+      "free_cash_flow": 1872600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 22148900000,
+      "gross_profit": 9325100000,
+      "operating_income": 3397200000,
+      "net_income": 2020100000,
+      "total_assets": 22594000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1919900000,
+      "capital_expenditure": 644500000,
+      "free_cash_flow": 1275400000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 23051900000,
+      "gross_profit": 10758100000,
+      "operating_income": 4161700000,
+      "net_income": 2388800000,
+      "total_assets": 22954400000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3521900000,
+      "capital_expenditure": 888400000,
+      "free_cash_flow": 2633500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 23098500000,
+      "gross_profit": 11195100000,
+      "operating_income": null,
+      "net_income": 2681400000,
+      "total_assets": 23632600000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3153200000,
+      "capital_expenditure": 1070000000,
+      "free_cash_flow": 2083200000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 23574300000,
+      "gross_profit": 11515500000,
+      "operating_income": null,
+      "net_income": 2568500000,
+      "total_assets": 25901700000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3451600000,
+      "capital_expenditure": 797600000,
+      "free_cash_flow": 2654000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "ACN",
+  "company": "Accenture",
+  "cik": "0001467373",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json",
+  "collected_at": "2026-05-20T10:01:18.979564+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 13419284000,
+      "gross_profit": null,
+      "operating_income": 1958689000,
+      "net_income": 1416248000,
+      "total_assets": 43175843000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8975148000,
+      "capital_expenditure": 580132000,
+      "free_cash_flow": 8395016000,
+      "r_and_d_expense": 1118320000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 15423656000,
+      "gross_profit": null,
+      "operating_income": 2268189000,
+      "net_income": 1665128000,
+      "total_assets": 47263390000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9541129000,
+      "capital_expenditure": 717998000,
+      "free_cash_flow": 8823131000,
+      "r_and_d_expense": 1123296000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 15985200000,
+      "gross_profit": null,
+      "operating_income": 1912920000,
+      "net_income": 1372963000,
+      "total_assets": 51245305000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9524268000,
+      "capital_expenditure": 528172000,
+      "free_cash_flow": 8996096000,
+      "r_and_d_expense": 1298657000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 16405819000,
+      "gross_profit": null,
+      "operating_income": 2353668000,
+      "net_income": 1684301000,
+      "total_assets": 55932363000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9131027000,
+      "capital_expenditure": 516509000,
+      "free_cash_flow": 8614518000,
+      "r_and_d_expense": 1150430000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17596260000,
+      "gross_profit": null,
+      "operating_income": 2049691000,
+      "net_income": 1413963000,
+      "total_assets": 65394897000,
+      "total_liabilities": null,
+      "operating_cash_flow": 11474399000,
+      "capital_expenditure": 600039000,
+      "free_cash_flow": 10874360000,
+      "r_and_d_expense": 817300000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CVX",
+  "company": "Chevron Corporation",
+  "cik": "0000093410",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093410.json",
+  "collected_at": "2026-05-20T10:02:27.270937+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093410.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 155606000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 15625000000,
+      "total_assets": 239535000000,
+      "total_liabilities": 99595000000,
+      "operating_cash_flow": 29187000000,
+      "capital_expenditure": 8056000000,
+      "free_cash_flow": 21131000000,
+      "r_and_d_expense": 268000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 235717000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 35465000000,
+      "total_assets": 257709000000,
+      "total_liabilities": 97467000000,
+      "operating_cash_flow": 49602000000,
+      "capital_expenditure": 11974000000,
+      "free_cash_flow": 37628000000,
+      "r_and_d_expense": 268000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 196913000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 21369000000,
+      "total_assets": 261632000000,
+      "total_liabilities": 99703000000,
+      "operating_cash_flow": 35609000000,
+      "capital_expenditure": 15829000000,
+      "free_cash_flow": 19780000000,
+      "r_and_d_expense": 320000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 193414000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 17661000000,
+      "total_assets": 256938000000,
+      "total_liabilities": 103781000000,
+      "operating_cash_flow": 31492000000,
+      "capital_expenditure": 16448000000,
+      "free_cash_flow": 15044000000,
+      "r_and_d_expense": 353000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 184432000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 12299000000,
+      "total_assets": 324012000000,
+      "total_liabilities": 131836000000,
+      "operating_cash_flow": 33939000000,
+      "capital_expenditure": 17347000000,
+      "free_cash_flow": 16592000000,
+      "r_and_d_expense": 427000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CIEN",
+  "company": "Ciena",
+  "cik": "0000936395",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936395.json",
+  "collected_at": "2026-05-20T10:02:30.225124+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936395.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3620684000,
+      "gross_profit": 1721979000,
+      "operating_income": 495356000,
+      "net_income": 500196000,
+      "total_assets": 4865227000,
+      "total_liabilities": 1845209000,
+      "operating_cash_flow": 541646000,
+      "capital_expenditure": 79550000,
+      "free_cash_flow": 462096000,
+      "r_and_d_expense": 536666000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3632661000,
+      "gross_profit": 1560344000,
+      "operating_income": 222808000,
+      "net_income": 152902000,
+      "total_assets": 5069632000,
+      "total_liabilities": 2356771000,
+      "operating_cash_flow": -167756000,
+      "capital_expenditure": 90818000,
+      "free_cash_flow": -258574000,
+      "r_and_d_expense": 624656000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4386549000,
+      "gross_profit": 1878851000,
+      "operating_income": 357545000,
+      "net_income": 254827000,
+      "total_assets": 5601495000,
+      "total_liabilities": 2753134000,
+      "operating_cash_flow": 168332000,
+      "capital_expenditure": 106197000,
+      "free_cash_flow": 62135000,
+      "r_and_d_expense": 750559000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4014955000,
+      "gross_profit": 1719590000,
+      "operating_income": 166617000,
+      "net_income": 83956000,
+      "total_assets": 5641337000,
+      "total_liabilities": 2825199000,
+      "operating_cash_flow": 514532000,
+      "capital_expenditure": 136641000,
+      "free_cash_flow": 377891000,
+      "r_and_d_expense": 767497000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4769507000,
+      "gross_profit": 2004917000,
+      "operating_income": 197531000,
+      "net_income": 123338000,
+      "total_assets": 5864667000,
+      "total_liabilities": 3135344000,
+      "operating_cash_flow": 806093000,
+      "capital_expenditure": 140801000,
+      "free_cash_flow": 665292000,
+      "r_and_d_expense": 848329000
+    }
+  ]
+}

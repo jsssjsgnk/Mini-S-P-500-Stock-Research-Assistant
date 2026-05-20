@@ -1,0 +1,94 @@
+{
+  "ticker": "PLD",
+  "company": "Prologis",
+  "cik": "0001045609",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045609.json",
+  "collected_at": "2026-05-20T10:05:49.368082+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045609.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1277233000,
+      "gross_profit": null,
+      "operating_income": 1208273000,
+      "net_income": 2939723000,
+      "total_assets": 58486220000,
+      "total_liabilities": 20744010000,
+      "operating_cash_flow": 2996042000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1751592000,
+      "gross_profit": null,
+      "operating_income": 813449000,
+      "net_income": 3364856000,
+      "total_assets": 87897448000,
+      "total_liabilities": 30034355000,
+      "operating_cash_flow": 4126430000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1889247000,
+      "gross_profit": null,
+      "operating_income": 834851000,
+      "net_income": 3059214000,
+      "total_assets": 93020840000,
+      "total_liabilities": 35197120000,
+      "operating_cash_flow": 5373058000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2200646000,
+      "gross_profit": null,
+      "operating_income": 1421256000,
+      "net_income": 3731635000,
+      "total_assets": 95328909000,
+      "total_liabilities": 36712139000,
+      "operating_cash_flow": 4912209000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2252712000,
+      "gross_profit": null,
+      "operating_income": 1626478000,
+      "net_income": 3328231000,
+      "total_assets": 98724256000,
+      "total_liabilities": 40970248000,
+      "operating_cash_flow": 5008434000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

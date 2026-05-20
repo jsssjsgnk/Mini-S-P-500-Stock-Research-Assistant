@@ -1,0 +1,94 @@
+{
+  "ticker": "ODFL",
+  "company": "Old Dominion",
+  "cik": "0000878927",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000878927.json",
+  "collected_at": "2026-05-20T10:05:29.097774+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000878927.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1391602000,
+      "net_income": 1034375000,
+      "total_assets": 4821544000,
+      "total_liabilities": 1141737000,
+      "operating_cash_flow": 1212606000,
+      "capital_expenditure": 550077000,
+      "free_cash_flow": 662529000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1840632000,
+      "net_income": 1377159000,
+      "total_assets": 4838610000,
+      "total_liabilities": 1185693000,
+      "operating_cash_flow": 1691582000,
+      "capital_expenditure": 775148000,
+      "free_cash_flow": 916434000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1640673000,
+      "net_income": 1239502000,
+      "total_assets": 5512393000,
+      "total_liabilities": 1254582000,
+      "operating_cash_flow": 1569135000,
+      "capital_expenditure": 757309000,
+      "free_cash_flow": 811826000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1543998000,
+      "net_income": 1186073000,
+      "total_assets": 5491395000,
+      "total_liabilities": 1246807000,
+      "operating_cash_flow": 1659283000,
+      "capital_expenditure": 771318000,
+      "free_cash_flow": 887965000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1361045000,
+      "net_income": 1023703000,
+      "total_assets": 5470160000,
+      "total_liabilities": 1159103000,
+      "operating_cash_flow": 1370133000,
+      "capital_expenditure": 415034000,
+      "free_cash_flow": 955099000,
+      "r_and_d_expense": null
+    }
+  ]
+}

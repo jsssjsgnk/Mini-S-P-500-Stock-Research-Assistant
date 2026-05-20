@@ -1,0 +1,94 @@
+{
+  "ticker": "LULU",
+  "company": "Lululemon Athletica",
+  "cik": "0001397187",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397187.json",
+  "collected_at": "2026-05-20T10:04:48.014522+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397187.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6256617000,
+      "gross_profit": 3608565000,
+      "operating_income": 1333355000,
+      "net_income": 975322000,
+      "total_assets": 4942478000,
+      "total_liabilities": 2202432000,
+      "operating_cash_flow": 1389108000,
+      "capital_expenditure": 394502000,
+      "free_cash_flow": 994606000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8110518000,
+      "gross_profit": 4492340000,
+      "operating_income": 1328408000,
+      "net_income": 854800000,
+      "total_assets": 5607038000,
+      "total_liabilities": 2458239000,
+      "operating_cash_flow": 966463000,
+      "capital_expenditure": 638657000,
+      "free_cash_flow": 327806000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9619278000,
+      "gross_profit": 5609405000,
+      "operating_income": 2132676000,
+      "net_income": 1550190000,
+      "total_assets": 7091941000,
+      "total_liabilities": 2859860000,
+      "operating_cash_flow": 2296164000,
+      "capital_expenditure": 651865000,
+      "free_cash_flow": 1644299000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 10588126000,
+      "gross_profit": 6270811000,
+      "operating_income": 2505697000,
+      "net_income": 1814616000,
+      "total_assets": 7603292000,
+      "total_liabilities": 3279245000,
+      "operating_cash_flow": 2272713000,
+      "capital_expenditure": 689232000,
+      "free_cash_flow": 1583481000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 11102600000,
+      "gross_profit": 6284132000,
+      "operating_income": 2210615000,
+      "net_income": 1579183000,
+      "total_assets": 8456743000,
+      "total_liabilities": 3494903000,
+      "operating_cash_flow": 1602477000,
+      "capital_expenditure": 680802000,
+      "free_cash_flow": 921675000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "OMC",
+  "company": "Omnicom Group",
+  "cik": "0000029989",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029989.json",
+  "collected_at": "2026-05-20T10:05:29.827909+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029989.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 14289400000,
+      "gross_profit": null,
+      "operating_income": 2197900000,
+      "net_income": 1407800000,
+      "total_assets": 28421800000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1945400000,
+      "capital_expenditure": 665800000,
+      "free_cash_flow": 1279600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 14289100000,
+      "gross_profit": null,
+      "operating_income": 2083300000,
+      "net_income": 1316500000,
+      "total_assets": 27002500000,
+      "total_liabilities": null,
+      "operating_cash_flow": 926500000,
+      "capital_expenditure": 78200000,
+      "free_cash_flow": 848300000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 14692200000,
+      "gross_profit": null,
+      "operating_income": 2104700000,
+      "net_income": 1391400000,
+      "total_assets": 28044600000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1421900000,
+      "capital_expenditure": 78400000,
+      "free_cash_flow": 1343500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15689100000,
+      "gross_profit": null,
+      "operating_income": 2274600000,
+      "net_income": 1480600000,
+      "total_assets": 29620700000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1733500000,
+      "capital_expenditure": 140600000,
+      "free_cash_flow": 1592900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17271900000,
+      "gross_profit": null,
+      "operating_income": 444700000,
+      "net_income": -54500000,
+      "total_assets": 54415300000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2938200000,
+      "capital_expenditure": 149800000,
+      "free_cash_flow": 2788400000,
+      "r_and_d_expense": null
+    }
+  ]
+}

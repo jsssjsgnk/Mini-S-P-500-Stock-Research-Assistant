@@ -1,0 +1,94 @@
+{
+  "ticker": "ALGN",
+  "company": "Align Technology",
+  "cik": "0001097149",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json",
+  "collected_at": "2026-05-20T10:01:27.056128+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3952584000,
+      "gross_profit": 2935355000,
+      "operating_income": 976400000,
+      "net_income": 772020000,
+      "total_assets": 5942110000,
+      "total_liabilities": 2319396000,
+      "operating_cash_flow": 1172544000,
+      "capital_expenditure": 401098000,
+      "free_cash_flow": 771446000,
+      "r_and_d_expense": 250315000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3734635000,
+      "gross_profit": 2633775000,
+      "operating_income": 642595000,
+      "net_income": 361573000,
+      "total_assets": 5947947000,
+      "total_liabilities": 2346589000,
+      "operating_cash_flow": 568732000,
+      "capital_expenditure": 291900000,
+      "free_cash_flow": 276832000,
+      "r_and_d_expense": 305258000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3862260000,
+      "gross_profit": 2706863000,
+      "operating_income": 643338000,
+      "net_income": 445053000,
+      "total_assets": 6083877000,
+      "total_liabilities": 2453388000,
+      "operating_cash_flow": 785776000,
+      "capital_expenditure": 177716000,
+      "free_cash_flow": 608060000,
+      "r_and_d_expense": 346830000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3999012000,
+      "gross_profit": 2799159000,
+      "operating_income": 607628000,
+      "net_income": 421362000,
+      "total_assets": 6214600000,
+      "total_liabilities": 2362615000,
+      "operating_cash_flow": 738231000,
+      "capital_expenditure": 115580000,
+      "free_cash_flow": 622651000,
+      "r_and_d_expense": 364202000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4034964000,
+      "gross_profit": 2711013000,
+      "operating_income": 545755000,
+      "net_income": 410351000,
+      "total_assets": 6233693000,
+      "total_liabilities": 2184546000,
+      "operating_cash_flow": 593223000,
+      "capital_expenditure": 102445000,
+      "free_cash_flow": 490778000,
+      "r_and_d_expense": 369911000
+    }
+  ]
+}

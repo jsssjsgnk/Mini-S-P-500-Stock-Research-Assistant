@@ -1,0 +1,94 @@
+{
+  "ticker": "GILD",
+  "company": "Gilead Sciences",
+  "cik": "0000882095",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json",
+  "collected_at": "2026-05-20T10:03:55.239139+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 27305000000,
+      "gross_profit": null,
+      "operating_income": 9918000000,
+      "net_income": 6225000000,
+      "total_assets": 67952000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 11384000000,
+      "capital_expenditure": 579000000,
+      "free_cash_flow": 10805000000,
+      "r_and_d_expense": 5363000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 27281000000,
+      "gross_profit": null,
+      "operating_income": 7330000000,
+      "net_income": 4592000000,
+      "total_assets": 63171000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9072000000,
+      "capital_expenditure": 728000000,
+      "free_cash_flow": 8344000000,
+      "r_and_d_expense": 4977000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 27116000000,
+      "gross_profit": null,
+      "operating_income": 7605000000,
+      "net_income": 5665000000,
+      "total_assets": 62125000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8006000000,
+      "capital_expenditure": 585000000,
+      "free_cash_flow": 7421000000,
+      "r_and_d_expense": 5718000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 28754000000,
+      "gross_profit": null,
+      "operating_income": 1662000000,
+      "net_income": 480000000,
+      "total_assets": 58995000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 10828000000,
+      "capital_expenditure": 523000000,
+      "free_cash_flow": 10305000000,
+      "r_and_d_expense": 5907000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 29443000000,
+      "gross_profit": null,
+      "operating_income": 10022000000,
+      "net_income": 8510000000,
+      "total_assets": 59023000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 10019000000,
+      "capital_expenditure": 563000000,
+      "free_cash_flow": 9456000000,
+      "r_and_d_expense": 5799000000
+    }
+  ]
+}

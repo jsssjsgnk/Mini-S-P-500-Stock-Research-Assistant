@@ -1,0 +1,94 @@
+{
+  "ticker": "GDDY",
+  "company": "GoDaddy",
+  "cik": "0001609711",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001609711.json",
+  "collected_at": "2026-05-20T10:03:57.209322+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001609711.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3815700000,
+      "gross_profit": null,
+      "operating_income": 382100000,
+      "net_income": 242300000,
+      "total_assets": 7417100000,
+      "total_liabilities": null,
+      "operating_cash_flow": 829300000,
+      "capital_expenditure": 51100000,
+      "free_cash_flow": 778200000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4091300000,
+      "gross_profit": null,
+      "operating_income": 498800000,
+      "net_income": 352200000,
+      "total_assets": 6973500000,
+      "total_liabilities": null,
+      "operating_cash_flow": 979700000,
+      "capital_expenditure": 59700000,
+      "free_cash_flow": 920000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4254100000,
+      "gross_profit": null,
+      "operating_income": 547400000,
+      "net_income": 1374800000,
+      "total_assets": 7564900000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1047600000,
+      "capital_expenditure": 42000000,
+      "free_cash_flow": 1005600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4573200000,
+      "gross_profit": null,
+      "operating_income": 893500000,
+      "net_income": 936900000,
+      "total_assets": 8235400000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1287700000,
+      "capital_expenditure": 26600000,
+      "free_cash_flow": 1261100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4951100000,
+      "gross_profit": null,
+      "operating_income": 1127300000,
+      "net_income": 875000000,
+      "total_assets": 8034900000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1599400000,
+      "capital_expenditure": 23900000,
+      "free_cash_flow": 1575500000,
+      "r_and_d_expense": null
+    }
+  ]
+}

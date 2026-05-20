@@ -1,0 +1,94 @@
+{
+  "ticker": "ETR",
+  "company": "Entergy",
+  "cik": "0000065984",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000065984.json",
+  "collected_at": "2026-05-20T10:03:21.827294+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000065984.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11742896000,
+      "gross_profit": null,
+      "operating_income": 1845626000,
+      "net_income": 1118492000,
+      "total_assets": 59454242000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2300713000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 13764237000,
+      "gross_profit": null,
+      "operating_income": 2050775000,
+      "net_income": 1103166000,
+      "total_assets": 58595191000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2585490000,
+      "capital_expenditure": 106193000,
+      "free_cash_flow": 2479297000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12147412000,
+      "gross_profit": null,
+      "operating_income": 2617975000,
+      "net_income": 2356536000,
+      "total_assets": 59703396000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4294328000,
+      "capital_expenditure": 35094000,
+      "free_cash_flow": 4259234000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11879653000,
+      "gross_profit": null,
+      "operating_income": 2651090000,
+      "net_income": 1061184000,
+      "total_assets": 64790032000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4488510000,
+      "capital_expenditure": 4838339000,
+      "free_cash_flow": -349829000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12946686000,
+      "gross_profit": null,
+      "operating_income": 3202278000,
+      "net_income": 1773328000,
+      "total_assets": 71890730000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5150651000,
+      "capital_expenditure": 7684922000,
+      "free_cash_flow": -2534271000,
+      "r_and_d_expense": null
+    }
+  ]
+}

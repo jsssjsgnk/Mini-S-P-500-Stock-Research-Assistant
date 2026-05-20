@@ -1,0 +1,94 @@
+{
+  "ticker": "NOC",
+  "company": "Northrop Grumman",
+  "cik": "0001133421",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001133421.json",
+  "collected_at": "2026-05-20T10:05:22.132717+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001133421.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 35667000000,
+      "gross_profit": null,
+      "operating_income": 5651000000,
+      "net_income": 7005000000,
+      "total_assets": 42579000000,
+      "total_liabilities": 29653000000,
+      "operating_cash_flow": 3567000000,
+      "capital_expenditure": 1415000000,
+      "free_cash_flow": 2152000000,
+      "r_and_d_expense": 1100000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 36602000000,
+      "gross_profit": null,
+      "operating_income": 3601000000,
+      "net_income": 4896000000,
+      "total_assets": 43755000000,
+      "total_liabilities": 28443000000,
+      "operating_cash_flow": 2901000000,
+      "capital_expenditure": 1435000000,
+      "free_cash_flow": 1466000000,
+      "r_and_d_expense": 1200000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 39290000000,
+      "gross_profit": null,
+      "operating_income": 2537000000,
+      "net_income": 2056000000,
+      "total_assets": 46544000000,
+      "total_liabilities": 31749000000,
+      "operating_cash_flow": 3875000000,
+      "capital_expenditure": 1775000000,
+      "free_cash_flow": 2100000000,
+      "r_and_d_expense": 1200000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 41033000000,
+      "gross_profit": null,
+      "operating_income": 4370000000,
+      "net_income": 4174000000,
+      "total_assets": 49359000000,
+      "total_liabilities": 34069000000,
+      "operating_cash_flow": 4388000000,
+      "capital_expenditure": 1767000000,
+      "free_cash_flow": 2621000000,
+      "r_and_d_expense": 1100000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 41954000000,
+      "gross_profit": null,
+      "operating_income": 4511000000,
+      "net_income": 4182000000,
+      "total_assets": 51377000000,
+      "total_liabilities": 34703000000,
+      "operating_cash_flow": 4757000000,
+      "capital_expenditure": 1450000000,
+      "free_cash_flow": 3307000000,
+      "r_and_d_expense": 1100000000
+    }
+  ]
+}

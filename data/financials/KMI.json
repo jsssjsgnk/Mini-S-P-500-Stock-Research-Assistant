@@ -1,0 +1,94 @@
+{
+  "ticker": "KMI",
+  "company": "Kinder Morgan",
+  "cik": "0001506307",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506307.json",
+  "collected_at": "2026-05-20T10:04:34.154928+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506307.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16154000000,
+      "gross_profit": null,
+      "operating_income": 2916000000,
+      "net_income": 1784000000,
+      "total_assets": 70416000000,
+      "total_liabilities": 38495000000,
+      "operating_cash_flow": 5708000000,
+      "capital_expenditure": 1281000000,
+      "free_cash_flow": 4427000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 18128000000,
+      "gross_profit": null,
+      "operating_income": 4065000000,
+      "net_income": 2548000000,
+      "total_assets": 70078000000,
+      "total_liabilities": 37964000000,
+      "operating_cash_flow": 4967000000,
+      "capital_expenditure": 1621000000,
+      "free_cash_flow": 3346000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13647000000,
+      "gross_profit": null,
+      "operating_income": 4263000000,
+      "net_income": 2391000000,
+      "total_assets": 71020000000,
+      "total_liabilities": 39291000000,
+      "operating_cash_flow": 6491000000,
+      "capital_expenditure": 2317000000,
+      "free_cash_flow": 4174000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13483000000,
+      "gross_profit": null,
+      "operating_income": 4384000000,
+      "net_income": 2613000000,
+      "total_assets": 71407000000,
+      "total_liabilities": 39540000000,
+      "operating_cash_flow": 5635000000,
+      "capital_expenditure": 2629000000,
+      "free_cash_flow": 3006000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 15202000000,
+      "gross_profit": null,
+      "operating_income": 4724000000,
+      "net_income": 3056000000,
+      "total_assets": 72748000000,
+      "total_liabilities": 40299000000,
+      "operating_cash_flow": 5917000000,
+      "capital_expenditure": 3026000000,
+      "free_cash_flow": 2891000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "NDSN",
+  "company": "Nordson Corporation",
+  "cik": "0000072331",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json",
+  "collected_at": "2026-05-20T10:05:20.264485+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2362209000,
+      "gross_profit": null,
+      "operating_income": 615127000,
+      "net_income": 454368000,
+      "total_assets": 3790961000,
+      "total_liabilities": null,
+      "operating_cash_flow": 545927000,
+      "capital_expenditure": 38303000,
+      "free_cash_flow": 507624000,
+      "r_and_d_expense": 59422000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 2590278000,
+      "gross_profit": null,
+      "operating_income": 702360000,
+      "net_income": 513103000,
+      "total_assets": 3820375000,
+      "total_liabilities": null,
+      "operating_cash_flow": 513131000,
+      "capital_expenditure": 51428000,
+      "free_cash_flow": 461703000,
+      "r_and_d_expense": 63031000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2628632000,
+      "gross_profit": null,
+      "operating_income": 672761000,
+      "net_income": 487493000,
+      "total_assets": 5251770000,
+      "total_liabilities": null,
+      "operating_cash_flow": 641282000,
+      "capital_expenditure": 34583000,
+      "free_cash_flow": 606699000,
+      "r_and_d_expense": 71400000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2689921000,
+      "gross_profit": null,
+      "operating_income": 674001000,
+      "net_income": 467284000,
+      "total_assets": 6000966000,
+      "total_liabilities": null,
+      "operating_cash_flow": 556193000,
+      "capital_expenditure": 64410000,
+      "free_cash_flow": 491783000,
+      "r_and_d_expense": 64992000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2791687000,
+      "gross_profit": null,
+      "operating_income": 711725000,
+      "net_income": 484474000,
+      "total_assets": 5917681000,
+      "total_liabilities": null,
+      "operating_cash_flow": 719175000,
+      "capital_expenditure": 58060000,
+      "free_cash_flow": 661115000,
+      "r_and_d_expense": 68239000
+    }
+  ]
+}

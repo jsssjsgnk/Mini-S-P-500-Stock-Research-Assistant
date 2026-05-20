@@ -1,0 +1,94 @@
+{
+  "ticker": "ZTS",
+  "company": "Zoetis",
+  "cik": "0001555280",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001555280.json",
+  "collected_at": "2026-05-20T10:07:19.306846+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001555280.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7776000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2037000000,
+      "total_assets": 13900000000,
+      "total_liabilities": 9356000000,
+      "operating_cash_flow": 2213000000,
+      "capital_expenditure": 477000000,
+      "free_cash_flow": 1736000000,
+      "r_and_d_expense": 508000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8080000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2114000000,
+      "total_assets": 14925000000,
+      "total_liabilities": 10522000000,
+      "operating_cash_flow": 1912000000,
+      "capital_expenditure": 586000000,
+      "free_cash_flow": 1326000000,
+      "r_and_d_expense": 539000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8544000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2344000000,
+      "total_assets": 14286000000,
+      "total_liabilities": 9295000000,
+      "operating_cash_flow": 2353000000,
+      "capital_expenditure": 732000000,
+      "free_cash_flow": 1621000000,
+      "r_and_d_expense": 614000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 9256000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2486000000,
+      "total_assets": 14237000000,
+      "total_liabilities": 9467000000,
+      "operating_cash_flow": 2953000000,
+      "capital_expenditure": 655000000,
+      "free_cash_flow": 2298000000,
+      "r_and_d_expense": 686000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9467000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2673000000,
+      "total_assets": 15467000000,
+      "total_liabilities": 12136000000,
+      "operating_cash_flow": 2904000000,
+      "capital_expenditure": 621000000,
+      "free_cash_flow": 2283000000,
+      "r_and_d_expense": 698000000
+    }
+  ]
+}

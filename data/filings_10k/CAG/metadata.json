@@ -1,0 +1,41 @@
+{
+  "ticker": "CAG",
+  "safe_ticker": "CAG",
+  "company": "Conagra Brands",
+  "cik": "0000023217",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-07-10",
+  "report_date": "2025-05-25",
+  "accession": "0001558370-25-009180",
+  "primary_document": "tmb-20250525x10k.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/23217/000155837025009180/tmb-20250525x10k.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/CAG/filing.html",
+  "text_path": "data/filings_10k/CAG/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/CAG/sections/item_1_business.txt",
+      "characters": 22479
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/CAG/sections/item_1a_risk_factors.txt",
+      "characters": 65564
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/CAG/sections/item_7_mda.txt",
+      "characters": 150365
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:24:04.752187+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

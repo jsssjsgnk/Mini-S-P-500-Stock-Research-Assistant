@@ -1,0 +1,94 @@
+{
+  "ticker": "CHD",
+  "company": "Church & Dwight",
+  "cik": "0000313927",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000313927.json",
+  "collected_at": "2026-05-20T10:02:29.514146+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000313927.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5190100000,
+      "gross_profit": 2263500000,
+      "operating_income": 1079100000,
+      "net_income": 827500000,
+      "total_assets": 7996500000,
+      "total_liabilities": 4763300000,
+      "operating_cash_flow": 993800000,
+      "capital_expenditure": 118800000,
+      "free_cash_flow": 875000000,
+      "r_and_d_expense": 105200000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5375600000,
+      "gross_profit": 2250000000,
+      "operating_income": 597800000,
+      "net_income": 413900000,
+      "total_assets": 8345600000,
+      "total_liabilities": 4855700000,
+      "operating_cash_flow": 885200000,
+      "capital_expenditure": 178800000,
+      "free_cash_flow": 706400000,
+      "r_and_d_expense": 110000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5867900000,
+      "gross_profit": 2588500000,
+      "operating_income": 1057400000,
+      "net_income": 755600000,
+      "total_assets": 8569200000,
+      "total_liabilities": 4713800000,
+      "operating_cash_flow": 1030600000,
+      "capital_expenditure": 223500000,
+      "free_cash_flow": 807100000,
+      "r_and_d_expense": 122400000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6107100000,
+      "gross_profit": 2790100000,
+      "operating_income": 807100000,
+      "net_income": 585300000,
+      "total_assets": 8883100000,
+      "total_liabilities": 4522300000,
+      "operating_cash_flow": 1156200000,
+      "capital_expenditure": 179800000,
+      "free_cash_flow": 976400000,
+      "r_and_d_expense": 139700000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6203200000,
+      "gross_profit": 2774800000,
+      "operating_income": 1077600000,
+      "net_income": 736800000,
+      "total_assets": 8912400000,
+      "total_liabilities": 4910200000,
+      "operating_cash_flow": 1215400000,
+      "capital_expenditure": 122400000,
+      "free_cash_flow": 1093000000,
+      "r_and_d_expense": 145600000
+    }
+  ]
+}

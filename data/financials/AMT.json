@@ -1,0 +1,94 @@
+{
+  "ticker": "AMT",
+  "company": "American Tower",
+  "cik": "0001053507",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001053507.json",
+  "collected_at": "2026-05-20T10:01:36.486969+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001053507.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 717200000,
+      "gross_profit": null,
+      "operating_income": 3132000000,
+      "net_income": 2567600000,
+      "total_assets": 69887900000,
+      "total_liabilities": 60818300000,
+      "operating_cash_flow": 4819900000,
+      "capital_expenditure": 1376700000,
+      "free_cash_flow": 3443200000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 855000000,
+      "gross_profit": null,
+      "operating_income": 2352300000,
+      "net_income": 1696700000,
+      "total_assets": 67194500000,
+      "total_liabilities": 54786000000,
+      "operating_cash_flow": 3696200000,
+      "capital_expenditure": 1873600000,
+      "free_cash_flow": 1822600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 756700000,
+      "gross_profit": null,
+      "operating_income": 3024900000,
+      "net_income": 1367100000,
+      "total_assets": 66027600000,
+      "total_liabilities": 55162200000,
+      "operating_cash_flow": 4722400000,
+      "capital_expenditure": 1798100000,
+      "free_cash_flow": 2924300000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 774600000,
+      "gross_profit": null,
+      "operating_income": 1080100000,
+      "net_income": 2280200000,
+      "total_assets": 61077400000,
+      "total_liabilities": 51428700000,
+      "operating_cash_flow": 5290500000,
+      "capital_expenditure": 1590000000,
+      "free_cash_flow": 3700500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 935900000,
+      "gross_profit": null,
+      "operating_income": 4845800000,
+      "net_income": 2628500000,
+      "total_assets": 63190400000,
+      "total_liabilities": 52835100000,
+      "operating_cash_flow": 5464000000,
+      "capital_expenditure": 1680400000,
+      "free_cash_flow": 3783600000,
+      "r_and_d_expense": null
+    }
+  ]
+}

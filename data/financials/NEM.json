@@ -1,0 +1,94 @@
+{
+  "ticker": "NEM",
+  "company": "Newmont",
+  "cik": "0001164727",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001164727.json",
+  "collected_at": "2026-05-20T10:05:16.131998+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001164727.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 12222000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1166000000,
+      "total_assets": 40564000000,
+      "total_liabilities": 18703000000,
+      "operating_cash_flow": 4279000000,
+      "capital_expenditure": 1653000000,
+      "free_cash_flow": 2626000000,
+      "r_and_d_expense": 154000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 11915000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -429000000,
+      "total_assets": 38482000000,
+      "total_liabilities": 18949000000,
+      "operating_cash_flow": 3220000000,
+      "capital_expenditure": 2131000000,
+      "free_cash_flow": 1089000000,
+      "r_and_d_expense": 229000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 11812000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -2494000000,
+      "total_assets": 55506000000,
+      "total_liabilities": 26301000000,
+      "operating_cash_flow": 2763000000,
+      "capital_expenditure": 2666000000,
+      "free_cash_flow": 97000000,
+      "r_and_d_expense": 200000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 18682000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3348000000,
+      "total_assets": 56349000000,
+      "total_liabilities": 26240000000,
+      "operating_cash_flow": 6363000000,
+      "capital_expenditure": 3402000000,
+      "free_cash_flow": 2961000000,
+      "r_and_d_expense": 197000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 22669000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 7085000000,
+      "total_assets": 57121000000,
+      "total_liabilities": 23079000000,
+      "operating_cash_flow": 10334000000,
+      "capital_expenditure": 3035000000,
+      "free_cash_flow": 7299000000,
+      "r_and_d_expense": 166000000
+    }
+  ]
+}

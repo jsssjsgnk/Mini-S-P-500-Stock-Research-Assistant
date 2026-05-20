@@ -1,0 +1,94 @@
+{
+  "ticker": "DLR",
+  "company": "Digital Realty",
+  "cik": "0001297996",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297996.json",
+  "collected_at": "2026-05-20T10:03:05.442883+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297996.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4427882000,
+      "gross_profit": null,
+      "operating_income": 694009000,
+      "net_income": 1709259000,
+      "total_assets": 36369560000,
+      "total_liabilities": 17845778000,
+      "operating_cash_flow": 1702228000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4691834000,
+      "gross_profit": null,
+      "operating_income": 589968000,
+      "net_income": 377684000,
+      "total_assets": 41484998000,
+      "total_liabilities": 21862854000,
+      "operating_cash_flow": 1659388000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5477061000,
+      "gross_profit": null,
+      "operating_income": 524461000,
+      "net_income": 948838000,
+      "total_assets": 44113258000,
+      "total_liabilities": 23116937000,
+      "operating_cash_flow": 1634780000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 5554968000,
+      "gross_profit": null,
+      "operating_income": 471864000,
+      "net_income": 602490000,
+      "total_assets": 45283616000,
+      "total_liabilities": 22107836000,
+      "operating_cash_flow": 2261477000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6112692000,
+      "gross_profit": null,
+      "operating_income": 658492000,
+      "net_income": 1308589000,
+      "total_assets": 49410468000,
+      "total_liabilities": 24564494000,
+      "operating_cash_flow": 2412136000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

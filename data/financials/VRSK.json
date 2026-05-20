@@ -1,0 +1,94 @@
+{
+  "ticker": "VRSK",
+  "company": "Verisk Analytics",
+  "cik": "0001442145",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001442145.json",
+  "collected_at": "2026-05-20T10:06:56.470869+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001442145.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2998600000,
+      "gross_profit": null,
+      "operating_income": 1000500000,
+      "net_income": 666200000,
+      "total_assets": 7808100000,
+      "total_liabilities": 4965600000,
+      "operating_cash_flow": 1155700000,
+      "capital_expenditure": 268400000,
+      "free_cash_flow": 887300000,
+      "r_and_d_expense": 49200000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 2497000000,
+      "gross_profit": null,
+      "operating_income": 1406500000,
+      "net_income": 953900000,
+      "total_assets": 6961100000,
+      "total_liabilities": 5193400000,
+      "operating_cash_flow": 1059000000,
+      "capital_expenditure": 274700000,
+      "free_cash_flow": 784300000,
+      "r_and_d_expense": 43100000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2681400000,
+      "gross_profit": null,
+      "operating_income": 1131700000,
+      "net_income": 614600000,
+      "total_assets": 4366100000,
+      "total_liabilities": 4043900000,
+      "operating_cash_flow": 1060700000,
+      "capital_expenditure": 230000000,
+      "free_cash_flow": 830700000,
+      "r_and_d_expense": 36800000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2881700000,
+      "gross_profit": null,
+      "operating_income": 1253900000,
+      "net_income": 958200000,
+      "total_assets": 4264700000,
+      "total_liabilities": 4159700000,
+      "operating_cash_flow": 1144000000,
+      "capital_expenditure": 223900000,
+      "free_cash_flow": 920100000,
+      "r_and_d_expense": 35300000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3072700000,
+      "gross_profit": null,
+      "operating_income": 1343900000,
+      "net_income": 908300000,
+      "total_assets": 6195500000,
+      "total_liabilities": 5885700000,
+      "operating_cash_flow": 1436000000,
+      "capital_expenditure": 244100000,
+      "free_cash_flow": 1191900000,
+      "r_and_d_expense": 40900000
+    }
+  ]
+}

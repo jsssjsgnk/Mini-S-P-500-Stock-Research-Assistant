@@ -1,0 +1,94 @@
+{
+  "ticker": "LLY",
+  "company": "Lilly (Eli)",
+  "cik": "0000059478",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+  "collected_at": "2026-05-20T10:04:43.267705+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 28318400000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5581700000,
+      "total_assets": 48806000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7260700000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 7025900000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 28541400000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6244800000,
+      "total_assets": 49489800000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7084400000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 7190800000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 34124100000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5240400000,
+      "total_assets": 64006300000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4240100000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 9313400000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 45042700000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 10590000000,
+      "total_assets": 78714900000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8817900000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 10990600000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 65179000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 20640000000,
+      "total_assets": 112476000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 16813000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 13337000000
+    }
+  ]
+}

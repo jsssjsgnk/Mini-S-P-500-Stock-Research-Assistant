@@ -1,0 +1,94 @@
+{
+  "ticker": "SPG",
+  "company": "Simon Property Group",
+  "cik": "0001063761",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001063761.json",
+  "collected_at": "2026-05-20T10:06:17.034243+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001063761.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1326138000,
+      "gross_profit": null,
+      "operating_income": 591533000,
+      "net_income": 573730000,
+      "total_assets": 33777379000,
+      "total_liabilities": 29376654000,
+      "operating_cash_flow": 3637402000,
+      "capital_expenditure": 527935000,
+      "free_cash_flow": 3109467000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1399898000,
+      "gross_profit": null,
+      "operating_income": 684205000,
+      "net_income": 772748000,
+      "total_assets": 33011274000,
+      "total_liabilities": 29187383000,
+      "operating_cash_flow": 3766604000,
+      "capital_expenditure": 650024000,
+      "free_cash_flow": 3116580000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1527438000,
+      "gross_profit": null,
+      "operating_income": 792139000,
+      "net_income": 859496000,
+      "total_assets": 34283495000,
+      "total_liabilities": 30595897000,
+      "operating_cash_flow": 3930793000,
+      "capital_expenditure": 793283000,
+      "free_cash_flow": 3137510000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1582232000,
+      "gross_profit": null,
+      "operating_income": 835746000,
+      "net_income": 771760000,
+      "total_assets": 32405691000,
+      "total_liabilities": 28806239000,
+      "operating_cash_flow": 3814655000,
+      "capital_expenditure": 755584000,
+      "free_cash_flow": 3059071000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1791462000,
+      "gross_profit": null,
+      "operating_income": 890669000,
+      "net_income": 3539882000,
+      "total_assets": 40606466000,
+      "total_liabilities": 33901073000,
+      "operating_cash_flow": 4136551000,
+      "capital_expenditure": 934346000,
+      "free_cash_flow": 3202205000,
+      "r_and_d_expense": null
+    }
+  ]
+}

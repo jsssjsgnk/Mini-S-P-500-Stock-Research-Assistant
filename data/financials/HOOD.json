@@ -1,0 +1,94 @@
+{
+  "ticker": "HOOD",
+  "company": "Robinhood Markets",
+  "cik": "0001783879",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001783879.json",
+  "collected_at": "2026-05-20T10:06:06.412953+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001783879.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1815143000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -3686432000,
+      "total_assets": 19769179000,
+      "total_liabilities": 12476087000,
+      "operating_cash_flow": -884773000,
+      "capital_expenditure": 63182000,
+      "free_cash_flow": -947955000,
+      "r_and_d_expense": 437600000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1358000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -1028000000,
+      "total_assets": 23337000000,
+      "total_liabilities": 16381000000,
+      "operating_cash_flow": -852000000,
+      "capital_expenditure": 28000000,
+      "free_cash_flow": -880000000,
+      "r_and_d_expense": 381000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1865000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -541000000,
+      "total_assets": 32332000000,
+      "total_liabilities": 25636000000,
+      "operating_cash_flow": 1181000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 349000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2951000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1411000000,
+      "total_assets": 26187000000,
+      "total_liabilities": 18215000000,
+      "operating_cash_flow": -157000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 323000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4473000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1883000000,
+      "total_assets": 38137000000,
+      "total_liabilities": 28986000000,
+      "operating_cash_flow": 1638000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 355000000
+    }
+  ]
+}

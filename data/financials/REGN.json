@@ -1,0 +1,94 @@
+{
+  "ticker": "REGN",
+  "company": "Regeneron Pharmaceuticals",
+  "cik": "0000872589",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000872589.json",
+  "collected_at": "2026-05-20T10:06:01.356038+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000872589.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16071700000,
+      "gross_profit": null,
+      "operating_income": 8946800000,
+      "net_income": 8075300000,
+      "total_assets": 25434800000,
+      "total_liabilities": 6666000000,
+      "operating_cash_flow": 7081300000,
+      "capital_expenditure": 551900000,
+      "free_cash_flow": 6529400000,
+      "r_and_d_expense": 2908100000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12172900000,
+      "gross_profit": null,
+      "operating_income": 4738900000,
+      "net_income": 4338400000,
+      "total_assets": 29214500000,
+      "total_liabilities": 6550500000,
+      "operating_cash_flow": 5014900000,
+      "capital_expenditure": 590100000,
+      "free_cash_flow": 4424800000,
+      "r_and_d_expense": 3592500000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 13117200000,
+      "gross_profit": null,
+      "operating_income": 4047100000,
+      "net_income": 3953600000,
+      "total_assets": 33080200000,
+      "total_liabilities": 7107100000,
+      "operating_cash_flow": 4594000000,
+      "capital_expenditure": 718600000,
+      "free_cash_flow": 3875400000,
+      "r_and_d_expense": 4439000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 14202000000,
+      "gross_profit": null,
+      "operating_income": 3990700000,
+      "net_income": 4412600000,
+      "total_assets": 37759400000,
+      "total_liabilities": 8405800000,
+      "operating_cash_flow": 4420500000,
+      "capital_expenditure": 755900000,
+      "free_cash_flow": 3664600000,
+      "r_and_d_expense": 5132000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 14342900000,
+      "gross_profit": null,
+      "operating_income": 3577900000,
+      "net_income": 4504900000,
+      "total_assets": 40558700000,
+      "total_liabilities": 9301800000,
+      "operating_cash_flow": 4978900000,
+      "capital_expenditure": 898400000,
+      "free_cash_flow": 4080500000,
+      "r_and_d_expense": 5850200000
+    }
+  ]
+}

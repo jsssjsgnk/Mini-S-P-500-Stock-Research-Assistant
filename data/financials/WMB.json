@@ -1,0 +1,94 @@
+{
+  "ticker": "WMB",
+  "company": "Williams Companies",
+  "cik": "0000107263",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000107263.json",
+  "collected_at": "2026-05-20T10:07:12.678174+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000107263.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 12784000000,
+      "gross_profit": null,
+      "operating_income": 2631000000,
+      "net_income": 1517000000,
+      "total_assets": 47612000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3945000000,
+      "capital_expenditure": 1239000000,
+      "free_cash_flow": 2706000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17773000000,
+      "gross_profit": null,
+      "operating_income": 3018000000,
+      "net_income": 2049000000,
+      "total_assets": 48433000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4889000000,
+      "capital_expenditure": 2253000000,
+      "free_cash_flow": 2636000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 11996000000,
+      "gross_profit": null,
+      "operating_income": 4311000000,
+      "net_income": 3179000000,
+      "total_assets": 52627000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5938000000,
+      "capital_expenditure": 2516000000,
+      "free_cash_flow": 3422000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 12632000000,
+      "gross_profit": null,
+      "operating_income": 3339000000,
+      "net_income": 2225000000,
+      "total_assets": 54532000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4974000000,
+      "capital_expenditure": 2573000000,
+      "free_cash_flow": 2401000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 14899000000,
+      "gross_profit": null,
+      "operating_income": 4196000000,
+      "net_income": 2618000000,
+      "total_assets": 58573000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5898000000,
+      "capital_expenditure": 4893000000,
+      "free_cash_flow": 1005000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

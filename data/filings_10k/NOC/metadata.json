@@ -1,0 +1,41 @@
+{
+  "ticker": "NOC",
+  "safe_ticker": "NOC",
+  "company": "Northrop Grumman",
+  "cik": "0001133421",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-01-27",
+  "report_date": "2025-12-31",
+  "accession": "0001133421-26-000003",
+  "primary_document": "noc-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/NOC/filing.html",
+  "text_path": "data/filings_10k/NOC/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/NOC/sections/item_1_business.txt",
+      "characters": 27739
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/NOC/sections/item_1a_risk_factors.txt",
+      "characters": 75791
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/NOC/sections/item_7_mda.txt",
+      "characters": 169518
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:28:26.169186+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

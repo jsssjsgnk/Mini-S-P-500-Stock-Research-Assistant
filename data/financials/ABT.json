@@ -1,0 +1,94 @@
+{
+  "ticker": "ABT",
+  "company": "Abbott Laboratories",
+  "cik": "0000001800",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000001800.json",
+  "collected_at": "2026-05-20T10:01:17.590734+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000001800.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 43075000000,
+      "gross_profit": null,
+      "operating_income": 8425000000,
+      "net_income": 7071000000,
+      "total_assets": 75196000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 10533000000,
+      "capital_expenditure": 1885000000,
+      "free_cash_flow": 8648000000,
+      "r_and_d_expense": 2742000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 43653000000,
+      "gross_profit": null,
+      "operating_income": 8362000000,
+      "net_income": 6933000000,
+      "total_assets": 74438000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9581000000,
+      "capital_expenditure": 1777000000,
+      "free_cash_flow": 7804000000,
+      "r_and_d_expense": 2888000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 40109000000,
+      "gross_profit": null,
+      "operating_income": 6478000000,
+      "net_income": 5723000000,
+      "total_assets": 73214000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7261000000,
+      "capital_expenditure": 2202000000,
+      "free_cash_flow": 5059000000,
+      "r_and_d_expense": 2741000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 41950000000,
+      "gross_profit": null,
+      "operating_income": 6825000000,
+      "net_income": 13402000000,
+      "total_assets": 81414000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8558000000,
+      "capital_expenditure": 2207000000,
+      "free_cash_flow": 6351000000,
+      "r_and_d_expense": 2844000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 44328000000,
+      "gross_profit": null,
+      "operating_income": 8053000000,
+      "net_income": 6524000000,
+      "total_assets": 86713000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9566000000,
+      "capital_expenditure": 2171000000,
+      "free_cash_flow": 7395000000,
+      "r_and_d_expense": 2942000000
+    }
+  ]
+}

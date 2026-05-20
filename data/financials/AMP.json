@@ -1,0 +1,94 @@
+{
+  "ticker": "AMP",
+  "company": "Ameriprise Financial",
+  "cik": "0000820027",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000820027.json",
+  "collected_at": "2026-05-20T10:01:37.862189+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000820027.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 13443000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2760000000,
+      "total_assets": 175979000000,
+      "total_liabilities": 170294000000,
+      "operating_cash_flow": 3325000000,
+      "capital_expenditure": 120000000,
+      "free_cash_flow": 3205000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 14347000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2559000000,
+      "total_assets": 158468000000,
+      "total_liabilities": 154855000000,
+      "operating_cash_flow": 4407000000,
+      "capital_expenditure": 182000000,
+      "free_cash_flow": 4225000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 16096000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 377000000,
+      "total_assets": 175191000000,
+      "total_liabilities": 170462000000,
+      "operating_cash_flow": 4685000000,
+      "capital_expenditure": 184000000,
+      "free_cash_flow": 4501000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 17926000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3401000000,
+      "total_assets": 181403000000,
+      "total_liabilities": 176175000000,
+      "operating_cash_flow": 6595000000,
+      "capital_expenditure": 176000000,
+      "free_cash_flow": 6419000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 18911000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3563000000,
+      "total_assets": 190904000000,
+      "total_liabilities": 184355000000,
+      "operating_cash_flow": 8323000000,
+      "capital_expenditure": 162000000,
+      "free_cash_flow": 8161000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

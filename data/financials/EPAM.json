@@ -1,0 +1,94 @@
+{
+  "ticker": "EPAM",
+  "company": "EPAM Systems",
+  "cik": "0001352010",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001352010.json",
+  "collected_at": "2026-05-20T10:03:22.934077+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001352010.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3758144000,
+      "gross_profit": null,
+      "operating_income": 542316000,
+      "net_income": 481652000,
+      "total_assets": 3523227000,
+      "total_liabilities": 1027390000,
+      "operating_cash_flow": 572327000,
+      "capital_expenditure": 111501000,
+      "free_cash_flow": 460826000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4824698000,
+      "gross_profit": null,
+      "operating_income": 572966000,
+      "net_income": 419416000,
+      "total_assets": 4009151000,
+      "total_liabilities": 1006141000,
+      "operating_cash_flow": 464104000,
+      "capital_expenditure": 81629000,
+      "free_cash_flow": 382475000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4690540000,
+      "gross_profit": null,
+      "operating_income": 501239000,
+      "net_income": 417083000,
+      "total_assets": 4352365000,
+      "total_liabilities": 880895000,
+      "operating_cash_flow": 562634000,
+      "capital_expenditure": 28415000,
+      "free_cash_flow": 534219000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4727940000,
+      "gross_profit": null,
+      "operating_income": 544584000,
+      "net_income": 454533000,
+      "total_assets": 4750473000,
+      "total_liabilities": 1119322000,
+      "operating_cash_flow": 559168000,
+      "capital_expenditure": 32146000,
+      "free_cash_flow": 527022000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5457056000,
+      "gross_profit": null,
+      "operating_income": 520003000,
+      "net_income": 377678000,
+      "total_assets": 4902136000,
+      "total_liabilities": 1224328000,
+      "operating_cash_flow": 654934000,
+      "capital_expenditure": 42243000,
+      "free_cash_flow": 612691000,
+      "r_and_d_expense": null
+    }
+  ]
+}

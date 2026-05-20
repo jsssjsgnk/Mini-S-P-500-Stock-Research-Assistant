@@ -1,0 +1,94 @@
+{
+  "ticker": "MPWR",
+  "company": "Monolithic Power Systems",
+  "cik": "0001280452",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001280452.json",
+  "collected_at": "2026-05-20T10:05:08.808762+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001280452.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1207798000,
+      "gross_profit": 685459000,
+      "operating_income": 262417000,
+      "net_income": 242023000,
+      "total_assets": 1585825000,
+      "total_liabilities": 341840000,
+      "operating_cash_flow": 320010000,
+      "capital_expenditure": 94445000,
+      "free_cash_flow": 225565000,
+      "r_and_d_expense": 190627000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1794148000,
+      "gross_profit": 1048552000,
+      "operating_income": 526785000,
+      "net_income": 437672000,
+      "total_assets": 2058885000,
+      "total_liabilities": 390283000,
+      "operating_cash_flow": 246674000,
+      "capital_expenditure": 58843000,
+      "free_cash_flow": 187831000,
+      "r_and_d_expense": 240171000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1821072000,
+      "gross_profit": 1021119000,
+      "operating_income": 481736000,
+      "net_income": 427374000,
+      "total_assets": 2434353000,
+      "total_liabilities": 384414000,
+      "operating_cash_flow": 638213000,
+      "capital_expenditure": 57578000,
+      "free_cash_flow": 580635000,
+      "r_and_d_expense": 263643000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2207100000,
+      "gross_profit": 1220870000,
+      "operating_income": 539358000,
+      "net_income": 1786700000,
+      "total_assets": 3617097000,
+      "total_liabilities": 471330000,
+      "operating_cash_flow": 788410000,
+      "capital_expenditure": 146118000,
+      "free_cash_flow": 642292000,
+      "r_and_d_expense": 324748000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2790459000,
+      "gross_profit": 1539741000,
+      "operating_income": 728636000,
+      "net_income": 621483000,
+      "total_assets": 4194199000,
+      "total_liabilities": 662702000,
+      "operating_cash_flow": 838202000,
+      "capital_expenditure": 172013000,
+      "free_cash_flow": 666189000,
+      "r_and_d_expense": 382263000
+    }
+  ]
+}

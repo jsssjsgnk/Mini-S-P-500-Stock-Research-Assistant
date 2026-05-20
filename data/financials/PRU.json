@@ -1,0 +1,94 @@
+{
+  "ticker": "PRU",
+  "company": "Prudential Financial",
+  "cik": "0001137774",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001137774.json",
+  "collected_at": "2026-05-20T10:05:50.187432+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001137774.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 70934000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 7724000000,
+      "total_assets": 937582000000,
+      "total_liabilities": 874974000000,
+      "operating_cash_flow": 9812000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 60050000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -1438000000,
+      "total_assets": 689917000000,
+      "total_liabilities": 672709000000,
+      "operating_cash_flow": 5158000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 15084000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1317000000,
+      "total_assets": 721123000000,
+      "total_liabilities": 691336000000,
+      "operating_cash_flow": 6510000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 70405000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2727000000,
+      "total_assets": 735587000000,
+      "total_liabilities": 705461000000,
+      "operating_cash_flow": 8502000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 60774000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3576000000,
+      "total_assets": 773740000000,
+      "total_liabilities": 738159000000,
+      "operating_cash_flow": 6271000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

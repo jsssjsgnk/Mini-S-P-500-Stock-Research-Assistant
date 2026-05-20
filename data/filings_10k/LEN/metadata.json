@@ -1,0 +1,41 @@
+{
+  "ticker": "LEN",
+  "safe_ticker": "LEN",
+  "company": "Lennar",
+  "cik": "0000920760",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-01-28",
+  "report_date": "2025-11-30",
+  "accession": "0001628280-26-003870",
+  "primary_document": "len-20251130.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026003870/len-20251130.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/LEN/filing.html",
+  "text_path": "data/filings_10k/LEN/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/LEN/sections/item_1_business.txt",
+      "characters": 52990
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/LEN/sections/item_1a_risk_factors.txt",
+      "characters": 62323
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/LEN/sections/item_7_mda.txt",
+      "characters": 202481
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:27:21.250560+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "LMT",
+  "company": "Lockheed Martin",
+  "cik": "0000936468",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936468.json",
+  "collected_at": "2026-05-20T10:04:45.688460+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936468.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 67044000000,
+      "gross_profit": 9061000000,
+      "operating_income": 9123000000,
+      "net_income": 6315000000,
+      "total_assets": 50873000000,
+      "total_liabilities": 39914000000,
+      "operating_cash_flow": 9221000000,
+      "capital_expenditure": 1522000000,
+      "free_cash_flow": 7699000000,
+      "r_and_d_expense": 1500000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 65984000000,
+      "gross_profit": 8287000000,
+      "operating_income": 8348000000,
+      "net_income": 5732000000,
+      "total_assets": 52880000000,
+      "total_liabilities": 43614000000,
+      "operating_cash_flow": 7802000000,
+      "capital_expenditure": 1670000000,
+      "free_cash_flow": 6132000000,
+      "r_and_d_expense": 1700000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 67571000000,
+      "gross_profit": 8479000000,
+      "operating_income": 8507000000,
+      "net_income": 6920000000,
+      "total_assets": 52456000000,
+      "total_liabilities": 45621000000,
+      "operating_cash_flow": 7920000000,
+      "capital_expenditure": 1691000000,
+      "free_cash_flow": 6229000000,
+      "r_and_d_expense": 1500000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 71043000000,
+      "gross_profit": 6930000000,
+      "operating_income": 7013000000,
+      "net_income": 5336000000,
+      "total_assets": 55617000000,
+      "total_liabilities": 49284000000,
+      "operating_cash_flow": 6972000000,
+      "capital_expenditure": 1685000000,
+      "free_cash_flow": 5287000000,
+      "r_and_d_expense": 1600000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 75048000000,
+      "gross_profit": 7619000000,
+      "operating_income": 7731000000,
+      "net_income": 5017000000,
+      "total_assets": 59840000000,
+      "total_liabilities": 53119000000,
+      "operating_cash_flow": 8557000000,
+      "capital_expenditure": 1649000000,
+      "free_cash_flow": 6908000000,
+      "r_and_d_expense": 2000000000
+    }
+  ]
+}

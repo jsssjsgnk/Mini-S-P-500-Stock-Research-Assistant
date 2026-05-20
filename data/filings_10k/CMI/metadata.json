@@ -1,0 +1,41 @@
+{
+  "ticker": "CMI",
+  "safe_ticker": "CMI",
+  "company": "Cummins",
+  "cik": "0000026172",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-10",
+  "report_date": "2025-12-31",
+  "accession": "0000026172-26-000009",
+  "primary_document": "cmi-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/CMI/filing.html",
+  "text_path": "data/filings_10k/CMI/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/CMI/sections/item_1_business.txt",
+      "characters": 52622
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/CMI/sections/item_1a_risk_factors.txt",
+      "characters": 56211
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/CMI/sections/item_7_mda.txt",
+      "characters": 72072
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:24:21.778111+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

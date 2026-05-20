@@ -1,0 +1,94 @@
+{
+  "ticker": "VTRS",
+  "company": "Viatris",
+  "cik": "0001792044",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792044.json",
+  "collected_at": "2026-05-20T10:06:58.700784+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792044.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 17813600000,
+      "gross_profit": 5575500000,
+      "operating_income": -34000000,
+      "net_income": -1269100000,
+      "total_assets": 54842800000,
+      "total_liabilities": 34350100000,
+      "operating_cash_flow": 3016900000,
+      "capital_expenditure": 457200000,
+      "free_cash_flow": 2559700000,
+      "r_and_d_expense": 751100000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 16218100000,
+      "gross_profit": 6497000000,
+      "operating_income": 1614900000,
+      "net_income": 2078600000,
+      "total_assets": 50022200000,
+      "total_liabilities": 28949900000,
+      "operating_cash_flow": 2952600000,
+      "capital_expenditure": 406000000,
+      "free_cash_flow": 2546600000,
+      "r_and_d_expense": 662200000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 15388400000,
+      "gross_profit": 6438600000,
+      "operating_income": 766200000,
+      "net_income": 54700000,
+      "total_assets": 47685500000,
+      "total_liabilities": 27218100000,
+      "operating_cash_flow": 2799600000,
+      "capital_expenditure": 377000000,
+      "free_cash_flow": 2422600000,
+      "r_and_d_expense": 805200000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 14692800000,
+      "gross_profit": 5623600000,
+      "operating_income": 10100000,
+      "net_income": -634200000,
+      "total_assets": 41500900000,
+      "total_liabilities": 22865400000,
+      "operating_cash_flow": 2302900000,
+      "capital_expenditure": 326000000,
+      "free_cash_flow": 1976900000,
+      "r_and_d_expense": 808700000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 14250400000,
+      "gross_profit": 5013500000,
+      "operating_income": -2663100000,
+      "net_income": -3514900000,
+      "total_assets": 37193100000,
+      "total_liabilities": 22481800000,
+      "operating_cash_flow": 2315900000,
+      "capital_expenditure": 378800000,
+      "free_cash_flow": 1937100000,
+      "r_and_d_expense": 965900000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "PANW",
+  "company": "Palo Alto Networks",
+  "cik": "0001327567",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327567.json",
+  "collected_at": "2026-05-20T10:05:35.082338+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327567.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4256100000,
+      "gross_profit": 2981200000,
+      "operating_income": -304100000,
+      "net_income": -498900000,
+      "total_assets": 10241600000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1503000000,
+      "capital_expenditure": 116000000,
+      "free_cash_flow": 1387000000,
+      "r_and_d_expense": 1140400000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5501500000,
+      "gross_profit": 3782800000,
+      "operating_income": -188800000,
+      "net_income": -267000000,
+      "total_assets": 12253600000,
+      "total_liabilities": 12043600000,
+      "operating_cash_flow": 1984700000,
+      "capital_expenditure": 192800000,
+      "free_cash_flow": 1791900000,
+      "r_and_d_expense": 1417700000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6892700000,
+      "gross_profit": 4983000000,
+      "operating_income": 387300000,
+      "net_income": 439700000,
+      "total_assets": 14501100000,
+      "total_liabilities": 12752700000,
+      "operating_cash_flow": 2777500000,
+      "capital_expenditure": 146300000,
+      "free_cash_flow": 2631200000,
+      "r_and_d_expense": 1604000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8027500000,
+      "gross_profit": 5968300000,
+      "operating_income": 683900000,
+      "net_income": 2577600000,
+      "total_assets": 19990900000,
+      "total_liabilities": 14821200000,
+      "operating_cash_flow": 3257600000,
+      "capital_expenditure": 156800000,
+      "free_cash_flow": 3100800000,
+      "r_and_d_expense": 1809400000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9221500000,
+      "gross_profit": 6769900000,
+      "operating_income": 1242900000,
+      "net_income": 1133900000,
+      "total_assets": 23576200000,
+      "total_liabilities": 15751800000,
+      "operating_cash_flow": 3716000000,
+      "capital_expenditure": 246200000,
+      "free_cash_flow": 3469800000,
+      "r_and_d_expense": 1984100000
+    }
+  ]
+}

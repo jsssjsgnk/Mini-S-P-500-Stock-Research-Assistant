@@ -1,0 +1,94 @@
+{
+  "ticker": "WM",
+  "company": "Waste Management",
+  "cik": "0000823768",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000823768.json",
+  "collected_at": "2026-05-20T10:07:06.090049+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000823768.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 17931000000,
+      "gross_profit": null,
+      "operating_income": 2965000000,
+      "net_income": 1816000000,
+      "total_assets": 29097000000,
+      "total_liabilities": 21971000000,
+      "operating_cash_flow": 4338000000,
+      "capital_expenditure": 2039000000,
+      "free_cash_flow": 2299000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 19698000000,
+      "gross_profit": null,
+      "operating_income": 3365000000,
+      "net_income": 2238000000,
+      "total_assets": 31367000000,
+      "total_liabilities": 24503000000,
+      "operating_cash_flow": 4536000000,
+      "capital_expenditure": 2809000000,
+      "free_cash_flow": 1727000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 20426000000,
+      "gross_profit": null,
+      "operating_income": 3575000000,
+      "net_income": 2304000000,
+      "total_assets": 32823000000,
+      "total_liabilities": 25927000000,
+      "operating_cash_flow": 4719000000,
+      "capital_expenditure": 2895000000,
+      "free_cash_flow": 1824000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 22063000000,
+      "gross_profit": null,
+      "operating_income": 4063000000,
+      "net_income": 2746000000,
+      "total_assets": 44567000000,
+      "total_liabilities": 36313000000,
+      "operating_cash_flow": 5390000000,
+      "capital_expenditure": 3231000000,
+      "free_cash_flow": 2159000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 25204000000,
+      "gross_profit": null,
+      "operating_income": 4308000000,
+      "net_income": 2708000000,
+      "total_assets": 45835000000,
+      "total_liabilities": 35844000000,
+      "operating_cash_flow": 6043000000,
+      "capital_expenditure": 3227000000,
+      "free_cash_flow": 2816000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

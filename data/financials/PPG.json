@@ -1,0 +1,94 @@
+{
+  "ticker": "PPG",
+  "company": "PPG Industries",
+  "cik": "0000079879",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000079879.json",
+  "collected_at": "2026-05-20T10:05:45.495540+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000079879.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16802000000,
+      "gross_profit": null,
+      "operating_income": 2171000000,
+      "net_income": 1439000000,
+      "total_assets": 21351000000,
+      "total_liabilities": 14940000000,
+      "operating_cash_flow": 1562000000,
+      "capital_expenditure": 371000000,
+      "free_cash_flow": 1191000000,
+      "r_and_d_expense": 463000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17652000000,
+      "gross_profit": null,
+      "operating_income": 2042000000,
+      "net_income": 1026000000,
+      "total_assets": 20744000000,
+      "total_liabilities": 14035000000,
+      "operating_cash_flow": 963000000,
+      "capital_expenditure": 518000000,
+      "free_cash_flow": 445000000,
+      "r_and_d_expense": 470000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 18246000000,
+      "gross_profit": null,
+      "operating_income": 2675000000,
+      "net_income": 1270000000,
+      "total_assets": 21647000000,
+      "total_liabilities": 13624000000,
+      "operating_cash_flow": 2411000000,
+      "capital_expenditure": 549000000,
+      "free_cash_flow": 1862000000,
+      "r_and_d_expense": 456000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15845000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1116000000,
+      "total_assets": 19433000000,
+      "total_liabilities": 12471000000,
+      "operating_cash_flow": 1420000000,
+      "capital_expenditure": 721000000,
+      "free_cash_flow": 699000000,
+      "r_and_d_expense": 447000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 15875000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1576000000,
+      "total_assets": 22098000000,
+      "total_liabilities": 14001000000,
+      "operating_cash_flow": 1941000000,
+      "capital_expenditure": 778000000,
+      "free_cash_flow": 1163000000,
+      "r_and_d_expense": 446000000
+    }
+  ]
+}

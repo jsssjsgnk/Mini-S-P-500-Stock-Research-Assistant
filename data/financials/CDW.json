@@ -1,0 +1,94 @@
+{
+  "ticker": "CDW",
+  "company": "CDW Corporation",
+  "cik": "0001402057",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001402057.json",
+  "collected_at": "2026-05-20T10:02:21.837131+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001402057.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 20820800000,
+      "gross_profit": 3568500000,
+      "operating_income": 1419000000,
+      "net_income": 988600000,
+      "total_assets": 13199400000,
+      "total_liabilities": null,
+      "operating_cash_flow": 784600000,
+      "capital_expenditure": 100000000,
+      "free_cash_flow": 684600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 23748700000,
+      "gross_profit": 4686600000,
+      "operating_income": 1735200000,
+      "net_income": 1114500000,
+      "total_assets": 13131500000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1335900000,
+      "capital_expenditure": 127800000,
+      "free_cash_flow": 1208100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 21376000000,
+      "gross_profit": 4652400000,
+      "operating_income": 1680900000,
+      "net_income": 1104300000,
+      "total_assets": 13284600000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1598700000,
+      "capital_expenditure": 148200000,
+      "free_cash_flow": 1450500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 20998700000,
+      "gross_profit": 4602400000,
+      "operating_income": 1651300000,
+      "net_income": 1077800000,
+      "total_assets": 14678400000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1277300000,
+      "capital_expenditure": 122600000,
+      "free_cash_flow": 1154700000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 22424100000,
+      "gross_profit": 4873400000,
+      "operating_income": 1655600000,
+      "net_income": 1066600000,
+      "total_assets": 16028200000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1205200000,
+      "capital_expenditure": 117100000,
+      "free_cash_flow": 1088100000,
+      "r_and_d_expense": null
+    }
+  ]
+}

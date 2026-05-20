@@ -1,0 +1,94 @@
+{
+  "ticker": "TTWO",
+  "company": "Take-Two Interactive",
+  "cik": "0000946581",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000946581.json",
+  "collected_at": "2026-05-20T10:06:29.478975+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000946581.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3372772000,
+      "gross_profit": 1837687000,
+      "operating_income": 629384000,
+      "net_income": 588886000,
+      "total_assets": 6028218000,
+      "total_liabilities": 2696326000,
+      "operating_cash_flow": 912318000,
+      "capital_expenditure": 68923000,
+      "free_cash_flow": 843395000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3504800000,
+      "gross_profit": 1969399000,
+      "operating_income": 473595000,
+      "net_income": 418022000,
+      "total_assets": 6546219000,
+      "total_liabilities": 2736560000,
+      "operating_cash_flow": 257984000,
+      "capital_expenditure": 158642000,
+      "free_cash_flow": 99342000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5349900000,
+      "gross_profit": 2285300000,
+      "operating_income": -1165200000,
+      "net_income": -1124700000,
+      "total_assets": 15862100000,
+      "total_liabilities": 6819600000,
+      "operating_cash_flow": 1100000,
+      "capital_expenditure": 204200000,
+      "free_cash_flow": -203100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 5349600000,
+      "gross_profit": 2241800000,
+      "operating_income": -3590600000,
+      "net_income": -3744200000,
+      "total_assets": 12216900000,
+      "total_liabilities": 6549000000,
+      "operating_cash_flow": -16100000,
+      "capital_expenditure": 141700000,
+      "free_cash_flow": -157800000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5633600000,
+      "gross_profit": 3062200000,
+      "operating_income": -4391100000,
+      "net_income": -4478900000,
+      "total_assets": 9180700000,
+      "total_liabilities": 7043000000,
+      "operating_cash_flow": -45200000,
+      "capital_expenditure": 169400000,
+      "free_cash_flow": -214600000,
+      "r_and_d_expense": null
+    }
+  ]
+}

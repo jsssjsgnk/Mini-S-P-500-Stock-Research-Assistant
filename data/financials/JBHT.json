@@ -1,0 +1,94 @@
+{
+  "ticker": "JBHT",
+  "company": "J.B. Hunt",
+  "cik": "0000728535",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000728535.json",
+  "collected_at": "2026-05-20T10:04:24.350023+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000728535.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1045530000,
+      "net_income": 760806000,
+      "total_assets": 6794348000,
+      "total_liabilities": 3676532000,
+      "operating_cash_flow": 1223898000,
+      "capital_expenditure": 947563000,
+      "free_cash_flow": 276335000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 1331553000,
+      "net_income": 969351000,
+      "total_assets": 7786582000,
+      "total_liabilities": 4119814000,
+      "operating_cash_flow": 1776882000,
+      "capital_expenditure": 1540796000,
+      "free_cash_flow": 236086000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 993196000,
+      "net_income": 728287000,
+      "total_assets": 8538260000,
+      "total_liabilities": 4434502000,
+      "operating_cash_flow": 1744618000,
+      "capital_expenditure": 1862431000,
+      "free_cash_flow": -117813000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 831225000,
+      "net_income": 570886000,
+      "total_assets": 8312270000,
+      "total_liabilities": 4297765000,
+      "operating_cash_flow": 1483156000,
+      "capital_expenditure": 865373000,
+      "free_cash_flow": 617783000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 865069000,
+      "net_income": 598282000,
+      "total_assets": 7927155000,
+      "total_liabilities": 4362070000,
+      "operating_cash_flow": 1678272000,
+      "capital_expenditure": 730687000,
+      "free_cash_flow": 947585000,
+      "r_and_d_expense": null
+    }
+  ]
+}

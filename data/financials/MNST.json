@@ -1,0 +1,94 @@
+{
+  "ticker": "MNST",
+  "company": "Monster Beverage",
+  "cik": "0000865752",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000865752.json",
+  "collected_at": "2026-05-20T10:05:09.560950+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000865752.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5541352000,
+      "gross_profit": 3108513000,
+      "operating_income": 1797467000,
+      "net_income": 1377475000,
+      "total_assets": 7804784000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1155741000,
+      "capital_expenditure": 43868000,
+      "free_cash_flow": 1111873000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6311050000,
+      "gross_profit": 3174567000,
+      "operating_income": 1584721000,
+      "net_income": 1191624000,
+      "total_assets": 8293105000,
+      "total_liabilities": null,
+      "operating_cash_flow": 887699000,
+      "capital_expenditure": 188726000,
+      "free_cash_flow": 698973000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7140027000,
+      "gross_profit": 3794206000,
+      "operating_income": 1953355000,
+      "net_income": 1630988000,
+      "total_assets": 9686522000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1717753000,
+      "capital_expenditure": 221428000,
+      "free_cash_flow": 1496325000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7492709000,
+      "gross_profit": 4048878000,
+      "operating_income": 1930294000,
+      "net_income": 1509048000,
+      "total_assets": 7719089000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1928533000,
+      "capital_expenditure": 264074000,
+      "free_cash_flow": 1664459000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8294343000,
+      "gross_profit": 4632195000,
+      "operating_income": 2419354000,
+      "net_income": 1905432000,
+      "total_assets": 9988945000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2098177000,
+      "capital_expenditure": 132275000,
+      "free_cash_flow": 1965902000,
+      "r_and_d_expense": null
+    }
+  ]
+}

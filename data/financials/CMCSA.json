@@ -1,0 +1,94 @@
+{
+  "ticker": "CMCSA",
+  "company": "Comcast",
+  "cik": "0001166691",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001166691.json",
+  "collected_at": "2026-05-20T10:02:42.344155+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001166691.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 116385000000,
+      "gross_profit": null,
+      "operating_income": 20817000000,
+      "net_income": 14159000000,
+      "total_assets": 275905000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 29146000000,
+      "capital_expenditure": 9174000000,
+      "free_cash_flow": 19972000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 121427000000,
+      "gross_profit": null,
+      "operating_income": 14041000000,
+      "net_income": 5370000000,
+      "total_assets": 257275000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 26413000000,
+      "capital_expenditure": 10626000000,
+      "free_cash_flow": 15787000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 121572000000,
+      "gross_profit": null,
+      "operating_income": 23314000000,
+      "net_income": 15388000000,
+      "total_assets": 264811000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 28501000000,
+      "capital_expenditure": 12242000000,
+      "free_cash_flow": 16259000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 123731000000,
+      "gross_profit": null,
+      "operating_income": 23297000000,
+      "net_income": 16192000000,
+      "total_assets": 266211000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 27673000000,
+      "capital_expenditure": 12181000000,
+      "free_cash_flow": 15492000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 123707000000,
+      "gross_profit": null,
+      "operating_income": 20672000000,
+      "net_income": 19998000000,
+      "total_assets": 272631000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 33643000000,
+      "capital_expenditure": 11750000000,
+      "free_cash_flow": 21893000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

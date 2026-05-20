@@ -1,0 +1,94 @@
+{
+  "ticker": "LOW",
+  "company": "Lowe's",
+  "cik": "0000060667",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json",
+  "collected_at": "2026-05-20T10:04:47.381287+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 96250000000,
+      "gross_profit": 32056000000,
+      "operating_income": 12093000000,
+      "net_income": 8442000000,
+      "total_assets": 44640000000,
+      "total_liabilities": 49456000000,
+      "operating_cash_flow": 10113000000,
+      "capital_expenditure": 1853000000,
+      "free_cash_flow": 8260000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 97059000000,
+      "gross_profit": 32257000000,
+      "operating_income": 10159000000,
+      "net_income": 6437000000,
+      "total_assets": 43708000000,
+      "total_liabilities": 57962000000,
+      "operating_cash_flow": 8589000000,
+      "capital_expenditure": 1829000000,
+      "free_cash_flow": 6760000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 86377000000,
+      "gross_profit": 28844000000,
+      "operating_income": 11557000000,
+      "net_income": 7726000000,
+      "total_assets": 41795000000,
+      "total_liabilities": 56845000000,
+      "operating_cash_flow": 8140000000,
+      "capital_expenditure": 1964000000,
+      "free_cash_flow": 6176000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 83674000000,
+      "gross_profit": 27877000000,
+      "operating_income": 10466000000,
+      "net_income": 6957000000,
+      "total_assets": 43102000000,
+      "total_liabilities": 57333000000,
+      "operating_cash_flow": 9625000000,
+      "capital_expenditure": 1927000000,
+      "free_cash_flow": 7698000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 86286000000,
+      "gross_profit": 28885000000,
+      "operating_income": 10153000000,
+      "net_income": 6654000000,
+      "total_assets": 54144000000,
+      "total_liabilities": 64061000000,
+      "operating_cash_flow": 9864000000,
+      "capital_expenditure": 2213000000,
+      "free_cash_flow": 7651000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

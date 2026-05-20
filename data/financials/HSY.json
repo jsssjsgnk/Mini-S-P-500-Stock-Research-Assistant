@@ -1,0 +1,94 @@
+{
+  "ticker": "HSY",
+  "company": "Hershey Company (The)",
+  "cik": "0000047111",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000047111.json",
+  "collected_at": "2026-05-20T10:04:02.603083+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000047111.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 8971337000,
+      "gross_profit": 4048598000,
+      "operating_income": 2043722000,
+      "net_income": 1477512000,
+      "total_assets": 10412231000,
+      "total_liabilities": 7655002000,
+      "operating_cash_flow": 2082884000,
+      "capital_expenditure": 495877000,
+      "free_cash_flow": 1587007000,
+      "r_and_d_expense": 40107000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 10419294000,
+      "gross_profit": 4498785000,
+      "operating_income": 2260787000,
+      "net_income": 1644817000,
+      "total_assets": 10948820000,
+      "total_liabilities": 7649276000,
+      "operating_cash_flow": 2327837000,
+      "capital_expenditure": 519481000,
+      "free_cash_flow": 1808356000,
+      "r_and_d_expense": 46943000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 11164992000,
+      "gross_profit": 4997816000,
+      "operating_income": 2560867000,
+      "net_income": 1861787000,
+      "total_assets": 11902941000,
+      "total_liabilities": 7803855000,
+      "operating_cash_flow": 2323190000,
+      "capital_expenditure": 771109000,
+      "free_cash_flow": 1552081000,
+      "r_and_d_expense": 50030000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11202263000,
+      "gross_profit": 5300888000,
+      "operating_income": 2898232000,
+      "net_income": 2221239000,
+      "total_assets": 12946861000,
+      "total_liabilities": 8232207000,
+      "operating_cash_flow": 2531596000,
+      "capital_expenditure": 605942000,
+      "free_cash_flow": 1925654000,
+      "r_and_d_expense": 55798000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 11692576000,
+      "gross_profit": 3922691000,
+      "operating_income": 1441528000,
+      "net_income": 883259000,
+      "total_assets": 13741297000,
+      "total_liabilities": 9104547000,
+      "operating_cash_flow": 2277367000,
+      "capital_expenditure": 454622000,
+      "free_cash_flow": 1822745000,
+      "r_and_d_expense": 61655000
+    }
+  ]
+}

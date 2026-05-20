@@ -1,0 +1,66 @@
+{
+  "ticker": "GEHC",
+  "company": "GE HealthCare",
+  "cik": "0001932393",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001932393.json",
+  "collected_at": "2026-05-20T10:03:49.793409+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001932393.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2023,
+      "revenue": 19552000000,
+      "gross_profit": 7922000000,
+      "operating_income": 2435000000,
+      "net_income": 1568000000,
+      "total_assets": 32454000000,
+      "total_liabilities": 25144000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 387000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1205000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 19672000000,
+      "gross_profit": 8205000000,
+      "operating_income": 2625000000,
+      "net_income": 1993000000,
+      "total_assets": 33089000000,
+      "total_liabilities": 24437000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 401000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1311000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 20625000000,
+      "gross_profit": 8248000000,
+      "operating_income": 2763000000,
+      "net_income": 2084000000,
+      "total_assets": 36906000000,
+      "total_liabilities": 26307000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 482000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1260000000
+    }
+  ]
+}

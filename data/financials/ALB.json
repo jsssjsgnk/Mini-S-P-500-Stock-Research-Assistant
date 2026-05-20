@@ -1,0 +1,94 @@
+{
+  "ticker": "ALB",
+  "company": "Albemarle Corporation",
+  "cik": "0000915913",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000915913.json",
+  "collected_at": "2026-05-20T10:01:25.905337+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000915913.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2020,
+      "revenue": 3128909000,
+      "gross_profit": 994853000,
+      "operating_income": 505812000,
+      "net_income": 375764000,
+      "total_assets": 10450946000,
+      "total_liabilities": null,
+      "operating_cash_flow": 798914000,
+      "capital_expenditure": 850477000,
+      "free_cash_flow": -51563000,
+      "r_and_d_expense": 59214000
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue": 7320104000,
+      "gross_profit": 3074587000,
+      "operating_income": 2470061000,
+      "net_income": 2689816000,
+      "total_assets": 15456522000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1907849000,
+      "capital_expenditure": 1261646000,
+      "free_cash_flow": 646203000,
+      "r_and_d_expense": 71981000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9617203000,
+      "gross_profit": 1185909000,
+      "operating_income": 251881000,
+      "net_income": 1573476000,
+      "total_assets": 18270652000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1325321000,
+      "capital_expenditure": 2149281000,
+      "free_cash_flow": -823960000,
+      "r_and_d_expense": 85725000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 5377526000,
+      "gross_profit": 62539000,
+      "operating_income": -1776545000,
+      "net_income": -1179449000,
+      "total_assets": 16609649000,
+      "total_liabilities": null,
+      "operating_cash_flow": 702068000,
+      "capital_expenditure": 1685790000,
+      "free_cash_flow": -983722000,
+      "r_and_d_expense": 86720000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5142733000,
+      "gross_profit": 668719000,
+      "operating_income": -367084000,
+      "net_income": -510628000,
+      "total_assets": 16374211000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1282267000,
+      "capital_expenditure": 589801000,
+      "free_cash_flow": 692466000,
+      "r_and_d_expense": 51398000
+    }
+  ]
+}

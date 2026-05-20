@@ -1,0 +1,94 @@
+{
+  "ticker": "DE",
+  "company": "Deere & Company",
+  "cik": "0000315189",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
+  "collected_at": "2026-05-20T10:03:01.397665+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 44024000000,
+      "gross_profit": null,
+      "operating_income": 8012000000,
+      "net_income": 5963000000,
+      "total_assets": 84114000000,
+      "total_liabilities": 65680000000,
+      "operating_cash_flow": 7726000000,
+      "capital_expenditure": 848000000,
+      "free_cash_flow": 6878000000,
+      "r_and_d_expense": 1587000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 52577000000,
+      "gross_profit": null,
+      "operating_income": 9508000000,
+      "net_income": 7131000000,
+      "total_assets": 90030000000,
+      "total_liabilities": 69673000000,
+      "operating_cash_flow": 4699000000,
+      "capital_expenditure": 1134000000,
+      "free_cash_flow": 3565000000,
+      "r_and_d_expense": 1912000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 61251000000,
+      "gross_profit": null,
+      "operating_income": 12958000000,
+      "net_income": 10166000000,
+      "total_assets": 104087000000,
+      "total_liabilities": 82201000000,
+      "operating_cash_flow": 8589000000,
+      "capital_expenditure": 1498000000,
+      "free_cash_flow": 7091000000,
+      "r_and_d_expense": 2177000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 51716000000,
+      "gross_profit": null,
+      "operating_income": 9039000000,
+      "net_income": 7100000000,
+      "total_assets": 107320000000,
+      "total_liabilities": 84395000000,
+      "operating_cash_flow": 9231000000,
+      "capital_expenditure": 1640000000,
+      "free_cash_flow": 7591000000,
+      "r_and_d_expense": 2290000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 45684000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5027000000,
+      "total_assets": 105996000000,
+      "total_liabilities": 79989000000,
+      "operating_cash_flow": 7459000000,
+      "capital_expenditure": 1360000000,
+      "free_cash_flow": 6099000000,
+      "r_and_d_expense": 2311000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "MKC",
+  "company": "McCormick & Company",
+  "cik": "0000063754",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063754.json",
+  "collected_at": "2026-05-20T10:04:56.262961+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063754.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6317900000,
+      "gross_profit": 2494600000,
+      "operating_income": 1015100000,
+      "net_income": 755300000,
+      "total_assets": 12905800000,
+      "total_liabilities": 8480300000,
+      "operating_cash_flow": 828300000,
+      "capital_expenditure": 278000000,
+      "free_cash_flow": 550300000,
+      "r_and_d_expense": 87300000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6350500000,
+      "gross_profit": 2274500000,
+      "operating_income": 863600000,
+      "net_income": 682000000,
+      "total_assets": 13124900000,
+      "total_liabilities": 8425700000,
+      "operating_cash_flow": 651500000,
+      "capital_expenditure": 262000000,
+      "free_cash_flow": 389500000,
+      "r_and_d_expense": 87500000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6662200000,
+      "gross_profit": 2502500000,
+      "operating_income": 963000000,
+      "net_income": 680600000,
+      "total_assets": 12862300000,
+      "total_liabilities": 7778800000,
+      "operating_cash_flow": 1237300000,
+      "capital_expenditure": 263900000,
+      "free_cash_flow": 973400000,
+      "r_and_d_expense": 94900000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6723700000,
+      "gross_profit": 2591000000,
+      "operating_income": 1060300000,
+      "net_income": 788500000,
+      "total_assets": 13070300000,
+      "total_liabilities": 7753500000,
+      "operating_cash_flow": 921900000,
+      "capital_expenditure": 274900000,
+      "free_cash_flow": 647000000,
+      "r_and_d_expense": 102900000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6840300000,
+      "gross_profit": 2592200000,
+      "operating_income": 1070800000,
+      "net_income": 789400000,
+      "total_assets": 13200400000,
+      "total_liabilities": 7432300000,
+      "operating_cash_flow": 962200000,
+      "capital_expenditure": 221800000,
+      "free_cash_flow": 740400000,
+      "r_and_d_expense": 106100000
+    }
+  ]
+}

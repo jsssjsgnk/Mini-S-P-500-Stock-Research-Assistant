@@ -1,0 +1,94 @@
+{
+  "ticker": "HRL",
+  "company": "Hormel Foods",
+  "cik": "0000048465",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048465.json",
+  "collected_at": "2026-05-20T10:04:05.674887+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048465.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": 1927906000,
+      "operating_income": 1122599000,
+      "net_income": 908839000,
+      "total_assets": 12696329000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1001934000,
+      "capital_expenditure": 232416000,
+      "free_cash_flow": 769518000,
+      "r_and_d_expense": 33600000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": 2164686000,
+      "operating_income": 1312607000,
+      "net_income": 999987000,
+      "total_assets": 13306919000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1134977000,
+      "capital_expenditure": 278918000,
+      "free_cash_flow": 856059000,
+      "r_and_d_expense": 34700000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": 1999841000,
+      "operating_income": 1072046000,
+      "net_income": 793572000,
+      "total_assets": 13448772000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1047847000,
+      "capital_expenditure": 270211000,
+      "free_cash_flow": 777636000,
+      "r_and_d_expense": 33700000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": 2022138000,
+      "operating_income": 1067932000,
+      "net_income": 805038000,
+      "total_assets": 13434729000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1266738000,
+      "capital_expenditure": 256441000,
+      "free_cash_flow": 1010297000,
+      "r_and_d_expense": 36100000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": 1891816000,
+      "operating_income": 718603000,
+      "net_income": 478197000,
+      "total_assets": 13393119000,
+      "total_liabilities": null,
+      "operating_cash_flow": 845251000,
+      "capital_expenditure": 310902000,
+      "free_cash_flow": 534349000,
+      "r_and_d_expense": 35200000
+    }
+  ]
+}

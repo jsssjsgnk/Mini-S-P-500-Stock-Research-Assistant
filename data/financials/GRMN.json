@@ -1,0 +1,94 @@
+{
+  "ticker": "GRMN",
+  "company": "Garmin",
+  "cik": "0001121788",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001121788.json",
+  "collected_at": "2026-05-20T10:03:47.438005+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001121788.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4982795000,
+      "gross_profit": 2890459000,
+      "operating_income": 1218620000,
+      "net_income": 1082200000,
+      "total_assets": 7854427000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1012427000,
+      "capital_expenditure": 307645000,
+      "free_cash_flow": 704782000,
+      "r_and_d_expense": 840024000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4860286000,
+      "gross_profit": 2806775000,
+      "operating_income": 1027845000,
+      "net_income": 973585000,
+      "total_assets": 7731170000,
+      "total_liabilities": null,
+      "operating_cash_flow": 788259000,
+      "capital_expenditure": 244286000,
+      "free_cash_flow": 543973000,
+      "r_and_d_expense": 834927000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5228252000,
+      "gross_profit": 3004955000,
+      "operating_income": 1092160000,
+      "net_income": 1289636000,
+      "total_assets": 8603569000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1376265000,
+      "capital_expenditure": 193524000,
+      "free_cash_flow": 1182741000,
+      "r_and_d_expense": 904696000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6296903000,
+      "gross_profit": 3696555000,
+      "operating_income": 1593994000,
+      "net_income": 1411436000,
+      "total_assets": 9630527000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1432471000,
+      "capital_expenditure": 193571000,
+      "free_cash_flow": 1238900000,
+      "r_and_d_expense": 993601000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 7245519000,
+      "gross_profit": 4256303000,
+      "operating_income": 1876076000,
+      "net_income": 1663887000,
+      "total_assets": 10993669000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1633359000,
+      "capital_expenditure": 270446000,
+      "free_cash_flow": 1362913000,
+      "r_and_d_expense": 1126231000
+    }
+  ]
+}

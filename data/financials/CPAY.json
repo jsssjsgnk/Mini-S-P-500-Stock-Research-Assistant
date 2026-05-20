@@ -1,0 +1,94 @@
+{
+  "ticker": "CPAY",
+  "company": "Corpay",
+  "cik": "0001175454",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001175454.json",
+  "collected_at": "2026-05-20T10:02:50.585483+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001175454.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 802255000,
+      "gross_profit": null,
+      "operating_income": 340292000,
+      "net_income": 225004000,
+      "total_assets": 13404653000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1197063000,
+      "capital_expenditure": 111530000,
+      "free_cash_flow": 1085533000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3427129000,
+      "gross_profit": null,
+      "operating_income": 1446641000,
+      "net_income": 954327000,
+      "total_assets": 14089260000,
+      "total_liabilities": null,
+      "operating_cash_flow": 754797000,
+      "capital_expenditure": 151428000,
+      "free_cash_flow": 603369000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3757719000,
+      "gross_profit": null,
+      "operating_income": 1656873000,
+      "net_income": 981890000,
+      "total_assets": 15476252000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2101132000,
+      "capital_expenditure": 153822000,
+      "free_cash_flow": 1947310000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3974589000,
+      "gross_profit": null,
+      "operating_income": 1787157000,
+      "net_income": 1003746000,
+      "total_assets": 17957031000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1940565000,
+      "capital_expenditure": 175176000,
+      "free_cash_flow": 1765389000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4528403000,
+      "gross_profit": null,
+      "operating_income": 1994108000,
+      "net_income": 1069826000,
+      "total_assets": 26408135000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1499901000,
+      "capital_expenditure": 200756000,
+      "free_cash_flow": 1299145000,
+      "r_and_d_expense": null
+    }
+  ]
+}

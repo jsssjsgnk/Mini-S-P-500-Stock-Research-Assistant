@@ -1,0 +1,94 @@
+{
+  "ticker": "ATO",
+  "company": "Atmos Energy",
+  "cik": "0000731802",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731802.json",
+  "collected_at": "2026-05-20T10:01:50.213993+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731802.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3407490000,
+      "gross_profit": null,
+      "operating_income": 904998000,
+      "net_income": 665563000,
+      "total_assets": 19608662000,
+      "total_liabilities": null,
+      "operating_cash_flow": -1084251000,
+      "capital_expenditure": 1969540000,
+      "free_cash_flow": -3053791000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4201662000,
+      "gross_profit": null,
+      "operating_income": 920982000,
+      "net_income": 774398000,
+      "total_assets": 22192989000,
+      "total_liabilities": null,
+      "operating_cash_flow": 977584000,
+      "capital_expenditure": 2444420000,
+      "free_cash_flow": -1466836000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4275357000,
+      "gross_profit": null,
+      "operating_income": 1067147000,
+      "net_income": 885862000,
+      "total_assets": 22516968000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3459743000,
+      "capital_expenditure": 2805973000,
+      "free_cash_flow": 653770000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4165187000,
+      "gross_profit": null,
+      "operating_income": 1355362000,
+      "net_income": 1042895000,
+      "total_assets": 25194465000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1733746000,
+      "capital_expenditure": 2937124000,
+      "free_cash_flow": -1203378000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4702755000,
+      "gross_profit": null,
+      "operating_income": 1559971000,
+      "net_income": 1198754000,
+      "total_assets": 28249522000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2049456000,
+      "capital_expenditure": 3561399000,
+      "free_cash_flow": -1511943000,
+      "r_and_d_expense": null
+    }
+  ]
+}

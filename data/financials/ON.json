@@ -1,0 +1,94 @@
+{
+  "ticker": "ON",
+  "company": "ON Semiconductor",
+  "cik": "0001097864",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001097864.json",
+  "collected_at": "2026-05-20T10:05:30.554724+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001097864.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6739800000,
+      "gross_profit": 2714300000,
+      "operating_income": 1287600000,
+      "net_income": 1009600000,
+      "total_assets": 9626000000,
+      "total_liabilities": 5021600000,
+      "operating_cash_flow": 1782000000,
+      "capital_expenditure": 444600000,
+      "free_cash_flow": 1337400000,
+      "r_and_d_expense": 655000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8326200000,
+      "gross_profit": 4077200000,
+      "operating_income": 2360000000,
+      "net_income": 1902200000,
+      "total_assets": 11978500000,
+      "total_liabilities": 5771500000,
+      "operating_cash_flow": 2633100000,
+      "capital_expenditure": 1005000000,
+      "free_cash_flow": 1628100000,
+      "r_and_d_expense": 600200000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8253000000,
+      "gross_profit": 3883500000,
+      "operating_income": 2538700000,
+      "net_income": 2183700000,
+      "total_assets": 13215200000,
+      "total_liabilities": 5414600000,
+      "operating_cash_flow": 1977500000,
+      "capital_expenditure": 1575600000,
+      "free_cash_flow": 401900000,
+      "r_and_d_expense": 577300000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7082300000,
+      "gross_profit": 3216100000,
+      "operating_income": 1767700000,
+      "net_income": 1572800000,
+      "total_assets": 14089800000,
+      "total_liabilities": 5275300000,
+      "operating_cash_flow": 1906400000,
+      "capital_expenditure": 694000000,
+      "free_cash_flow": 1212400000,
+      "r_and_d_expense": 612700000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5995400000,
+      "gross_profit": 1983900000,
+      "operating_income": 84200000,
+      "net_income": 121000000,
+      "total_assets": 12524100000,
+      "total_liabilities": 4832200000,
+      "operating_cash_flow": 1759800000,
+      "capital_expenditure": 341200000,
+      "free_cash_flow": 1418600000,
+      "r_and_d_expense": 583600000
+    }
+  ]
+}

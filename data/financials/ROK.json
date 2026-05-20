@@ -1,0 +1,94 @@
+{
+  "ticker": "ROK",
+  "company": "Rockwell Automation",
+  "cik": "0001024478",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json",
+  "collected_at": "2026-05-20T10:06:07.131998+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6997400000,
+      "gross_profit": 2897700000,
+      "operating_income": null,
+      "net_income": 1358100000,
+      "total_assets": 10701600000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1261000000,
+      "capital_expenditure": 120300000,
+      "free_cash_flow": 1140700000,
+      "r_and_d_expense": 422500000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 7760400000,
+      "gross_profit": 3102000000,
+      "operating_income": null,
+      "net_income": 932200000,
+      "total_assets": 10758700000,
+      "total_liabilities": null,
+      "operating_cash_flow": 823100000,
+      "capital_expenditure": 141100000,
+      "free_cash_flow": 682000000,
+      "r_and_d_expense": 440900000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9058000000,
+      "gross_profit": 3717000000,
+      "operating_income": null,
+      "net_income": 1387400000,
+      "total_assets": 11304000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1374600000,
+      "capital_expenditure": 160500000,
+      "free_cash_flow": 1214100000,
+      "r_and_d_expense": 529500000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 8264200000,
+      "gross_profit": 3193400000,
+      "operating_income": null,
+      "net_income": 952500000,
+      "total_assets": 11232100000,
+      "total_liabilities": null,
+      "operating_cash_flow": 863800000,
+      "capital_expenditure": 224700000,
+      "free_cash_flow": 639100000,
+      "r_and_d_expense": 477300000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8342000000,
+      "gross_profit": 4016000000,
+      "operating_income": 1703000000,
+      "net_income": 869000000,
+      "total_assets": 11219000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1544000000,
+      "capital_expenditure": 186000000,
+      "free_cash_flow": 1358000000,
+      "r_and_d_expense": 679000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "DOW",
+  "company": "Dow Inc.",
+  "cik": "0001751788",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751788.json",
+  "collected_at": "2026-05-20T10:03:10.714213+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751788.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 54968000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6405000000,
+      "total_assets": 62990000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7009000000,
+      "capital_expenditure": 1501000000,
+      "free_cash_flow": 5508000000,
+      "r_and_d_expense": 857000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4640000000,
+      "total_assets": 60603000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 7475000000,
+      "capital_expenditure": 1823000000,
+      "free_cash_flow": 5652000000,
+      "r_and_d_expense": 851000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 44622000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 660000000,
+      "total_assets": 57967000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5196000000,
+      "capital_expenditure": 2356000000,
+      "free_cash_flow": 2840000000,
+      "r_and_d_expense": 829000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 42964000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1201000000,
+      "total_assets": 57312000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2914000000,
+      "capital_expenditure": 2940000000,
+      "free_cash_flow": -26000000,
+      "r_and_d_expense": 810000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 39968000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -2444000000,
+      "total_assets": 58538000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1032000000,
+      "capital_expenditure": 2479000000,
+      "free_cash_flow": -1447000000,
+      "r_and_d_expense": 752000000
+    }
+  ]
+}

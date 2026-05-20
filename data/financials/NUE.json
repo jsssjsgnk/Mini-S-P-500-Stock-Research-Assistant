@@ -1,0 +1,94 @@
+{
+  "ticker": "NUE",
+  "company": "Nucor",
+  "cik": "0000073309",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000073309.json",
+  "collected_at": "2026-05-20T10:05:24.365583+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000073309.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 10364412000,
+      "gross_profit": 3523201000,
+      "operating_income": null,
+      "net_income": 2250418000,
+      "total_assets": 25823072000,
+      "total_liabilities": 11219278000,
+      "operating_cash_flow": 6230776000,
+      "capital_expenditure": 1621989000,
+      "free_cash_flow": 4608787000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8723956000,
+      "gross_profit": 2097487000,
+      "operating_income": null,
+      "net_income": 1255733000,
+      "total_assets": 32479210000,
+      "total_liabilities": 12909304000,
+      "operating_cash_flow": 10072054000,
+      "capital_expenditure": 1947897000,
+      "free_cash_flow": 8124157000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7704531000,
+      "gross_profit": 1393718000,
+      "operating_income": null,
+      "net_income": 785399000,
+      "total_assets": 35340499000,
+      "total_liabilities": 13216745000,
+      "operating_cash_flow": 7111931000,
+      "capital_expenditure": 2214157000,
+      "free_cash_flow": 4897774000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7076000000,
+      "gross_profit": 627000000,
+      "operating_income": null,
+      "net_income": 287000000,
+      "total_assets": 33940000000,
+      "total_liabilities": 12523000000,
+      "operating_cash_flow": 3979000000,
+      "capital_expenditure": 3173000000,
+      "free_cash_flow": 806000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 32494000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1744000000,
+      "total_assets": 35104000000,
+      "total_liabilities": 12980000000,
+      "operating_cash_flow": 3234000000,
+      "capital_expenditure": 3422000000,
+      "free_cash_flow": -188000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

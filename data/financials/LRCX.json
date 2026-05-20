@@ -1,0 +1,94 @@
+{
+  "ticker": "LRCX",
+  "company": "Lam Research",
+  "cik": "0000707549",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000707549.json",
+  "collected_at": "2026-05-20T10:04:39.418955+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000707549.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 14626150000,
+      "gross_profit": 6805306000,
+      "operating_income": 4482023000,
+      "net_income": 3908458000,
+      "total_assets": 15892152000,
+      "total_liabilities": 9864964000,
+      "operating_cash_flow": 3588163000,
+      "capital_expenditure": 349096000,
+      "free_cash_flow": 3239067000,
+      "r_and_d_expense": 1493408000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 17227039000,
+      "gross_profit": 7871807000,
+      "operating_income": 5381822000,
+      "net_income": 4605286000,
+      "total_assets": 17195632000,
+      "total_liabilities": 10917266000,
+      "operating_cash_flow": 3099674000,
+      "capital_expenditure": 546034000,
+      "free_cash_flow": 2553640000,
+      "r_and_d_expense": 1604248000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 17428516000,
+      "gross_profit": 7776925000,
+      "operating_income": 5174860000,
+      "net_income": 4510931000,
+      "total_assets": 18781643000,
+      "total_liabilities": 10571471000,
+      "operating_cash_flow": 5178938000,
+      "capital_expenditure": 501568000,
+      "free_cash_flow": 4677370000,
+      "r_and_d_expense": 1727162000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 14905386000,
+      "gross_profit": 7052791000,
+      "operating_income": 4263913000,
+      "net_income": 3827772000,
+      "total_assets": 18744728000,
+      "total_liabilities": 10205274000,
+      "operating_cash_flow": 4652269000,
+      "capital_expenditure": 396670000,
+      "free_cash_flow": 4255599000,
+      "r_and_d_expense": 1902444000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 18435591000,
+      "gross_profit": 8979059000,
+      "operating_income": 5900968000,
+      "net_income": 5358217000,
+      "total_assets": 21345260000,
+      "total_liabilities": 11483641000,
+      "operating_cash_flow": 6173264000,
+      "capital_expenditure": 759186000,
+      "free_cash_flow": 5414078000,
+      "r_and_d_expense": 2096387000
+    }
+  ]
+}

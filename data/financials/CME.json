@@ -1,0 +1,94 @@
+{
+  "ticker": "CME",
+  "company": "CME Group",
+  "cik": "0001156375",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156375.json",
+  "collected_at": "2026-05-20T10:02:36.790864+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156375.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4689700000,
+      "gross_profit": null,
+      "operating_income": 2645200000,
+      "net_income": 2636400000,
+      "total_assets": 196780300000,
+      "total_liabilities": 169381000000,
+      "operating_cash_flow": 2402400000,
+      "capital_expenditure": 127200000,
+      "free_cash_flow": 2275200000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5019400000,
+      "gross_profit": null,
+      "operating_income": 3015900000,
+      "net_income": 2691000000,
+      "total_assets": 174175700000,
+      "total_liabilities": 147297000000,
+      "operating_cash_flow": 3056000000,
+      "capital_expenditure": 89700000,
+      "free_cash_flow": 2966300000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5578900000,
+      "gross_profit": null,
+      "operating_income": 3435700000,
+      "net_income": 3226200000,
+      "total_assets": 129706100000,
+      "total_liabilities": 102968200000,
+      "operating_cash_flow": 3453800000,
+      "capital_expenditure": 76400000,
+      "free_cash_flow": 3377400000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6130100000,
+      "gross_profit": null,
+      "operating_income": 3931500000,
+      "net_income": 3525800000,
+      "total_assets": 137447000000,
+      "total_liabilities": 110960100000,
+      "operating_cash_flow": 3690500000,
+      "capital_expenditure": 94000000,
+      "free_cash_flow": 3596500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6520600000,
+      "gross_profit": null,
+      "operating_income": 4229500000,
+      "net_income": 4072200000,
+      "total_assets": 198424200000,
+      "total_liabilities": 169696000000,
+      "operating_cash_flow": 4277100000,
+      "capital_expenditure": 83500000,
+      "free_cash_flow": 4193600000,
+      "r_and_d_expense": null
+    }
+  ]
+}

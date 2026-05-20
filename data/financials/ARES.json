@@ -1,0 +1,94 @@
+{
+  "ticker": "ARES",
+  "company": "Ares Management",
+  "cik": "0001176948",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001176948.json",
+  "collected_at": "2026-05-20T10:01:46.452246+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001176948.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4212091000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 408837000,
+      "total_assets": 21605164000,
+      "total_liabilities": 16694730000,
+      "operating_cash_flow": -2596045000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3055443000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 167541000,
+      "total_assets": 22002839000,
+      "total_liabilities": 17097810000,
+      "operating_cash_flow": -734112000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3631884000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 474326000,
+      "total_assets": 24730500000,
+      "total_liabilities": 19709151000,
+      "operating_cash_flow": -233261000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3884781000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 463742000,
+      "total_assets": 24884308000,
+      "total_liabilities": 17485922000,
+      "operating_cash_flow": 2791154000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5601482000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 527362000,
+      "total_assets": 28633369000,
+      "total_liabilities": 19931981000,
+      "operating_cash_flow": 3266959000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

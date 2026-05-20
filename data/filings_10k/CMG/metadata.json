@@ -1,0 +1,41 @@
+{
+  "ticker": "CMG",
+  "safe_ticker": "CMG",
+  "company": "Chipotle Mexican Grill",
+  "cik": "0001058090",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-04",
+  "report_date": "2025-12-31",
+  "accession": "0001058090-26-000009",
+  "primary_document": "cmg-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/CMG/filing.html",
+  "text_path": "data/filings_10k/CMG/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/CMG/sections/item_1_business.txt",
+      "characters": 20355
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/CMG/sections/item_1a_risk_factors.txt",
+      "characters": 54610
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/CMG/sections/item_7_mda.txt",
+      "characters": 112695
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:23:42.413865+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "TJX",
+  "company": "TJX Companies",
+  "cik": "0000109198",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000109198.json",
+  "collected_at": "2026-05-20T10:06:37.458459+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000109198.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3282815000,
+      "total_assets": 28461458000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3057485000,
+      "capital_expenditure": 1044794000,
+      "free_cash_flow": 2012691000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3498000000,
+      "total_assets": 28349000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4084000000,
+      "capital_expenditure": 1457000000,
+      "free_cash_flow": 2627000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4474000000,
+      "total_assets": 29747000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6057000000,
+      "capital_expenditure": 1722000000,
+      "free_cash_flow": 4335000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4864000000,
+      "total_assets": 31749000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6116000000,
+      "capital_expenditure": 1918000000,
+      "free_cash_flow": 4198000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5494000000,
+      "total_assets": 35767000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6874000000,
+      "capital_expenditure": 1957000000,
+      "free_cash_flow": 4917000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

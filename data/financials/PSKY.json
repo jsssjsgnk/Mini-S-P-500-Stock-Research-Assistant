@@ -1,0 +1,38 @@
+{
+  "ticker": "PSKY",
+  "company": "Paramount Skydance Corporation",
+  "cik": "0002041610",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+  "collected_at": "2026-05-20T10:05:35.525676+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2025,
+      "revenue": 12269000000,
+      "gross_profit": null,
+      "operating_income": -95000000,
+      "net_income": -586000000,
+      "total_assets": 43342000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 485000000,
+      "capital_expenditure": 162000000,
+      "free_cash_flow": 323000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

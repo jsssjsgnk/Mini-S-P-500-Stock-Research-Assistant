@@ -1,0 +1,94 @@
+{
+  "ticker": "ADM",
+  "company": "Archer Daniels Midland",
+  "cik": "0000007084",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000007084.json",
+  "collected_at": "2026-05-20T10:01:45.989849+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000007084.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 85249000000,
+      "gross_profit": 5987000000,
+      "operating_income": null,
+      "net_income": 2709000000,
+      "total_assets": 56136000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6595000000,
+      "capital_expenditure": 1169000000,
+      "free_cash_flow": 5426000000,
+      "r_and_d_expense": 171000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 101556000000,
+      "gross_profit": 7570000000,
+      "operating_income": null,
+      "net_income": 4340000000,
+      "total_assets": 59774000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3478000000,
+      "capital_expenditure": 1319000000,
+      "free_cash_flow": 2159000000,
+      "r_and_d_expense": 216000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 22978000000,
+      "gross_profit": 1740000000,
+      "operating_income": null,
+      "net_income": 565000000,
+      "total_assets": 54631000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4460000000,
+      "capital_expenditure": 1494000000,
+      "free_cash_flow": 2966000000,
+      "r_and_d_expense": 256000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 24373000000,
+      "gross_profit": 5778000000,
+      "operating_income": null,
+      "net_income": 1800000000,
+      "total_assets": 53271000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2790000000,
+      "capital_expenditure": 1563000000,
+      "free_cash_flow": 1227000000,
+      "r_and_d_expense": 269000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 24956000000,
+      "gross_profit": 5033000000,
+      "operating_income": null,
+      "net_income": 1078000000,
+      "total_assets": 52389000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5452000000,
+      "capital_expenditure": 1248000000,
+      "free_cash_flow": 4204000000,
+      "r_and_d_expense": 246000000
+    }
+  ]
+}

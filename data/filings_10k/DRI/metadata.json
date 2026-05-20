@@ -1,0 +1,41 @@
+{
+  "ticker": "DRI",
+  "safe_ticker": "DRI",
+  "company": "Darden Restaurants",
+  "cik": "0000940944",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-07-18",
+  "report_date": "2025-05-25",
+  "accession": "0000940944-25-000038",
+  "primary_document": "dri-20250525.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/940944/000094094425000038/dri-20250525.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/DRI/filing.html",
+  "text_path": "data/filings_10k/DRI/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/DRI/sections/item_1_business.txt",
+      "characters": 61046
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/DRI/sections/item_1a_risk_factors.txt",
+      "characters": 66100
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/DRI/sections/item_7_mda.txt",
+      "characters": 23545
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:24:24.908202+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

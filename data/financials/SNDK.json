@@ -1,0 +1,38 @@
+{
+  "ticker": "SNDK",
+  "company": "Sandisk",
+  "cik": "0002023554",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002023554.json",
+  "collected_at": "2026-05-20T10:06:12.008325+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002023554.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2025,
+      "revenue": 7355000000,
+      "gross_profit": 2212000000,
+      "operating_income": -1377000000,
+      "net_income": -1641000000,
+      "total_assets": 12985000000,
+      "total_liabilities": 3769000000,
+      "operating_cash_flow": 84000000,
+      "capital_expenditure": 204000000,
+      "free_cash_flow": -120000000,
+      "r_and_d_expense": 1132000000
+    }
+  ]
+}

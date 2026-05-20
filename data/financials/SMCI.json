@@ -1,0 +1,94 @@
+{
+  "ticker": "SMCI",
+  "company": "Supermicro",
+  "cik": "0001375365",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001375365.json",
+  "collected_at": "2026-05-20T10:06:25.844129+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001375365.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3557422000,
+      "gross_profit": 534538000,
+      "operating_income": 123947000,
+      "net_income": 111865000,
+      "total_assets": 2241964000,
+      "total_liabilities": 1145566000,
+      "operating_cash_flow": 122955000,
+      "capital_expenditure": 58016000,
+      "free_cash_flow": 64939000,
+      "r_and_d_expense": 224369000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5196099000,
+      "gross_profit": 800001000,
+      "operating_income": 335167000,
+      "net_income": 285163000,
+      "total_assets": 3205077000,
+      "total_liabilities": 1779330000,
+      "operating_cash_flow": -440801000,
+      "capital_expenditure": 45182000,
+      "free_cash_flow": -485983000,
+      "r_and_d_expense": 272273000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7123482000,
+      "gross_profit": 1283012000,
+      "operating_income": 761142000,
+      "net_income": 639998000,
+      "total_assets": 3674729000,
+      "total_liabilities": 1702559000,
+      "operating_cash_flow": 663580000,
+      "capital_expenditure": 36793000,
+      "free_cash_flow": 626787000,
+      "r_and_d_expense": 307260000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 14989251000,
+      "gross_profit": 2061410000,
+      "operating_income": 1210774000,
+      "net_income": 1152666000,
+      "total_assets": 9826092000,
+      "total_liabilities": 4408722000,
+      "operating_cash_flow": -2485972000,
+      "capital_expenditure": 124279000,
+      "free_cash_flow": -2610251000,
+      "r_and_d_expense": 463548000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 21972042000,
+      "gross_profit": 2429922000,
+      "operating_income": 1252994000,
+      "net_income": 1048854000,
+      "total_assets": 14018429000,
+      "total_liabilities": 7716558000,
+      "operating_cash_flow": 1659524000,
+      "capital_expenditure": 127214000,
+      "free_cash_flow": 1532310000,
+      "r_and_d_expense": 636550000
+    }
+  ]
+}

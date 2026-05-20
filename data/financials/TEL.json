@@ -1,0 +1,94 @@
+{
+  "ticker": "TEL",
+  "company": "TE Connectivity",
+  "cik": "0001385157",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001385157.json",
+  "collected_at": "2026-05-20T10:06:32.056536+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001385157.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 14923000000,
+      "gross_profit": 4887000000,
+      "operating_income": 2434000000,
+      "net_income": 2261000000,
+      "total_assets": 21462000000,
+      "total_liabilities": 10714000000,
+      "operating_cash_flow": 2676000000,
+      "capital_expenditure": 690000000,
+      "free_cash_flow": 1986000000,
+      "r_and_d_expense": 612000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 16281000000,
+      "gross_profit": 5244000000,
+      "operating_income": 2756000000,
+      "net_income": 2428000000,
+      "total_assets": 20782000000,
+      "total_liabilities": 9885000000,
+      "operating_cash_flow": 2468000000,
+      "capital_expenditure": 768000000,
+      "free_cash_flow": 1700000000,
+      "r_and_d_expense": 610000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 16034000000,
+      "gross_profit": 5055000000,
+      "operating_income": 2304000000,
+      "net_income": 1910000000,
+      "total_assets": 21712000000,
+      "total_liabilities": 10057000000,
+      "operating_cash_flow": 3132000000,
+      "capital_expenditure": 732000000,
+      "free_cash_flow": 2400000000,
+      "r_and_d_expense": 593000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15845000000,
+      "gross_profit": 5456000000,
+      "operating_income": 2796000000,
+      "net_income": 3193000000,
+      "total_assets": 22854000000,
+      "total_liabilities": 10368000000,
+      "operating_cash_flow": 3477000000,
+      "capital_expenditure": 680000000,
+      "free_cash_flow": 2797000000,
+      "r_and_d_expense": 621000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 17262000000,
+      "gross_profit": 6079000000,
+      "operating_income": 3211000000,
+      "net_income": 1842000000,
+      "total_assets": 25081000000,
+      "total_liabilities": 12351000000,
+      "operating_cash_flow": 4139000000,
+      "capital_expenditure": 936000000,
+      "free_cash_flow": 3203000000,
+      "r_and_d_expense": 699000000
+    }
+  ]
+}

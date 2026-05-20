@@ -1,0 +1,94 @@
+{
+  "ticker": "FICO",
+  "company": "Fair Isaac",
+  "cik": "0000814547",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000814547.json",
+  "collected_at": "2026-05-20T10:03:36.928207+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000814547.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1316536000,
+      "gross_profit": null,
+      "operating_income": 505489000,
+      "net_income": 392084000,
+      "total_assets": 1567776000,
+      "total_liabilities": 1678718000,
+      "operating_cash_flow": 423817000,
+      "capital_expenditure": 7569000,
+      "free_cash_flow": 416248000,
+      "r_and_d_expense": 171231000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1377270000,
+      "gross_profit": null,
+      "operating_income": 542414000,
+      "net_income": 373541000,
+      "total_assets": 1442034000,
+      "total_liabilities": 2243981000,
+      "operating_cash_flow": 509450000,
+      "capital_expenditure": 6029000,
+      "free_cash_flow": 503421000,
+      "r_and_d_expense": 146758000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1513557000,
+      "gross_profit": null,
+      "operating_income": 642830000,
+      "net_income": 429375000,
+      "total_assets": 1575281000,
+      "total_liabilities": 2263271000,
+      "operating_cash_flow": 468915000,
+      "capital_expenditure": 4237000,
+      "free_cash_flow": 464678000,
+      "r_and_d_expense": 159950000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 1717526000,
+      "gross_profit": null,
+      "operating_income": 733629000,
+      "net_income": 512811000,
+      "total_assets": 1717884000,
+      "total_liabilities": 2680563000,
+      "operating_cash_flow": 632964000,
+      "capital_expenditure": 8884000,
+      "free_cash_flow": 624080000,
+      "r_and_d_expense": 171940000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1990869000,
+      "gross_profit": null,
+      "operating_income": 924850000,
+      "net_income": 651946000,
+      "total_assets": 1868133000,
+      "total_liabilities": 3613917000,
+      "operating_cash_flow": 778807000,
+      "capital_expenditure": 8922000,
+      "free_cash_flow": 769885000,
+      "r_and_d_expense": 188347000
+    }
+  ]
+}

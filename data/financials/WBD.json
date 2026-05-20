@@ -1,0 +1,94 @@
+{
+  "ticker": "WBD",
+  "company": "Warner Bros. Discovery",
+  "cik": "0001437107",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001437107.json",
+  "collected_at": "2026-05-20T10:07:05.348492+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001437107.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 12191000000,
+      "gross_profit": null,
+      "operating_income": 2012000000,
+      "net_income": 1006000000,
+      "total_assets": 34427000000,
+      "total_liabilities": 21031000000,
+      "operating_cash_flow": 2798000000,
+      "capital_expenditure": 373000000,
+      "free_cash_flow": 2425000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 33817000000,
+      "gross_profit": null,
+      "operating_income": -7370000000,
+      "net_income": -7371000000,
+      "total_assets": 134001000000,
+      "total_liabilities": 85334000000,
+      "operating_cash_flow": 4304000000,
+      "capital_expenditure": 987000000,
+      "free_cash_flow": 3317000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 41321000000,
+      "gross_profit": null,
+      "operating_income": -1548000000,
+      "net_income": -3126000000,
+      "total_assets": 122757000000,
+      "total_liabilities": 76285000000,
+      "operating_cash_flow": 7477000000,
+      "capital_expenditure": 1316000000,
+      "free_cash_flow": 6161000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 39321000000,
+      "gross_profit": null,
+      "operating_income": -10032000000,
+      "net_income": -11311000000,
+      "total_assets": 104560000000,
+      "total_liabilities": 69622000000,
+      "operating_cash_flow": 5375000000,
+      "capital_expenditure": 948000000,
+      "free_cash_flow": 4427000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 37296000000,
+      "gross_profit": null,
+      "operating_income": 738000000,
+      "net_income": 727000000,
+      "total_assets": 100085000000,
+      "total_liabilities": 62919000000,
+      "operating_cash_flow": 4319000000,
+      "capital_expenditure": 1231000000,
+      "free_cash_flow": 3088000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

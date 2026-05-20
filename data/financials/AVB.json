@@ -1,0 +1,94 @@
+{
+  "ticker": "AVB",
+  "company": "AvalonBay Communities",
+  "cik": "0000915912",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000915912.json",
+  "collected_at": "2026-05-20T10:01:53.886646+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000915912.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3084000,
+      "gross_profit": null,
+      "operating_income": 1514678000,
+      "net_income": 1004356000,
+      "total_assets": 19902016000,
+      "total_liabilities": 8965555000,
+      "operating_cash_flow": 1203170000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6333000,
+      "gross_profit": null,
+      "operating_income": 1765786000,
+      "net_income": 1136438000,
+      "total_assets": 20457764000,
+      "total_liabilities": 9201526000,
+      "operating_cash_flow": 1421932000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7722000,
+      "gross_profit": null,
+      "operating_income": 1886748000,
+      "net_income": 928438000,
+      "total_assets": 20678214000,
+      "total_liabilities": 8893423000,
+      "operating_cash_flow": 1560029000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7081000,
+      "gross_profit": null,
+      "operating_income": 1974431000,
+      "net_income": 1082175000,
+      "total_assets": 21000737000,
+      "total_liabilities": 9059645000,
+      "operating_cash_flow": 1607878000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 7042000,
+      "gross_profit": null,
+      "operating_income": 2020949000,
+      "net_income": 1081994000,
+      "total_assets": 22192137000,
+      "total_liabilities": 10357820000,
+      "operating_cash_flow": 1671105000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

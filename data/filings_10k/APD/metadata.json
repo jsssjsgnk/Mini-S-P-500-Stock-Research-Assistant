@@ -1,0 +1,41 @@
+{
+  "ticker": "APD",
+  "safe_ticker": "APD",
+  "company": "Air Products",
+  "cik": "0000002969",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-11-20",
+  "report_date": "2025-09-30",
+  "accession": "0000002969-25-000055",
+  "primary_document": "apd-20250930.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/2969/000000296925000055/apd-20250930.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/APD/filing.html",
+  "text_path": "data/filings_10k/APD/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/APD/sections/item_1_business.txt",
+      "characters": 26472
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/APD/sections/item_1a_risk_factors.txt",
+      "characters": 42728
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/APD/sections/item_7_mda.txt",
+      "characters": 177760
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:21:49.069500+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

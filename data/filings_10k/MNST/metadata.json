@@ -1,0 +1,41 @@
+{
+  "ticker": "MNST",
+  "safe_ticker": "MNST",
+  "company": "Monster Beverage",
+  "cik": "0000865752",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-27",
+  "report_date": "2025-12-31",
+  "accession": "0001104659-26-020831",
+  "primary_document": "mnst-20251231x10k.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/MNST/filing.html",
+  "text_path": "data/filings_10k/MNST/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/MNST/sections/item_1_business.txt",
+      "characters": 67978
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/MNST/sections/item_1a_risk_factors.txt",
+      "characters": 90845
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/MNST/sections/item_7_mda.txt",
+      "characters": 153271
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:28:01.366722+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

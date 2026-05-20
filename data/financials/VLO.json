@@ -1,0 +1,94 @@
+{
+  "ticker": "VLO",
+  "company": "Valero Energy",
+  "cik": "0001035002",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035002.json",
+  "collected_at": "2026-05-20T10:06:53.239436+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035002.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 2130000000,
+      "net_income": 930000000,
+      "total_assets": 57888000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5859000000,
+      "capital_expenditure": 2458000000,
+      "free_cash_flow": 3401000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 15690000000,
+      "net_income": 11528000000,
+      "total_assets": 60982000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 12574000000,
+      "capital_expenditure": 2737000000,
+      "free_cash_flow": 9837000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 11858000000,
+      "net_income": 8835000000,
+      "total_assets": 63056000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9229000000,
+      "capital_expenditure": 1916000000,
+      "free_cash_flow": 7313000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 3755000000,
+      "net_income": 2770000000,
+      "total_assets": 60143000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 6683000000,
+      "capital_expenditure": 2057000000,
+      "free_cash_flow": 4626000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": 3181000000,
+      "net_income": 2348000000,
+      "total_assets": 57988000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5826000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

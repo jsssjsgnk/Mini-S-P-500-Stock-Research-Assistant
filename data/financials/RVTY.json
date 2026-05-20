@@ -1,0 +1,94 @@
+{
+  "ticker": "RVTY",
+  "company": "Revvity",
+  "cik": "0000031791",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000031791.json",
+  "collected_at": "2026-05-20T10:06:05.832486+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000031791.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5067169000,
+      "gross_profit": null,
+      "operating_income": 1332378000,
+      "net_income": 943157000,
+      "total_assets": 15000554000,
+      "total_liabilities": 7859309000,
+      "operating_cash_flow": 1410750000,
+      "capital_expenditure": 99888000,
+      "free_cash_flow": 1310862000,
+      "r_and_d_expense": 274969000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3311822000,
+      "gross_profit": 436329000,
+      "operating_income": 137466000,
+      "net_income": 127658000,
+      "total_assets": 14129855000,
+      "total_liabilities": 6746979000,
+      "operating_cash_flow": 679810000,
+      "capital_expenditure": 85632000,
+      "free_cash_flow": 594178000,
+      "r_and_d_expense": 221617000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2750571000,
+      "gross_profit": null,
+      "operating_income": 300562000,
+      "net_income": 693094000,
+      "total_assets": 13564665000,
+      "total_liabilities": 5691926000,
+      "operating_cash_flow": 91272000,
+      "capital_expenditure": 81368000,
+      "free_cash_flow": 9904000,
+      "r_and_d_expense": 216578000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2755026000,
+      "gross_profit": null,
+      "operating_income": 346741000,
+      "net_income": 270385000,
+      "total_assets": 12392478000,
+      "total_liabilities": 4725604000,
+      "operating_cash_flow": 628299000,
+      "capital_expenditure": 86648000,
+      "free_cash_flow": 541651000,
+      "r_and_d_expense": 196844000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2856051000,
+      "gross_profit": null,
+      "operating_income": 356635000,
+      "net_income": 241201000,
+      "total_assets": 12168411000,
+      "total_liabilities": 4918051000,
+      "operating_cash_flow": 582933000,
+      "capital_expenditure": 73522000,
+      "free_cash_flow": 509411000,
+      "r_and_d_expense": 215840000
+    }
+  ]
+}

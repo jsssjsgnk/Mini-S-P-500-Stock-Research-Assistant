@@ -1,0 +1,94 @@
+{
+  "ticker": "DRI",
+  "company": "Darden Restaurants",
+  "cik": "0000940944",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000940944.json",
+  "collected_at": "2026-05-20T10:02:59.119100+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000940944.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7196100000,
+      "gross_profit": 1402400000,
+      "operating_income": 648700000,
+      "net_income": 629300000,
+      "total_assets": 10656100000,
+      "total_liabilities": 7843000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 254900000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 9630000000,
+      "gross_profit": 1901800000,
+      "operating_income": 1162200000,
+      "net_income": 952800000,
+      "total_assets": 10135800000,
+      "total_liabilities": 7937600000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 376900000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 10487800000,
+      "gross_profit": 1965100000,
+      "operating_income": 1201800000,
+      "net_income": 981900000,
+      "total_assets": 10241500000,
+      "total_liabilities": 8040000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 564900000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11390000000,
+      "gross_profit": 2265700000,
+      "operating_income": 1314200000,
+      "net_income": 1027600000,
+      "total_assets": 11323000000,
+      "total_liabilities": 9080500000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 601200000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12076700000,
+      "gross_profit": 2472700000,
+      "operating_income": 1362300000,
+      "net_income": 1049600000,
+      "total_assets": 12587000000,
+      "total_liabilities": 10275700000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 644600000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

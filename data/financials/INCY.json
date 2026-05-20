@@ -1,0 +1,94 @@
+{
+  "ticker": "INCY",
+  "company": "Incyte",
+  "cik": "0000879169",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000879169.json",
+  "collected_at": "2026-05-20T10:04:15.083190+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000879169.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2986267000,
+      "gross_profit": null,
+      "operating_income": 585777000,
+      "net_income": 948581000,
+      "total_assets": 4933352000,
+      "total_liabilities": 1163348000,
+      "operating_cash_flow": 749488000,
+      "capital_expenditure": 181006000,
+      "free_cash_flow": 568482000,
+      "r_and_d_expense": 1458179000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3394635000,
+      "gross_profit": null,
+      "operating_income": 579440000,
+      "net_income": 340660000,
+      "total_assets": 5840984000,
+      "total_liabilities": 1470865000,
+      "operating_cash_flow": 969941000,
+      "capital_expenditure": 77833000,
+      "free_cash_flow": 892108000,
+      "r_and_d_expense": 1585936000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3695649000,
+      "gross_profit": null,
+      "operating_income": 620525000,
+      "net_income": 597599000,
+      "total_assets": 6782107000,
+      "total_liabilities": 1592270000,
+      "operating_cash_flow": 496487000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 1627594000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4241217000,
+      "gross_profit": null,
+      "operating_income": 61366000,
+      "net_income": 32615000,
+      "total_assets": 5444322000,
+      "total_liabilities": 1996694000,
+      "operating_cash_flow": 335337000,
+      "capital_expenditure": 48700000,
+      "free_cash_flow": 286637000,
+      "r_and_d_expense": 2606848000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5141242000,
+      "gross_profit": null,
+      "operating_income": 1514859000,
+      "net_income": 1286650000,
+      "total_assets": 6957973000,
+      "total_liabilities": 1790495000,
+      "operating_cash_flow": 1413498000,
+      "capital_expenditure": 48700000,
+      "free_cash_flow": 1364798000,
+      "r_and_d_expense": 2050152000
+    }
+  ]
+}

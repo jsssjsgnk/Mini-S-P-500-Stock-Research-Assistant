@@ -1,0 +1,94 @@
+{
+  "ticker": "EBAY",
+  "company": "eBay Inc.",
+  "cik": "0001065088",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065088.json",
+  "collected_at": "2026-05-20T10:03:16.040969+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065088.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2613000000,
+      "gross_profit": 1919000000,
+      "operating_income": 2923000000,
+      "net_income": 1969000000,
+      "total_assets": 26626000000,
+      "total_liabilities": 16848000000,
+      "operating_cash_flow": 2657000000,
+      "capital_expenditure": 444000000,
+      "free_cash_flow": 2213000000,
+      "r_and_d_expense": 1325000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 9795000000,
+      "gross_profit": 7115000000,
+      "operating_income": 2350000000,
+      "net_income": -1269000000,
+      "total_assets": 20850000000,
+      "total_liabilities": 15697000000,
+      "operating_cash_flow": 2254000000,
+      "capital_expenditure": 449000000,
+      "free_cash_flow": 1805000000,
+      "r_and_d_expense": 1330000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 10112000000,
+      "gross_profit": 7279000000,
+      "operating_income": 1941000000,
+      "net_income": 2767000000,
+      "total_assets": 21620000000,
+      "total_liabilities": 15224000000,
+      "operating_cash_flow": 2426000000,
+      "capital_expenditure": 456000000,
+      "free_cash_flow": 1970000000,
+      "r_and_d_expense": 1544000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 10283000000,
+      "gross_profit": 7403000000,
+      "operating_income": 2318000000,
+      "net_income": 1975000000,
+      "total_assets": 19365000000,
+      "total_liabilities": 14207000000,
+      "operating_cash_flow": 2414000000,
+      "capital_expenditure": 458000000,
+      "free_cash_flow": 1956000000,
+      "r_and_d_expense": 1479000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 11100000000,
+      "gross_profit": 7931000000,
+      "operating_income": 2277000000,
+      "net_income": 2031000000,
+      "total_assets": 17610000000,
+      "total_liabilities": 12995000000,
+      "operating_cash_flow": 1959000000,
+      "capital_expenditure": 525000000,
+      "free_cash_flow": 1434000000,
+      "r_and_d_expense": 1642000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "IRM",
+  "company": "Iron Mountain",
+  "cik": "0001020569",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001020569.json",
+  "collected_at": "2026-05-20T10:04:23.800242+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001020569.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1621412000,
+      "gross_profit": null,
+      "operating_income": 854172000,
+      "net_income": 452725000,
+      "total_assets": 14450031000,
+      "total_liabilities": null,
+      "operating_cash_flow": 758902000,
+      "capital_expenditure": 611082000,
+      "free_cash_flow": 147820000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5103574000,
+      "gross_profit": null,
+      "operating_income": 1049871000,
+      "net_income": 562149000,
+      "total_assets": 16140514000,
+      "total_liabilities": null,
+      "operating_cash_flow": 927695000,
+      "capital_expenditure": 875378000,
+      "free_cash_flow": 52317000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5480289000,
+      "gross_profit": null,
+      "operating_income": 921778000,
+      "net_income": 187263000,
+      "total_assets": 17473802000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1113567000,
+      "capital_expenditure": 1339223000,
+      "free_cash_flow": -225656000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6149909000,
+      "gross_profit": null,
+      "operating_income": 1009519000,
+      "net_income": 183666000,
+      "total_assets": 18717115000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1196708000,
+      "capital_expenditure": 1791564000,
+      "free_cash_flow": -594856000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6901737000,
+      "gross_profit": null,
+      "operating_income": 1163822000,
+      "net_income": 152254000,
+      "total_assets": 21125019000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1339999000,
+      "capital_expenditure": 2271628000,
+      "free_cash_flow": -931629000,
+      "r_and_d_expense": null
+    }
+  ]
+}

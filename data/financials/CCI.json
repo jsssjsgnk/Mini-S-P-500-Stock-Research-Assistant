@@ -1,0 +1,94 @@
+{
+  "ticker": "CCI",
+  "company": "Crown Castle",
+  "cik": "0001051470",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001051470.json",
+  "collected_at": "2026-05-20T10:02:54.457260+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001051470.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 621000000,
+      "gross_profit": null,
+      "operating_income": 2001000000,
+      "net_income": 1096000000,
+      "total_assets": 39040000000,
+      "total_liabilities": 30782000000,
+      "operating_cash_flow": 2789000000,
+      "capital_expenditure": 1229000000,
+      "free_cash_flow": 1560000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 697000000,
+      "gross_profit": null,
+      "operating_income": 2425000000,
+      "net_income": 1675000000,
+      "total_assets": 38921000000,
+      "total_liabilities": 31472000000,
+      "operating_cash_flow": 2878000000,
+      "capital_expenditure": 1310000000,
+      "free_cash_flow": 1568000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 449000000,
+      "gross_profit": null,
+      "operating_income": 2369000000,
+      "net_income": 1502000000,
+      "total_assets": 38527000000,
+      "total_liabilities": 32146000000,
+      "operating_cash_flow": 3126000000,
+      "capital_expenditure": 1424000000,
+      "free_cash_flow": 1702000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 210000000,
+      "gross_profit": null,
+      "operating_income": -2938000000,
+      "net_income": -3903000000,
+      "total_assets": 32736000000,
+      "total_liabilities": 32869000000,
+      "operating_cash_flow": 2943000000,
+      "capital_expenditure": 1222000000,
+      "free_cash_flow": 1721000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 215000000,
+      "gross_profit": null,
+      "operating_income": 2075000000,
+      "net_income": 444000000,
+      "total_assets": 31518000000,
+      "total_liabilities": 33153000000,
+      "operating_cash_flow": 3057000000,
+      "capital_expenditure": 182000000,
+      "free_cash_flow": 2875000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "CMI",
+  "company": "Cummins",
+  "cik": "0000026172",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000026172.json",
+  "collected_at": "2026-05-20T10:02:56.264939+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000026172.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 24021000000,
+      "gross_profit": 5695000000,
+      "operating_income": 2706000000,
+      "net_income": 2164000000,
+      "total_assets": 23710000000,
+      "total_liabilities": 14309000000,
+      "operating_cash_flow": 2256000000,
+      "capital_expenditure": 734000000,
+      "free_cash_flow": 1522000000,
+      "r_and_d_expense": 1090000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 28074000000,
+      "gross_profit": 6719000000,
+      "operating_income": 2929000000,
+      "net_income": 2183000000,
+      "total_assets": 30299000000,
+      "total_liabilities": 20074000000,
+      "operating_cash_flow": 1962000000,
+      "capital_expenditure": 916000000,
+      "free_cash_flow": 1046000000,
+      "r_and_d_expense": 1278000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 34065000000,
+      "gross_profit": 8249000000,
+      "operating_income": 1761000000,
+      "net_income": 840000000,
+      "total_assets": 32005000000,
+      "total_liabilities": 22101000000,
+      "operating_cash_flow": 3966000000,
+      "capital_expenditure": 1213000000,
+      "free_cash_flow": 2753000000,
+      "r_and_d_expense": 1500000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 34102000000,
+      "gross_profit": 8439000000,
+      "operating_income": 3750000000,
+      "net_income": 4068000000,
+      "total_assets": 31540000000,
+      "total_liabilities": 20232000000,
+      "operating_cash_flow": 1487000000,
+      "capital_expenditure": 1208000000,
+      "free_cash_flow": 279000000,
+      "r_and_d_expense": 1463000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 33670000000,
+      "gross_profit": 8516000000,
+      "operating_income": 4025000000,
+      "net_income": 2957000000,
+      "total_assets": 33992000000,
+      "total_liabilities": 20584000000,
+      "operating_cash_flow": 3621000000,
+      "capital_expenditure": 1235000000,
+      "free_cash_flow": 2386000000,
+      "r_and_d_expense": 1396000000
+    }
+  ]
+}

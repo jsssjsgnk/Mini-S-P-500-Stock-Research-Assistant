@@ -1,0 +1,94 @@
+{
+  "ticker": "INTC",
+  "company": "Intel",
+  "cik": "0000050863",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+  "collected_at": "2026-05-20T10:04:17.247038+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 79024000000,
+      "gross_profit": 43815000000,
+      "operating_income": 19456000000,
+      "net_income": 19868000000,
+      "total_assets": 168406000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 29991000000,
+      "capital_expenditure": 18733000000,
+      "free_cash_flow": 11258000000,
+      "r_and_d_expense": 15190000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 63054000000,
+      "gross_profit": 26866000000,
+      "operating_income": 2334000000,
+      "net_income": 8014000000,
+      "total_assets": 182103000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 15433000000,
+      "capital_expenditure": 24844000000,
+      "free_cash_flow": -9411000000,
+      "r_and_d_expense": 17528000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 54228000000,
+      "gross_profit": 21711000000,
+      "operating_income": 93000000,
+      "net_income": 1689000000,
+      "total_assets": 191572000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 11471000000,
+      "capital_expenditure": 25750000000,
+      "free_cash_flow": -14279000000,
+      "r_and_d_expense": 16046000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 53101000000,
+      "gross_profit": 17345000000,
+      "operating_income": -11678000000,
+      "net_income": -18756000000,
+      "total_assets": 196485000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8288000000,
+      "capital_expenditure": 23944000000,
+      "free_cash_flow": -15656000000,
+      "r_and_d_expense": 16546000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 52853000000,
+      "gross_profit": 18375000000,
+      "operating_income": -2214000000,
+      "net_income": -267000000,
+      "total_assets": 211429000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 9697000000,
+      "capital_expenditure": 14646000000,
+      "free_cash_flow": -4949000000,
+      "r_and_d_expense": 13774000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "OKE",
+  "company": "Oneok",
+  "cik": "0001039684",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001039684.json",
+  "collected_at": "2026-05-20T10:05:31.253863+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001039684.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16540309000,
+      "gross_profit": null,
+      "operating_income": 2596259000,
+      "net_income": 1499706000,
+      "total_assets": 23621613000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2546272000,
+      "capital_expenditure": 696854000,
+      "free_cash_flow": 1849418000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 22386892000,
+      "gross_profit": null,
+      "operating_income": 2807419000,
+      "net_income": 1722221000,
+      "total_assets": 24379094000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2905955000,
+      "capital_expenditure": 1202057000,
+      "free_cash_flow": 1703898000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 17677000000,
+      "gross_profit": null,
+      "operating_income": 4072000000,
+      "net_income": 2659000000,
+      "total_assets": 44266000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4421000000,
+      "capital_expenditure": 1595000000,
+      "free_cash_flow": 2826000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 21698000000,
+      "gross_profit": null,
+      "operating_income": 4989000000,
+      "net_income": 3035000000,
+      "total_assets": 64069000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4888000000,
+      "capital_expenditure": 2021000000,
+      "free_cash_flow": 2867000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 33629000000,
+      "gross_profit": null,
+      "operating_income": 5741000000,
+      "net_income": 3393000000,
+      "total_assets": 66641000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 5599000000,
+      "capital_expenditure": 3152000000,
+      "free_cash_flow": 2447000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

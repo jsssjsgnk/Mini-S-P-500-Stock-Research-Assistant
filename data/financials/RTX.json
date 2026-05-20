@@ -1,0 +1,94 @@
+{
+  "ticker": "RTX",
+  "company": "RTX Corporation",
+  "cik": "0000101829",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000101829.json",
+  "collected_at": "2026-05-20T10:05:59.004267+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000101829.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 64388000000,
+      "gross_profit": null,
+      "operating_income": 4958000000,
+      "net_income": 3864000000,
+      "total_assets": 161404000000,
+      "total_liabilities": 86705000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 2134000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 2732000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 67074000000,
+      "gross_profit": null,
+      "operating_income": 5414000000,
+      "net_income": 5197000000,
+      "total_assets": 158864000000,
+      "total_liabilities": 84650000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 2288000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 2711000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 68920000000,
+      "gross_profit": null,
+      "operating_income": 3561000000,
+      "net_income": 3195000000,
+      "total_assets": 161869000000,
+      "total_liabilities": 100424000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 2415000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 2805000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 80738000000,
+      "gross_profit": null,
+      "operating_income": 6538000000,
+      "net_income": 4774000000,
+      "total_assets": 162861000000,
+      "total_liabilities": 100903000000,
+      "operating_cash_flow": 7159000000,
+      "capital_expenditure": 2625000000,
+      "free_cash_flow": 4534000000,
+      "r_and_d_expense": 2934000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 88603000000,
+      "gross_profit": null,
+      "operating_income": 9300000000,
+      "net_income": 6732000000,
+      "total_assets": 171079000000,
+      "total_liabilities": 103941000000,
+      "operating_cash_flow": 10567000000,
+      "capital_expenditure": 2627000000,
+      "free_cash_flow": 7940000000,
+      "r_and_d_expense": 2807000000
+    }
+  ]
+}

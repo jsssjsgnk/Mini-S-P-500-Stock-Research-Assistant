@@ -1,0 +1,94 @@
+{
+  "ticker": "UNP",
+  "company": "Union Pacific Corporation",
+  "cik": "0000100885",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100885.json",
+  "collected_at": "2026-05-20T10:06:48.643632+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100885.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 21804000000,
+      "gross_profit": null,
+      "operating_income": 9338000000,
+      "net_income": 6523000000,
+      "total_assets": 63525000000,
+      "total_liabilities": 49364000000,
+      "operating_cash_flow": 9032000000,
+      "capital_expenditure": 2936000000,
+      "free_cash_flow": 6096000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 24875000000,
+      "gross_profit": null,
+      "operating_income": 9917000000,
+      "net_income": 6998000000,
+      "total_assets": 65449000000,
+      "total_liabilities": 53286000000,
+      "operating_cash_flow": 9362000000,
+      "capital_expenditure": 3620000000,
+      "free_cash_flow": 5742000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 24119000000,
+      "gross_profit": null,
+      "operating_income": 9082000000,
+      "net_income": 6379000000,
+      "total_assets": 67132000000,
+      "total_liabilities": 52344000000,
+      "operating_cash_flow": 8379000000,
+      "capital_expenditure": 3606000000,
+      "free_cash_flow": 4773000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 24250000000,
+      "gross_profit": null,
+      "operating_income": 9713000000,
+      "net_income": 6747000000,
+      "total_assets": 67715000000,
+      "total_liabilities": 50825000000,
+      "operating_cash_flow": 9346000000,
+      "capital_expenditure": 3452000000,
+      "free_cash_flow": 5894000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 24510000000,
+      "gross_profit": null,
+      "operating_income": 9846000000,
+      "net_income": 7138000000,
+      "total_assets": 69698000000,
+      "total_liabilities": 51231000000,
+      "operating_cash_flow": 9290000000,
+      "capital_expenditure": 3791000000,
+      "free_cash_flow": 5499000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

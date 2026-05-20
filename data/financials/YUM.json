@@ -1,0 +1,94 @@
+{
+  "ticker": "YUM",
+  "company": "Yum! Brands",
+  "cik": "0001041061",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001041061.json",
+  "collected_at": "2026-05-20T10:07:17.064740+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001041061.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6584000000,
+      "gross_profit": null,
+      "operating_income": 2139000000,
+      "net_income": 1575000000,
+      "total_assets": 5966000000,
+      "total_liabilities": 14339000000,
+      "operating_cash_flow": 1706000000,
+      "capital_expenditure": 230000000,
+      "free_cash_flow": 1476000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6842000000,
+      "gross_profit": null,
+      "operating_income": 2187000000,
+      "net_income": 1325000000,
+      "total_assets": 5846000000,
+      "total_liabilities": 14722000000,
+      "operating_cash_flow": 1427000000,
+      "capital_expenditure": 279000000,
+      "free_cash_flow": 1148000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7076000000,
+      "gross_profit": null,
+      "operating_income": 2318000000,
+      "net_income": 1597000000,
+      "total_assets": 6231000000,
+      "total_liabilities": 14089000000,
+      "operating_cash_flow": 1603000000,
+      "capital_expenditure": 285000000,
+      "free_cash_flow": 1318000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7549000000,
+      "gross_profit": null,
+      "operating_income": 2403000000,
+      "net_income": 1486000000,
+      "total_assets": 6727000000,
+      "total_liabilities": 14375000000,
+      "operating_cash_flow": 1689000000,
+      "capital_expenditure": 257000000,
+      "free_cash_flow": 1432000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 8214000000,
+      "gross_profit": null,
+      "operating_income": 2574000000,
+      "net_income": 1559000000,
+      "total_assets": 8197000000,
+      "total_liabilities": 15521000000,
+      "operating_cash_flow": 2010000000,
+      "capital_expenditure": 371000000,
+      "free_cash_flow": 1639000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

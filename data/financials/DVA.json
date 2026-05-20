@@ -1,0 +1,94 @@
+{
+  "ticker": "DVA",
+  "company": "DaVita",
+  "cik": "0000927066",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927066.json",
+  "collected_at": "2026-05-20T10:03:00.216346+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927066.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11618797000,
+      "gross_profit": null,
+      "operating_income": 1797370000,
+      "net_income": 978450000,
+      "total_assets": 17121488000,
+      "total_liabilities": 14750508000,
+      "operating_cash_flow": 1930876000,
+      "capital_expenditure": 641465000,
+      "free_cash_flow": 1289411000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 11609894000,
+      "gross_profit": null,
+      "operating_income": 1339062000,
+      "net_income": 560400000,
+      "total_assets": 16928252000,
+      "total_liabilities": 14703452000,
+      "operating_cash_flow": 1564570000,
+      "capital_expenditure": 603429000,
+      "free_cash_flow": 961141000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12140147000,
+      "gross_profit": null,
+      "operating_income": 1602784000,
+      "net_income": 691535000,
+      "total_assets": 16893578000,
+      "total_liabilities": 14150228000,
+      "operating_cash_flow": 2059031000,
+      "capital_expenditure": 567985000,
+      "free_cash_flow": 1491046000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 12815550000,
+      "gross_profit": null,
+      "operating_income": 2090483000,
+      "net_income": 936342000,
+      "total_assets": 17285268000,
+      "total_liabilities": 15193917000,
+      "operating_cash_flow": 2022038000,
+      "capital_expenditure": 555443000,
+      "free_cash_flow": 1466595000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 13643069000,
+      "gross_profit": null,
+      "operating_income": 2043615000,
+      "net_income": 746803000,
+      "total_assets": 17480103000,
+      "total_liabilities": 16321665000,
+      "operating_cash_flow": 1886500000,
+      "capital_expenditure": 575864000,
+      "free_cash_flow": 1310636000,
+      "r_and_d_expense": null
+    }
+  ]
+}

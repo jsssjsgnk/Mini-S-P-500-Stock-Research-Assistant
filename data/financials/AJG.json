@@ -1,0 +1,94 @@
+{
+  "ticker": "AJG",
+  "company": "Arthur J. Gallagher & Co.",
+  "cik": "0000354190",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354190.json",
+  "collected_at": "2026-05-20T10:01:47.638275+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354190.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 8209400000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 906800000,
+      "total_assets": 33345000000,
+      "total_liabilities": 24784900000,
+      "operating_cash_flow": 1704100000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8550600000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1114200000,
+      "total_assets": 38907800000,
+      "total_liabilities": 29717600000,
+      "operating_cash_flow": 2125400000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 10071900000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 969500000,
+      "total_assets": 51615800000,
+      "total_liabilities": 40800500000,
+      "operating_cash_flow": 2031700000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11554900000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1462700000,
+      "total_assets": 64255200000,
+      "total_liabilities": 44075600000,
+      "operating_cash_flow": 2582900000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 13942000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1494000000,
+      "total_assets": 70665000000,
+      "total_liabilities": 47318000000,
+      "operating_cash_flow": 1930000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

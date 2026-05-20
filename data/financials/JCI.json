@@ -1,0 +1,94 @@
+{
+  "ticker": "JCI",
+  "company": "Johnson Controls",
+  "cik": "0000833444",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000833444.json",
+  "collected_at": "2026-05-20T10:04:27.576379+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000833444.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 23668000000,
+      "gross_profit": 8059000000,
+      "operating_income": null,
+      "net_income": 1637000000,
+      "total_assets": 41890000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2551000000,
+      "capital_expenditure": 552000000,
+      "free_cash_flow": 1999000000,
+      "r_and_d_expense": 275000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 25299000000,
+      "gross_profit": 8343000000,
+      "operating_income": null,
+      "net_income": 1532000000,
+      "total_assets": 42158000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 592000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 295000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 26793000000,
+      "gross_profit": 8971000000,
+      "operating_income": null,
+      "net_income": 1849000000,
+      "total_assets": 42242000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 539000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 320000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 22952000000,
+      "gross_profit": 8077000000,
+      "operating_income": null,
+      "net_income": 1705000000,
+      "total_assets": 42695000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 494000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 267000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 23596000000,
+      "gross_profit": 8592000000,
+      "operating_income": null,
+      "net_income": 3291000000,
+      "total_assets": 37939000000,
+      "total_liabilities": null,
+      "operating_cash_flow": null,
+      "capital_expenditure": 434000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 273000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "STT",
+  "company": "State Street Corporation",
+  "cik": "0000093751",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093751.json",
+  "collected_at": "2026-05-20T10:06:23.398514+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093751.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 12027000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2693000000,
+      "total_assets": 314624000000,
+      "total_liabilities": 287261000000,
+      "operating_cash_flow": -6710000000,
+      "capital_expenditure": 811000000,
+      "free_cash_flow": -7521000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12148000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2774000000,
+      "total_assets": 301450000000,
+      "total_liabilities": 276259000000,
+      "operating_cash_flow": 11954000000,
+      "capital_expenditure": 734000000,
+      "free_cash_flow": 11220000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 11945000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1944000000,
+      "total_assets": 297258000000,
+      "total_liabilities": 273459000000,
+      "operating_cash_flow": 690000000,
+      "capital_expenditure": 816000000,
+      "free_cash_flow": -126000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 13000000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2687000000,
+      "total_assets": 353240000000,
+      "total_liabilities": 327914000000,
+      "operating_cash_flow": -13210000000,
+      "capital_expenditure": 926000000,
+      "free_cash_flow": -14136000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 13944000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2945000000,
+      "total_assets": 366047000000,
+      "total_liabilities": 338206000000,
+      "operating_cash_flow": 11898000000,
+      "capital_expenditure": 1055000000,
+      "free_cash_flow": 10843000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

@@ -1,0 +1,5535 @@
+[
+  {
+    "ticker": "MMM",
+    "company": "3M",
+    "short_name": "3M",
+    "aliases": [
+      "mmm",
+      "3m"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Conglomerates"
+  },
+  {
+    "ticker": "AOS",
+    "company": "A. O. Smith",
+    "short_name": "A. O. Smith",
+    "aliases": [
+      "aos",
+      "a. o. smith"
+    ],
+    "sector": "Industrials",
+    "industry": "Building Products"
+  },
+  {
+    "ticker": "ABT",
+    "company": "Abbott Laboratories",
+    "short_name": "Abbott Laboratories",
+    "aliases": [
+      "abt",
+      "abbott laboratories"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "ABBV",
+    "company": "AbbVie",
+    "short_name": "AbbVie",
+    "aliases": [
+      "abbv",
+      "abbvie"
+    ],
+    "sector": "Health Care",
+    "industry": "Biotechnology"
+  },
+  {
+    "ticker": "ACN",
+    "company": "Accenture",
+    "short_name": "Accenture",
+    "aliases": [
+      "acn",
+      "accenture"
+    ],
+    "sector": "Information Technology",
+    "industry": "IT Consulting & Other Services"
+  },
+  {
+    "ticker": "ADBE",
+    "company": "Adobe Inc.",
+    "short_name": "Adobe Inc.",
+    "aliases": [
+      "adbe",
+      "adobe inc."
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "AMD",
+    "company": "Advanced Micro Devices",
+    "short_name": "Advanced Micro Devices",
+    "aliases": [
+      "amd",
+      "advanced micro devices"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "AES",
+    "company": "AES Corporation",
+    "short_name": "AES Corporation",
+    "aliases": [
+      "aes",
+      "aes corporation"
+    ],
+    "sector": "Utilities",
+    "industry": "Independent Power Producers & Energy Traders"
+  },
+  {
+    "ticker": "AFL",
+    "company": "Aflac",
+    "short_name": "Aflac",
+    "aliases": [
+      "afl",
+      "aflac"
+    ],
+    "sector": "Financials",
+    "industry": "Life & Health Insurance"
+  },
+  {
+    "ticker": "A",
+    "company": "Agilent Technologies",
+    "short_name": "Agilent Technologies",
+    "aliases": [
+      "a",
+      "agilent technologies"
+    ],
+    "sector": "Health Care",
+    "industry": "Life Sciences Tools & Services"
+  },
+  {
+    "ticker": "APD",
+    "company": "Air Products",
+    "short_name": "Air Products",
+    "aliases": [
+      "apd",
+      "air products"
+    ],
+    "sector": "Materials",
+    "industry": "Industrial Gases"
+  },
+  {
+    "ticker": "ABNB",
+    "company": "Airbnb",
+    "short_name": "Airbnb",
+    "aliases": [
+      "abnb",
+      "airbnb"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels, Resorts & Cruise Lines"
+  },
+  {
+    "ticker": "AKAM",
+    "company": "Akamai Technologies",
+    "short_name": "Akamai Technologies",
+    "aliases": [
+      "akam",
+      "akamai technologies"
+    ],
+    "sector": "Information Technology",
+    "industry": "Internet Services & Infrastructure"
+  },
+  {
+    "ticker": "ALB",
+    "company": "Albemarle Corporation",
+    "short_name": "Albemarle Corporation",
+    "aliases": [
+      "alb",
+      "albemarle corporation"
+    ],
+    "sector": "Materials",
+    "industry": "Specialty Chemicals"
+  },
+  {
+    "ticker": "ARE",
+    "company": "Alexandria Real Estate Equities",
+    "short_name": "Alexandria Real Estate Equities",
+    "aliases": [
+      "are",
+      "alexandria real estate equities"
+    ],
+    "sector": "Real Estate",
+    "industry": "Office REITs"
+  },
+  {
+    "ticker": "ALGN",
+    "company": "Align Technology",
+    "short_name": "Align Technology",
+    "aliases": [
+      "algn",
+      "align technology"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Supplies"
+  },
+  {
+    "ticker": "ALLE",
+    "company": "Allegion",
+    "short_name": "Allegion",
+    "aliases": [
+      "alle",
+      "allegion"
+    ],
+    "sector": "Industrials",
+    "industry": "Building Products"
+  },
+  {
+    "ticker": "LNT",
+    "company": "Alliant Energy",
+    "short_name": "Alliant Energy",
+    "aliases": [
+      "lnt",
+      "alliant energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "ALL",
+    "company": "Allstate",
+    "short_name": "Allstate",
+    "aliases": [
+      "all",
+      "allstate"
+    ],
+    "sector": "Financials",
+    "industry": "Property & Casualty Insurance"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc. (Class A)",
+    "short_name": "Alphabet Inc. (Class A)",
+    "aliases": [
+      "googl",
+      "alphabet inc. (class a)"
+    ],
+    "sector": "Communication Services",
+    "industry": "Interactive Media & Services"
+  },
+  {
+    "ticker": "GOOG",
+    "company": "Alphabet Inc. (Class C)",
+    "short_name": "Alphabet Inc. (Class C)",
+    "aliases": [
+      "goog",
+      "alphabet inc. (class c)"
+    ],
+    "sector": "Communication Services",
+    "industry": "Interactive Media & Services"
+  },
+  {
+    "ticker": "MO",
+    "company": "Altria",
+    "short_name": "Altria",
+    "aliases": [
+      "mo",
+      "altria"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Tobacco"
+  },
+  {
+    "ticker": "AMZN",
+    "company": "Amazon",
+    "short_name": "Amazon",
+    "aliases": [
+      "amzn",
+      "amazon"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Broadline Retail"
+  },
+  {
+    "ticker": "AMCR",
+    "company": "Amcor",
+    "short_name": "Amcor",
+    "aliases": [
+      "amcr",
+      "amcor"
+    ],
+    "sector": "Materials",
+    "industry": "Paper & Plastic Packaging Products & Materials"
+  },
+  {
+    "ticker": "AEE",
+    "company": "Ameren",
+    "short_name": "Ameren",
+    "aliases": [
+      "aee",
+      "ameren"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "AEP",
+    "company": "American Electric Power",
+    "short_name": "American Electric Power",
+    "aliases": [
+      "aep",
+      "american electric power"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "AXP",
+    "company": "American Express",
+    "short_name": "American Express",
+    "aliases": [
+      "axp",
+      "american express"
+    ],
+    "sector": "Financials",
+    "industry": "Consumer Finance"
+  },
+  {
+    "ticker": "AIG",
+    "company": "American International Group",
+    "short_name": "American International Group",
+    "aliases": [
+      "aig",
+      "american international group"
+    ],
+    "sector": "Financials",
+    "industry": "Multi-line Insurance"
+  },
+  {
+    "ticker": "AMT",
+    "company": "American Tower",
+    "short_name": "American Tower",
+    "aliases": [
+      "amt",
+      "american tower"
+    ],
+    "sector": "Real Estate",
+    "industry": "Telecom Tower REITs"
+  },
+  {
+    "ticker": "AWK",
+    "company": "American Water Works",
+    "short_name": "American Water Works",
+    "aliases": [
+      "awk",
+      "american water works"
+    ],
+    "sector": "Utilities",
+    "industry": "Water Utilities"
+  },
+  {
+    "ticker": "AMP",
+    "company": "Ameriprise Financial",
+    "short_name": "Ameriprise Financial",
+    "aliases": [
+      "amp",
+      "ameriprise financial"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "AME",
+    "company": "Ametek",
+    "short_name": "Ametek",
+    "aliases": [
+      "ame",
+      "ametek"
+    ],
+    "sector": "Industrials",
+    "industry": "Electrical Components & Equipment"
+  },
+  {
+    "ticker": "AMGN",
+    "company": "Amgen",
+    "short_name": "Amgen",
+    "aliases": [
+      "amgn",
+      "amgen"
+    ],
+    "sector": "Health Care",
+    "industry": "Biotechnology"
+  },
+  {
+    "ticker": "APH",
+    "company": "Amphenol",
+    "short_name": "Amphenol",
+    "aliases": [
+      "aph",
+      "amphenol"
+    ],
+    "sector": "Information Technology",
+    "industry": "Electronic Components"
+  },
+  {
+    "ticker": "ADI",
+    "company": "Analog Devices",
+    "short_name": "Analog Devices",
+    "aliases": [
+      "adi",
+      "analog devices"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "AON",
+    "company": "Aon plc",
+    "short_name": "Aon plc",
+    "aliases": [
+      "aon",
+      "aon plc"
+    ],
+    "sector": "Financials",
+    "industry": "Insurance Brokers"
+  },
+  {
+    "ticker": "APA",
+    "company": "APA Corporation",
+    "short_name": "APA Corporation",
+    "aliases": [
+      "apa",
+      "apa corporation"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "ticker": "APO",
+    "company": "Apollo Global Management",
+    "short_name": "Apollo Global Management",
+    "aliases": [
+      "apo",
+      "apollo global management"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "short_name": "Apple Inc.",
+    "aliases": [
+      "aapl",
+      "apple inc."
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+    "ticker": "AMAT",
+    "company": "Applied Materials",
+    "short_name": "Applied Materials",
+    "aliases": [
+      "amat",
+      "applied materials"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductor Materials & Equipment"
+  },
+  {
+    "ticker": "APP",
+    "company": "AppLovin",
+    "short_name": "AppLovin",
+    "aliases": [
+      "app",
+      "applovin"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "APTV",
+    "company": "Aptiv",
+    "short_name": "Aptiv",
+    "aliases": [
+      "aptv",
+      "aptiv"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Automotive Parts & Equipment"
+  },
+  {
+    "ticker": "ACGL",
+    "company": "Arch Capital Group",
+    "short_name": "Arch Capital Group",
+    "aliases": [
+      "acgl",
+      "arch capital group"
+    ],
+    "sector": "Financials",
+    "industry": "Property & Casualty Insurance"
+  },
+  {
+    "ticker": "ADM",
+    "company": "Archer Daniels Midland",
+    "short_name": "Archer Daniels Midland",
+    "aliases": [
+      "adm",
+      "archer daniels midland"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Agricultural Products & Services"
+  },
+  {
+    "ticker": "ARES",
+    "company": "Ares Management",
+    "short_name": "Ares Management",
+    "aliases": [
+      "ares",
+      "ares management"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "ANET",
+    "company": "Arista Networks",
+    "short_name": "Arista Networks",
+    "aliases": [
+      "anet",
+      "arista networks"
+    ],
+    "sector": "Information Technology",
+    "industry": "Communications Equipment"
+  },
+  {
+    "ticker": "AJG",
+    "company": "Arthur J. Gallagher & Co.",
+    "short_name": "Arthur J. Gallagher & Co.",
+    "aliases": [
+      "ajg",
+      "arthur j. gallagher & co."
+    ],
+    "sector": "Financials",
+    "industry": "Insurance Brokers"
+  },
+  {
+    "ticker": "AIZ",
+    "company": "Assurant",
+    "short_name": "Assurant",
+    "aliases": [
+      "aiz",
+      "assurant"
+    ],
+    "sector": "Financials",
+    "industry": "Multi-line Insurance"
+  },
+  {
+    "ticker": "T",
+    "company": "AT&T",
+    "short_name": "AT&T",
+    "aliases": [
+      "t",
+      "at&t"
+    ],
+    "sector": "Communication Services",
+    "industry": "Integrated Telecommunication Services"
+  },
+  {
+    "ticker": "ATO",
+    "company": "Atmos Energy",
+    "short_name": "Atmos Energy",
+    "aliases": [
+      "ato",
+      "atmos energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Gas Utilities"
+  },
+  {
+    "ticker": "ADSK",
+    "company": "Autodesk",
+    "short_name": "Autodesk",
+    "aliases": [
+      "adsk",
+      "autodesk"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "ADP",
+    "company": "Automatic Data Processing",
+    "short_name": "Automatic Data Processing",
+    "aliases": [
+      "adp",
+      "automatic data processing"
+    ],
+    "sector": "Industrials",
+    "industry": "Human Resource & Employment Services"
+  },
+  {
+    "ticker": "AZO",
+    "company": "AutoZone",
+    "short_name": "AutoZone",
+    "aliases": [
+      "azo",
+      "autozone"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Automotive Retail"
+  },
+  {
+    "ticker": "AVB",
+    "company": "AvalonBay Communities",
+    "short_name": "AvalonBay Communities",
+    "aliases": [
+      "avb",
+      "avalonbay communities"
+    ],
+    "sector": "Real Estate",
+    "industry": "Multi-Family Residential REITs"
+  },
+  {
+    "ticker": "AVY",
+    "company": "Avery Dennison",
+    "short_name": "Avery Dennison",
+    "aliases": [
+      "avy",
+      "avery dennison"
+    ],
+    "sector": "Materials",
+    "industry": "Paper & Plastic Packaging Products & Materials"
+  },
+  {
+    "ticker": "AXON",
+    "company": "Axon Enterprise",
+    "short_name": "Axon Enterprise",
+    "aliases": [
+      "axon",
+      "axon enterprise"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "BKR",
+    "company": "Baker Hughes",
+    "short_name": "Baker Hughes",
+    "aliases": [
+      "bkr",
+      "baker hughes"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Equipment & Services"
+  },
+  {
+    "ticker": "BALL",
+    "company": "Ball Corporation",
+    "short_name": "Ball Corporation",
+    "aliases": [
+      "ball",
+      "ball corporation"
+    ],
+    "sector": "Materials",
+    "industry": "Metal, Glass & Plastic Containers"
+  },
+  {
+    "ticker": "BAC",
+    "company": "Bank of America",
+    "short_name": "Bank of America",
+    "aliases": [
+      "bac",
+      "bank of america"
+    ],
+    "sector": "Financials",
+    "industry": "Diversified Banks"
+  },
+  {
+    "ticker": "BAX",
+    "company": "Baxter International",
+    "short_name": "Baxter International",
+    "aliases": [
+      "bax",
+      "baxter international"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "BDX",
+    "company": "Becton Dickinson",
+    "short_name": "Becton Dickinson",
+    "aliases": [
+      "bdx",
+      "becton dickinson"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "BRK.B",
+    "company": "Berkshire Hathaway",
+    "short_name": "Berkshire Hathaway",
+    "aliases": [
+      "brk.b",
+      "berkshire hathaway"
+    ],
+    "sector": "Financials",
+    "industry": "Multi-Sector Holdings"
+  },
+  {
+    "ticker": "BBY",
+    "company": "Best Buy",
+    "short_name": "Best Buy",
+    "aliases": [
+      "bby",
+      "best buy"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Computer & Electronics Retail"
+  },
+  {
+    "ticker": "TECH",
+    "company": "Bio-Techne",
+    "short_name": "Bio-Techne",
+    "aliases": [
+      "tech",
+      "bio-techne"
+    ],
+    "sector": "Health Care",
+    "industry": "Life Sciences Tools & Services"
+  },
+  {
+    "ticker": "BIIB",
+    "company": "Biogen",
+    "short_name": "Biogen",
+    "aliases": [
+      "biib",
+      "biogen"
+    ],
+    "sector": "Health Care",
+    "industry": "Biotechnology"
+  },
+  {
+    "ticker": "BLK",
+    "company": "BlackRock",
+    "short_name": "BlackRock",
+    "aliases": [
+      "blk",
+      "blackrock"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "BX",
+    "company": "Blackstone Inc.",
+    "short_name": "Blackstone Inc.",
+    "aliases": [
+      "bx",
+      "blackstone inc."
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "XYZ",
+    "company": "Block, Inc.",
+    "short_name": "Block, Inc.",
+    "aliases": [
+      "xyz",
+      "block, inc."
+    ],
+    "sector": "Financials",
+    "industry": "Transaction & Payment Processing Services"
+  },
+  {
+    "ticker": "BK",
+    "company": "BNY Mellon",
+    "short_name": "BNY Mellon",
+    "aliases": [
+      "bk",
+      "bny mellon"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "BA",
+    "company": "Boeing",
+    "short_name": "Boeing",
+    "aliases": [
+      "ba",
+      "boeing"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "BKNG",
+    "company": "Booking Holdings",
+    "short_name": "Booking Holdings",
+    "aliases": [
+      "bkng",
+      "booking holdings"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels, Resorts & Cruise Lines"
+  },
+  {
+    "ticker": "BSX",
+    "company": "Boston Scientific",
+    "short_name": "Boston Scientific",
+    "aliases": [
+      "bsx",
+      "boston scientific"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "BMY",
+    "company": "Bristol Myers Squibb",
+    "short_name": "Bristol Myers Squibb",
+    "aliases": [
+      "bmy",
+      "bristol myers squibb"
+    ],
+    "sector": "Health Care",
+    "industry": "Pharmaceuticals"
+  },
+  {
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "short_name": "Broadcom",
+    "aliases": [
+      "avgo",
+      "broadcom"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "BR",
+    "company": "Broadridge Financial Solutions",
+    "short_name": "Broadridge Financial Solutions",
+    "aliases": [
+      "br",
+      "broadridge financial solutions"
+    ],
+    "sector": "Industrials",
+    "industry": "Data Processing & Outsourced Services"
+  },
+  {
+    "ticker": "BRO",
+    "company": "Brown & Brown",
+    "short_name": "Brown & Brown",
+    "aliases": [
+      "bro",
+      "brown & brown"
+    ],
+    "sector": "Financials",
+    "industry": "Insurance Brokers"
+  },
+  {
+    "ticker": "BF.B",
+    "company": "Brown–Forman",
+    "short_name": "Brown–Forman",
+    "aliases": [
+      "bf.b",
+      "brown–forman"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Distillers & Vintners"
+  },
+  {
+    "ticker": "BLDR",
+    "company": "Builders FirstSource",
+    "short_name": "Builders FirstSource",
+    "aliases": [
+      "bldr",
+      "builders firstsource"
+    ],
+    "sector": "Industrials",
+    "industry": "Building Products"
+  },
+  {
+    "ticker": "BG",
+    "company": "Bunge Global",
+    "short_name": "Bunge Global",
+    "aliases": [
+      "bg",
+      "bunge global"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Agricultural Products & Services"
+  },
+  {
+    "ticker": "BXP",
+    "company": "BXP, Inc.",
+    "short_name": "BXP, Inc.",
+    "aliases": [
+      "bxp",
+      "bxp, inc."
+    ],
+    "sector": "Real Estate",
+    "industry": "Office REITs"
+  },
+  {
+    "ticker": "CHRW",
+    "company": "C.H. Robinson",
+    "short_name": "C.H. Robinson",
+    "aliases": [
+      "chrw",
+      "c.h. robinson"
+    ],
+    "sector": "Industrials",
+    "industry": "Air Freight & Logistics"
+  },
+  {
+    "ticker": "CDNS",
+    "company": "Cadence Design Systems",
+    "short_name": "Cadence Design Systems",
+    "aliases": [
+      "cdns",
+      "cadence design systems"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "CPT",
+    "company": "Camden Property Trust",
+    "short_name": "Camden Property Trust",
+    "aliases": [
+      "cpt",
+      "camden property trust"
+    ],
+    "sector": "Real Estate",
+    "industry": "Multi-Family Residential REITs"
+  },
+  {
+    "ticker": "CPB",
+    "company": "Campbell's Company (The)",
+    "short_name": "Campbell's Company (The)",
+    "aliases": [
+      "cpb",
+      "campbell's company (the)"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "COF",
+    "company": "Capital One",
+    "short_name": "Capital One",
+    "aliases": [
+      "cof",
+      "capital one"
+    ],
+    "sector": "Financials",
+    "industry": "Consumer Finance"
+  },
+  {
+    "ticker": "CAH",
+    "company": "Cardinal Health",
+    "short_name": "Cardinal Health",
+    "aliases": [
+      "cah",
+      "cardinal health"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Distributors"
+  },
+  {
+    "ticker": "CCL",
+    "company": "Carnival Corporation",
+    "short_name": "Carnival Corporation",
+    "aliases": [
+      "ccl",
+      "carnival corporation"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels, Resorts & Cruise Lines"
+  },
+  {
+    "ticker": "CARR",
+    "company": "Carrier Global",
+    "short_name": "Carrier Global",
+    "aliases": [
+      "carr",
+      "carrier global"
+    ],
+    "sector": "Industrials",
+    "industry": "Building Products"
+  },
+  {
+    "ticker": "CVNA",
+    "company": "Carvana",
+    "short_name": "Carvana",
+    "aliases": [
+      "cvna",
+      "carvana"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Automotive Retail"
+  },
+  {
+    "ticker": "CASY",
+    "company": "Casey's",
+    "short_name": "Casey's",
+    "aliases": [
+      "casy",
+      "casey's"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Food Retail"
+  },
+  {
+    "ticker": "CAT",
+    "company": "Caterpillar Inc.",
+    "short_name": "Caterpillar Inc.",
+    "aliases": [
+      "cat",
+      "caterpillar inc."
+    ],
+    "sector": "Industrials",
+    "industry": "Construction Machinery & Heavy Transportation Equipment"
+  },
+  {
+    "ticker": "CBOE",
+    "company": "Cboe Global Markets",
+    "short_name": "Cboe Global Markets",
+    "aliases": [
+      "cboe",
+      "cboe global markets"
+    ],
+    "sector": "Financials",
+    "industry": "Financial Exchanges & Data"
+  },
+  {
+    "ticker": "CBRE",
+    "company": "CBRE Group",
+    "short_name": "CBRE Group",
+    "aliases": [
+      "cbre",
+      "cbre group"
+    ],
+    "sector": "Real Estate",
+    "industry": "Real Estate Services"
+  },
+  {
+    "ticker": "CDW",
+    "company": "CDW Corporation",
+    "short_name": "CDW Corporation",
+    "aliases": [
+      "cdw",
+      "cdw corporation"
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Distributors"
+  },
+  {
+    "ticker": "COR",
+    "company": "Cencora",
+    "short_name": "Cencora",
+    "aliases": [
+      "cor",
+      "cencora"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Distributors"
+  },
+  {
+    "ticker": "CNC",
+    "company": "Centene Corporation",
+    "short_name": "Centene Corporation",
+    "aliases": [
+      "cnc",
+      "centene corporation"
+    ],
+    "sector": "Health Care",
+    "industry": "Managed Health Care"
+  },
+  {
+    "ticker": "CNP",
+    "company": "CenterPoint Energy",
+    "short_name": "CenterPoint Energy",
+    "aliases": [
+      "cnp",
+      "centerpoint energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "CF",
+    "company": "CF Industries",
+    "short_name": "CF Industries",
+    "aliases": [
+      "cf",
+      "cf industries"
+    ],
+    "sector": "Materials",
+    "industry": "Fertilizers & Agricultural Chemicals"
+  },
+  {
+    "ticker": "CRL",
+    "company": "Charles River Laboratories",
+    "short_name": "Charles River Laboratories",
+    "aliases": [
+      "crl",
+      "charles river laboratories"
+    ],
+    "sector": "Health Care",
+    "industry": "Life Sciences Tools & Services"
+  },
+  {
+    "ticker": "SCHW",
+    "company": "Charles Schwab Corporation",
+    "short_name": "Charles Schwab Corporation",
+    "aliases": [
+      "schw",
+      "charles schwab corporation"
+    ],
+    "sector": "Financials",
+    "industry": "Investment Banking & Brokerage"
+  },
+  {
+    "ticker": "CHTR",
+    "company": "Charter Communications",
+    "short_name": "Charter Communications",
+    "aliases": [
+      "chtr",
+      "charter communications"
+    ],
+    "sector": "Communication Services",
+    "industry": "Cable & Satellite"
+  },
+  {
+    "ticker": "CVX",
+    "company": "Chevron Corporation",
+    "short_name": "Chevron Corporation",
+    "aliases": [
+      "cvx",
+      "chevron corporation"
+    ],
+    "sector": "Energy",
+    "industry": "Integrated Oil & Gas"
+  },
+  {
+    "ticker": "CMG",
+    "company": "Chipotle Mexican Grill",
+    "short_name": "Chipotle Mexican Grill",
+    "aliases": [
+      "cmg",
+      "chipotle mexican grill"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Restaurants"
+  },
+  {
+    "ticker": "CB",
+    "company": "Chubb Limited",
+    "short_name": "Chubb Limited",
+    "aliases": [
+      "cb",
+      "chubb limited"
+    ],
+    "sector": "Financials",
+    "industry": "Property & Casualty Insurance"
+  },
+  {
+    "ticker": "CHD",
+    "company": "Church & Dwight",
+    "short_name": "Church & Dwight",
+    "aliases": [
+      "chd",
+      "church & dwight"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Household Products"
+  },
+  {
+    "ticker": "CIEN",
+    "company": "Ciena",
+    "short_name": "Ciena",
+    "aliases": [
+      "cien",
+      "ciena"
+    ],
+    "sector": "Information Technology",
+    "industry": "Communications Equipment"
+  },
+  {
+    "ticker": "CI",
+    "company": "Cigna",
+    "short_name": "Cigna",
+    "aliases": [
+      "ci",
+      "cigna"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Services"
+  },
+  {
+    "ticker": "CINF",
+    "company": "Cincinnati Financial",
+    "short_name": "Cincinnati Financial",
+    "aliases": [
+      "cinf",
+      "cincinnati financial"
+    ],
+    "sector": "Financials",
+    "industry": "Property & Casualty Insurance"
+  },
+  {
+    "ticker": "CTAS",
+    "company": "Cintas",
+    "short_name": "Cintas",
+    "aliases": [
+      "ctas",
+      "cintas"
+    ],
+    "sector": "Industrials",
+    "industry": "Diversified Support Services"
+  },
+  {
+    "ticker": "CSCO",
+    "company": "Cisco",
+    "short_name": "Cisco",
+    "aliases": [
+      "csco",
+      "cisco"
+    ],
+    "sector": "Information Technology",
+    "industry": "Communications Equipment"
+  },
+  {
+    "ticker": "C",
+    "company": "Citigroup",
+    "short_name": "Citigroup",
+    "aliases": [
+      "c",
+      "citigroup"
+    ],
+    "sector": "Financials",
+    "industry": "Diversified Banks"
+  },
+  {
+    "ticker": "CFG",
+    "company": "Citizens Financial Group",
+    "short_name": "Citizens Financial Group",
+    "aliases": [
+      "cfg",
+      "citizens financial group"
+    ],
+    "sector": "Financials",
+    "industry": "Regional Banks"
+  },
+  {
+    "ticker": "CLX",
+    "company": "Clorox",
+    "short_name": "Clorox",
+    "aliases": [
+      "clx",
+      "clorox"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Household Products"
+  },
+  {
+    "ticker": "CME",
+    "company": "CME Group",
+    "short_name": "CME Group",
+    "aliases": [
+      "cme",
+      "cme group"
+    ],
+    "sector": "Financials",
+    "industry": "Financial Exchanges & Data"
+  },
+  {
+    "ticker": "CMS",
+    "company": "CMS Energy",
+    "short_name": "CMS Energy",
+    "aliases": [
+      "cms",
+      "cms energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "KO",
+    "company": "Coca-Cola Company (The)",
+    "short_name": "Coca-Cola Company (The)",
+    "aliases": [
+      "ko",
+      "coca-cola company (the)"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Soft Drinks & Non-alcoholic Beverages"
+  },
+  {
+    "ticker": "CTSH",
+    "company": "Cognizant",
+    "short_name": "Cognizant",
+    "aliases": [
+      "ctsh",
+      "cognizant"
+    ],
+    "sector": "Information Technology",
+    "industry": "IT Consulting & Other Services"
+  },
+  {
+    "ticker": "COHR",
+    "company": "Coherent Corp.",
+    "short_name": "Coherent Corp.",
+    "aliases": [
+      "cohr",
+      "coherent corp."
+    ],
+    "sector": "Information Technology",
+    "industry": "Electronic Components"
+  },
+  {
+    "ticker": "COIN",
+    "company": "Coinbase",
+    "short_name": "Coinbase",
+    "aliases": [
+      "coin",
+      "coinbase"
+    ],
+    "sector": "Financials",
+    "industry": "Financial Exchanges & Data"
+  },
+  {
+    "ticker": "CL",
+    "company": "Colgate-Palmolive",
+    "short_name": "Colgate-Palmolive",
+    "aliases": [
+      "cl",
+      "colgate-palmolive"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Household Products"
+  },
+  {
+    "ticker": "CMCSA",
+    "company": "Comcast",
+    "short_name": "Comcast",
+    "aliases": [
+      "cmcsa",
+      "comcast"
+    ],
+    "sector": "Communication Services",
+    "industry": "Cable & Satellite"
+  },
+  {
+    "ticker": "FIX",
+    "company": "Comfort Systems USA",
+    "short_name": "Comfort Systems USA",
+    "aliases": [
+      "fix",
+      "comfort systems usa"
+    ],
+    "sector": "Industrials",
+    "industry": "Construction & Engineering"
+  },
+  {
+    "ticker": "CAG",
+    "company": "Conagra Brands",
+    "short_name": "Conagra Brands",
+    "aliases": [
+      "cag",
+      "conagra brands"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "COP",
+    "company": "ConocoPhillips",
+    "short_name": "ConocoPhillips",
+    "aliases": [
+      "cop",
+      "conocophillips"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "ticker": "ED",
+    "company": "Consolidated Edison",
+    "short_name": "Consolidated Edison",
+    "aliases": [
+      "ed",
+      "consolidated edison"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "STZ",
+    "company": "Constellation Brands",
+    "short_name": "Constellation Brands",
+    "aliases": [
+      "stz",
+      "constellation brands"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Distillers & Vintners"
+  },
+  {
+    "ticker": "CEG",
+    "company": "Constellation Energy",
+    "short_name": "Constellation Energy",
+    "aliases": [
+      "ceg",
+      "constellation energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "COO",
+    "company": "Cooper Companies (The)",
+    "short_name": "Cooper Companies (The)",
+    "aliases": [
+      "coo",
+      "cooper companies (the)"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Supplies"
+  },
+  {
+    "ticker": "CPRT",
+    "company": "Copart",
+    "short_name": "Copart",
+    "aliases": [
+      "cprt",
+      "copart"
+    ],
+    "sector": "Industrials",
+    "industry": "Diversified Support Services"
+  },
+  {
+    "ticker": "GLW",
+    "company": "Corning Inc.",
+    "short_name": "Corning Inc.",
+    "aliases": [
+      "glw",
+      "corning inc."
+    ],
+    "sector": "Information Technology",
+    "industry": "Electronic Components"
+  },
+  {
+    "ticker": "CPAY",
+    "company": "Corpay",
+    "short_name": "Corpay",
+    "aliases": [
+      "cpay",
+      "corpay"
+    ],
+    "sector": "Financials",
+    "industry": "Transaction & Payment Processing Services"
+  },
+  {
+    "ticker": "CTVA",
+    "company": "Corteva",
+    "short_name": "Corteva",
+    "aliases": [
+      "ctva",
+      "corteva"
+    ],
+    "sector": "Materials",
+    "industry": "Fertilizers & Agricultural Chemicals"
+  },
+  {
+    "ticker": "CSGP",
+    "company": "CoStar Group",
+    "short_name": "CoStar Group",
+    "aliases": [
+      "csgp",
+      "costar group"
+    ],
+    "sector": "Real Estate",
+    "industry": "Real Estate Services"
+  },
+  {
+    "ticker": "COST",
+    "company": "Costco",
+    "short_name": "Costco",
+    "aliases": [
+      "cost",
+      "costco"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Consumer Staples Merchandise Retail"
+  },
+  {
+    "ticker": "CRH",
+    "company": "CRH plc",
+    "short_name": "CRH plc",
+    "aliases": [
+      "crh",
+      "crh plc"
+    ],
+    "sector": "Materials",
+    "industry": "Construction Materials"
+  },
+  {
+    "ticker": "CRWD",
+    "company": "CrowdStrike",
+    "short_name": "CrowdStrike",
+    "aliases": [
+      "crwd",
+      "crowdstrike"
+    ],
+    "sector": "Information Technology",
+    "industry": "Systems Software"
+  },
+  {
+    "ticker": "CCI",
+    "company": "Crown Castle",
+    "short_name": "Crown Castle",
+    "aliases": [
+      "cci",
+      "crown castle"
+    ],
+    "sector": "Real Estate",
+    "industry": "Telecom Tower REITs"
+  },
+  {
+    "ticker": "CSX",
+    "company": "CSX Corporation",
+    "short_name": "CSX Corporation",
+    "aliases": [
+      "csx",
+      "csx corporation"
+    ],
+    "sector": "Industrials",
+    "industry": "Rail Transportation"
+  },
+  {
+    "ticker": "CMI",
+    "company": "Cummins",
+    "short_name": "Cummins",
+    "aliases": [
+      "cmi",
+      "cummins"
+    ],
+    "sector": "Industrials",
+    "industry": "Construction Machinery & Heavy Transportation Equipment"
+  },
+  {
+    "ticker": "CVS",
+    "company": "CVS Health",
+    "short_name": "CVS Health",
+    "aliases": [
+      "cvs",
+      "cvs health"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Services"
+  },
+  {
+    "ticker": "DHR",
+    "company": "Danaher Corporation",
+    "short_name": "Danaher Corporation",
+    "aliases": [
+      "dhr",
+      "danaher corporation"
+    ],
+    "sector": "Health Care",
+    "industry": "Life Sciences Tools & Services"
+  },
+  {
+    "ticker": "DRI",
+    "company": "Darden Restaurants",
+    "short_name": "Darden Restaurants",
+    "aliases": [
+      "dri",
+      "darden restaurants"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Restaurants"
+  },
+  {
+    "ticker": "DDOG",
+    "company": "Datadog",
+    "short_name": "Datadog",
+    "aliases": [
+      "ddog",
+      "datadog"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "DVA",
+    "company": "DaVita",
+    "short_name": "DaVita",
+    "aliases": [
+      "dva",
+      "davita"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Services"
+  },
+  {
+    "ticker": "DECK",
+    "company": "Deckers Brands",
+    "short_name": "Deckers Brands",
+    "aliases": [
+      "deck",
+      "deckers brands"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Footwear"
+  },
+  {
+    "ticker": "DE",
+    "company": "Deere & Company",
+    "short_name": "Deere & Company",
+    "aliases": [
+      "de",
+      "deere & company"
+    ],
+    "sector": "Industrials",
+    "industry": "Agricultural & Farm Machinery"
+  },
+  {
+    "ticker": "DELL",
+    "company": "Dell Technologies",
+    "short_name": "Dell Technologies",
+    "aliases": [
+      "dell",
+      "dell technologies"
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+    "ticker": "DAL",
+    "company": "Delta Air Lines",
+    "short_name": "Delta Air Lines",
+    "aliases": [
+      "dal",
+      "delta air lines"
+    ],
+    "sector": "Industrials",
+    "industry": "Passenger Airlines"
+  },
+  {
+    "ticker": "DVN",
+    "company": "Devon Energy",
+    "short_name": "Devon Energy",
+    "aliases": [
+      "dvn",
+      "devon energy"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "ticker": "DXCM",
+    "company": "Dexcom",
+    "short_name": "Dexcom",
+    "aliases": [
+      "dxcm",
+      "dexcom"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "FANG",
+    "company": "Diamondback Energy",
+    "short_name": "Diamondback Energy",
+    "aliases": [
+      "fang",
+      "diamondback energy"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "ticker": "DLR",
+    "company": "Digital Realty",
+    "short_name": "Digital Realty",
+    "aliases": [
+      "dlr",
+      "digital realty"
+    ],
+    "sector": "Real Estate",
+    "industry": "Data Center REITs"
+  },
+  {
+    "ticker": "DG",
+    "company": "Dollar General",
+    "short_name": "Dollar General",
+    "aliases": [
+      "dg",
+      "dollar general"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Consumer Staples Merchandise Retail"
+  },
+  {
+    "ticker": "DLTR",
+    "company": "Dollar Tree",
+    "short_name": "Dollar Tree",
+    "aliases": [
+      "dltr",
+      "dollar tree"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Consumer Staples Merchandise Retail"
+  },
+  {
+    "ticker": "D",
+    "company": "Dominion Energy",
+    "short_name": "Dominion Energy",
+    "aliases": [
+      "d",
+      "dominion energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "DPZ",
+    "company": "Domino's",
+    "short_name": "Domino's",
+    "aliases": [
+      "dpz",
+      "domino's"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Restaurants"
+  },
+  {
+    "ticker": "DASH",
+    "company": "DoorDash",
+    "short_name": "DoorDash",
+    "aliases": [
+      "dash",
+      "doordash"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Specialized Consumer Services"
+  },
+  {
+    "ticker": "DOV",
+    "company": "Dover Corporation",
+    "short_name": "Dover Corporation",
+    "aliases": [
+      "dov",
+      "dover corporation"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "DOW",
+    "company": "Dow Inc.",
+    "short_name": "Dow Inc.",
+    "aliases": [
+      "dow",
+      "dow inc."
+    ],
+    "sector": "Materials",
+    "industry": "Commodity Chemicals"
+  },
+  {
+    "ticker": "DHI",
+    "company": "D. R. Horton",
+    "short_name": "D. R. Horton",
+    "aliases": [
+      "dhi",
+      "d. r. horton"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Homebuilding"
+  },
+  {
+    "ticker": "DTE",
+    "company": "DTE Energy",
+    "short_name": "DTE Energy",
+    "aliases": [
+      "dte",
+      "dte energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "DUK",
+    "company": "Duke Energy",
+    "short_name": "Duke Energy",
+    "aliases": [
+      "duk",
+      "duke energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "DD",
+    "company": "DuPont",
+    "short_name": "DuPont",
+    "aliases": [
+      "dd",
+      "dupont"
+    ],
+    "sector": "Materials",
+    "industry": "Specialty Chemicals"
+  },
+  {
+    "ticker": "ETN",
+    "company": "Eaton Corporation",
+    "short_name": "Eaton Corporation",
+    "aliases": [
+      "etn",
+      "eaton corporation"
+    ],
+    "sector": "Industrials",
+    "industry": "Electrical Components & Equipment"
+  },
+  {
+    "ticker": "EBAY",
+    "company": "eBay Inc.",
+    "short_name": "eBay Inc.",
+    "aliases": [
+      "ebay",
+      "ebay inc."
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Broadline Retail"
+  },
+  {
+    "ticker": "SATS",
+    "company": "EchoStar",
+    "short_name": "EchoStar",
+    "aliases": [
+      "sats",
+      "echostar"
+    ],
+    "sector": "Communication Services",
+    "industry": "Wireless Telecommunication Services"
+  },
+  {
+    "ticker": "ECL",
+    "company": "Ecolab",
+    "short_name": "Ecolab",
+    "aliases": [
+      "ecl",
+      "ecolab"
+    ],
+    "sector": "Materials",
+    "industry": "Specialty Chemicals"
+  },
+  {
+    "ticker": "EIX",
+    "company": "Edison International",
+    "short_name": "Edison International",
+    "aliases": [
+      "eix",
+      "edison international"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "EW",
+    "company": "Edwards Lifesciences",
+    "short_name": "Edwards Lifesciences",
+    "aliases": [
+      "ew",
+      "edwards lifesciences"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "EA",
+    "company": "Electronic Arts",
+    "short_name": "Electronic Arts",
+    "aliases": [
+      "ea",
+      "electronic arts"
+    ],
+    "sector": "Communication Services",
+    "industry": "Interactive Home Entertainment"
+  },
+  {
+    "ticker": "ELV",
+    "company": "Elevance Health",
+    "short_name": "Elevance Health",
+    "aliases": [
+      "elv",
+      "elevance health"
+    ],
+    "sector": "Health Care",
+    "industry": "Managed Health Care"
+  },
+  {
+    "ticker": "EME",
+    "company": "Emcor",
+    "short_name": "Emcor",
+    "aliases": [
+      "eme",
+      "emcor"
+    ],
+    "sector": "Industrials",
+    "industry": "Construction & Engineering"
+  },
+  {
+    "ticker": "EMR",
+    "company": "Emerson Electric",
+    "short_name": "Emerson Electric",
+    "aliases": [
+      "emr",
+      "emerson electric"
+    ],
+    "sector": "Industrials",
+    "industry": "Electrical Components & Equipment"
+  },
+  {
+    "ticker": "ETR",
+    "company": "Entergy",
+    "short_name": "Entergy",
+    "aliases": [
+      "etr",
+      "entergy"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "EOG",
+    "company": "EOG Resources",
+    "short_name": "EOG Resources",
+    "aliases": [
+      "eog",
+      "eog resources"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "ticker": "EPAM",
+    "company": "EPAM Systems",
+    "short_name": "EPAM Systems",
+    "aliases": [
+      "epam",
+      "epam systems"
+    ],
+    "sector": "Information Technology",
+    "industry": "IT Consulting & Other Services"
+  },
+  {
+    "ticker": "EQT",
+    "company": "EQT Corporation",
+    "short_name": "EQT Corporation",
+    "aliases": [
+      "eqt",
+      "eqt corporation"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "ticker": "EFX",
+    "company": "Equifax",
+    "short_name": "Equifax",
+    "aliases": [
+      "efx",
+      "equifax"
+    ],
+    "sector": "Industrials",
+    "industry": "Research & Consulting Services"
+  },
+  {
+    "ticker": "EQIX",
+    "company": "Equinix",
+    "short_name": "Equinix",
+    "aliases": [
+      "eqix",
+      "equinix"
+    ],
+    "sector": "Real Estate",
+    "industry": "Data Center REITs"
+  },
+  {
+    "ticker": "EQR",
+    "company": "Equity Residential",
+    "short_name": "Equity Residential",
+    "aliases": [
+      "eqr",
+      "equity residential"
+    ],
+    "sector": "Real Estate",
+    "industry": "Multi-Family Residential REITs"
+  },
+  {
+    "ticker": "ERIE",
+    "company": "Erie Indemnity",
+    "short_name": "Erie Indemnity",
+    "aliases": [
+      "erie",
+      "erie indemnity"
+    ],
+    "sector": "Financials",
+    "industry": "Insurance Brokers"
+  },
+  {
+    "ticker": "ESS",
+    "company": "Essex Property Trust",
+    "short_name": "Essex Property Trust",
+    "aliases": [
+      "ess",
+      "essex property trust"
+    ],
+    "sector": "Real Estate",
+    "industry": "Multi-Family Residential REITs"
+  },
+  {
+    "ticker": "EL",
+    "company": "Estée Lauder Companies (The)",
+    "short_name": "Estée Lauder Companies (The)",
+    "aliases": [
+      "el",
+      "estée lauder companies (the)"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Personal Care Products"
+  },
+  {
+    "ticker": "EG",
+    "company": "Everest Group",
+    "short_name": "Everest Group",
+    "aliases": [
+      "eg",
+      "everest group"
+    ],
+    "sector": "Financials",
+    "industry": "Reinsurance"
+  },
+  {
+    "ticker": "EVRG",
+    "company": "Evergy",
+    "short_name": "Evergy",
+    "aliases": [
+      "evrg",
+      "evergy"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "ES",
+    "company": "Eversource Energy",
+    "short_name": "Eversource Energy",
+    "aliases": [
+      "es",
+      "eversource energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "EXC",
+    "company": "Exelon",
+    "short_name": "Exelon",
+    "aliases": [
+      "exc",
+      "exelon"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "EXE",
+    "company": "Expand Energy",
+    "short_name": "Expand Energy",
+    "aliases": [
+      "exe",
+      "expand energy"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "ticker": "EXPE",
+    "company": "Expedia Group",
+    "short_name": "Expedia Group",
+    "aliases": [
+      "expe",
+      "expedia group"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels, Resorts & Cruise Lines"
+  },
+  {
+    "ticker": "EXPD",
+    "company": "Expeditors International",
+    "short_name": "Expeditors International",
+    "aliases": [
+      "expd",
+      "expeditors international"
+    ],
+    "sector": "Industrials",
+    "industry": "Air Freight & Logistics"
+  },
+  {
+    "ticker": "EXR",
+    "company": "Extra Space Storage",
+    "short_name": "Extra Space Storage",
+    "aliases": [
+      "exr",
+      "extra space storage"
+    ],
+    "sector": "Real Estate",
+    "industry": "Self-Storage REITs"
+  },
+  {
+    "ticker": "XOM",
+    "company": "ExxonMobil",
+    "short_name": "ExxonMobil",
+    "aliases": [
+      "xom",
+      "exxonmobil"
+    ],
+    "sector": "Energy",
+    "industry": "Integrated Oil & Gas"
+  },
+  {
+    "ticker": "FFIV",
+    "company": "F5, Inc.",
+    "short_name": "F5, Inc.",
+    "aliases": [
+      "ffiv",
+      "f5, inc."
+    ],
+    "sector": "Information Technology",
+    "industry": "Communications Equipment"
+  },
+  {
+    "ticker": "FDS",
+    "company": "FactSet",
+    "short_name": "FactSet",
+    "aliases": [
+      "fds",
+      "factset"
+    ],
+    "sector": "Financials",
+    "industry": "Financial Exchanges & Data"
+  },
+  {
+    "ticker": "FICO",
+    "company": "Fair Isaac",
+    "short_name": "Fair Isaac",
+    "aliases": [
+      "fico",
+      "fair isaac"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "FAST",
+    "company": "Fastenal",
+    "short_name": "Fastenal",
+    "aliases": [
+      "fast",
+      "fastenal"
+    ],
+    "sector": "Industrials",
+    "industry": "Trading Companies & Distributors"
+  },
+  {
+    "ticker": "FRT",
+    "company": "Federal Realty Investment Trust",
+    "short_name": "Federal Realty Investment Trust",
+    "aliases": [
+      "frt",
+      "federal realty investment trust"
+    ],
+    "sector": "Real Estate",
+    "industry": "Retail REITs"
+  },
+  {
+    "ticker": "FDX",
+    "company": "FedEx",
+    "short_name": "FedEx",
+    "aliases": [
+      "fdx",
+      "fedex"
+    ],
+    "sector": "Industrials",
+    "industry": "Air Freight & Logistics"
+  },
+  {
+    "ticker": "FIS",
+    "company": "Fidelity National Information Services",
+    "short_name": "Fidelity National Information Services",
+    "aliases": [
+      "fis",
+      "fidelity national information services"
+    ],
+    "sector": "Financials",
+    "industry": "Transaction & Payment Processing Services"
+  },
+  {
+    "ticker": "FITB",
+    "company": "Fifth Third Bancorp",
+    "short_name": "Fifth Third Bancorp",
+    "aliases": [
+      "fitb",
+      "fifth third bancorp"
+    ],
+    "sector": "Financials",
+    "industry": "Regional Banks"
+  },
+  {
+    "ticker": "FSLR",
+    "company": "First Solar",
+    "short_name": "First Solar",
+    "aliases": [
+      "fslr",
+      "first solar"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "FE",
+    "company": "FirstEnergy",
+    "short_name": "FirstEnergy",
+    "aliases": [
+      "fe",
+      "firstenergy"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "FISV",
+    "company": "Fiserv",
+    "short_name": "Fiserv",
+    "aliases": [
+      "fisv",
+      "fiserv"
+    ],
+    "sector": "Financials",
+    "industry": "Transaction & Payment Processing Services"
+  },
+  {
+    "ticker": "F",
+    "company": "Ford Motor Company",
+    "short_name": "Ford Motor Company",
+    "aliases": [
+      "f",
+      "ford motor company"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Automobile Manufacturers"
+  },
+  {
+    "ticker": "FTNT",
+    "company": "Fortinet",
+    "short_name": "Fortinet",
+    "aliases": [
+      "ftnt",
+      "fortinet"
+    ],
+    "sector": "Information Technology",
+    "industry": "Systems Software"
+  },
+  {
+    "ticker": "FTV",
+    "company": "Fortive",
+    "short_name": "Fortive",
+    "aliases": [
+      "ftv",
+      "fortive"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "FOXA",
+    "company": "Fox Corporation (Class A)",
+    "short_name": "Fox Corporation (Class A)",
+    "aliases": [
+      "foxa",
+      "fox corporation (class a)"
+    ],
+    "sector": "Communication Services",
+    "industry": "Broadcasting"
+  },
+  {
+    "ticker": "FOX",
+    "company": "Fox Corporation (Class B)",
+    "short_name": "Fox Corporation (Class B)",
+    "aliases": [
+      "fox",
+      "fox corporation (class b)"
+    ],
+    "sector": "Communication Services",
+    "industry": "Broadcasting"
+  },
+  {
+    "ticker": "BEN",
+    "company": "Franklin Resources",
+    "short_name": "Franklin Resources",
+    "aliases": [
+      "ben",
+      "franklin resources"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "FCX",
+    "company": "Freeport-McMoRan",
+    "short_name": "Freeport-McMoRan",
+    "aliases": [
+      "fcx",
+      "freeport-mcmoran"
+    ],
+    "sector": "Materials",
+    "industry": "Copper"
+  },
+  {
+    "ticker": "GRMN",
+    "company": "Garmin",
+    "short_name": "Garmin",
+    "aliases": [
+      "grmn",
+      "garmin"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Consumer Electronics"
+  },
+  {
+    "ticker": "IT",
+    "company": "Gartner",
+    "short_name": "Gartner",
+    "aliases": [
+      "it",
+      "gartner"
+    ],
+    "sector": "Information Technology",
+    "industry": "IT Consulting & Other Services"
+  },
+  {
+    "ticker": "GE",
+    "company": "GE Aerospace",
+    "short_name": "GE Aerospace",
+    "aliases": [
+      "ge",
+      "ge aerospace"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "GEHC",
+    "company": "GE HealthCare",
+    "short_name": "GE HealthCare",
+    "aliases": [
+      "gehc",
+      "ge healthcare"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "GEV",
+    "company": "GE Vernova",
+    "short_name": "GE Vernova",
+    "aliases": [
+      "gev",
+      "ge vernova"
+    ],
+    "sector": "Industrials",
+    "industry": "Heavy Electrical Equipment"
+  },
+  {
+    "ticker": "GEN",
+    "company": "Gen Digital",
+    "short_name": "Gen Digital",
+    "aliases": [
+      "gen",
+      "gen digital"
+    ],
+    "sector": "Information Technology",
+    "industry": "Systems Software"
+  },
+  {
+    "ticker": "GNRC",
+    "company": "Generac",
+    "short_name": "Generac",
+    "aliases": [
+      "gnrc",
+      "generac"
+    ],
+    "sector": "Industrials",
+    "industry": "Electrical Components & Equipment"
+  },
+  {
+    "ticker": "GD",
+    "company": "General Dynamics",
+    "short_name": "General Dynamics",
+    "aliases": [
+      "gd",
+      "general dynamics"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "GIS",
+    "company": "General Mills",
+    "short_name": "General Mills",
+    "aliases": [
+      "gis",
+      "general mills"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "GM",
+    "company": "General Motors",
+    "short_name": "General Motors",
+    "aliases": [
+      "gm",
+      "general motors"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Automobile Manufacturers"
+  },
+  {
+    "ticker": "GPC",
+    "company": "Genuine Parts Company",
+    "short_name": "Genuine Parts Company",
+    "aliases": [
+      "gpc",
+      "genuine parts company"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Distributors"
+  },
+  {
+    "ticker": "GILD",
+    "company": "Gilead Sciences",
+    "short_name": "Gilead Sciences",
+    "aliases": [
+      "gild",
+      "gilead sciences"
+    ],
+    "sector": "Health Care",
+    "industry": "Biotechnology"
+  },
+  {
+    "ticker": "GPN",
+    "company": "Global Payments",
+    "short_name": "Global Payments",
+    "aliases": [
+      "gpn",
+      "global payments"
+    ],
+    "sector": "Financials",
+    "industry": "Transaction & Payment Processing Services"
+  },
+  {
+    "ticker": "GL",
+    "company": "Globe Life",
+    "short_name": "Globe Life",
+    "aliases": [
+      "gl",
+      "globe life"
+    ],
+    "sector": "Financials",
+    "industry": "Life & Health Insurance"
+  },
+  {
+    "ticker": "GDDY",
+    "company": "GoDaddy",
+    "short_name": "GoDaddy",
+    "aliases": [
+      "gddy",
+      "godaddy"
+    ],
+    "sector": "Information Technology",
+    "industry": "Internet Services & Infrastructure"
+  },
+  {
+    "ticker": "GS",
+    "company": "Goldman Sachs",
+    "short_name": "Goldman Sachs",
+    "aliases": [
+      "gs",
+      "goldman sachs"
+    ],
+    "sector": "Financials",
+    "industry": "Investment Banking & Brokerage"
+  },
+  {
+    "ticker": "HAL",
+    "company": "Halliburton",
+    "short_name": "Halliburton",
+    "aliases": [
+      "hal",
+      "halliburton"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Equipment & Services"
+  },
+  {
+    "ticker": "HIG",
+    "company": "Hartford (The)",
+    "short_name": "Hartford (The)",
+    "aliases": [
+      "hig",
+      "hartford (the)"
+    ],
+    "sector": "Financials",
+    "industry": "Property & Casualty Insurance"
+  },
+  {
+    "ticker": "HAS",
+    "company": "Hasbro",
+    "short_name": "Hasbro",
+    "aliases": [
+      "has",
+      "hasbro"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Leisure Products"
+  },
+  {
+    "ticker": "HCA",
+    "company": "HCA Healthcare",
+    "short_name": "HCA Healthcare",
+    "aliases": [
+      "hca",
+      "hca healthcare"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Facilities"
+  },
+  {
+    "ticker": "DOC",
+    "company": "Healthpeak Properties",
+    "short_name": "Healthpeak Properties",
+    "aliases": [
+      "doc",
+      "healthpeak properties"
+    ],
+    "sector": "Real Estate",
+    "industry": "Health Care REITs"
+  },
+  {
+    "ticker": "HSIC",
+    "company": "Henry Schein",
+    "short_name": "Henry Schein",
+    "aliases": [
+      "hsic",
+      "henry schein"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Distributors"
+  },
+  {
+    "ticker": "HSY",
+    "company": "Hershey Company (The)",
+    "short_name": "Hershey Company (The)",
+    "aliases": [
+      "hsy",
+      "hershey company (the)"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "HPE",
+    "company": "Hewlett Packard Enterprise",
+    "short_name": "Hewlett Packard Enterprise",
+    "aliases": [
+      "hpe",
+      "hewlett packard enterprise"
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+    "ticker": "HLT",
+    "company": "Hilton Worldwide",
+    "short_name": "Hilton Worldwide",
+    "aliases": [
+      "hlt",
+      "hilton worldwide"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels, Resorts & Cruise Lines"
+  },
+  {
+    "ticker": "HD",
+    "company": "Home Depot (The)",
+    "short_name": "Home Depot (The)",
+    "aliases": [
+      "hd",
+      "home depot (the)"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Home Improvement Retail"
+  },
+  {
+    "ticker": "HON",
+    "company": "Honeywell",
+    "short_name": "Honeywell",
+    "aliases": [
+      "hon",
+      "honeywell"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Conglomerates"
+  },
+  {
+    "ticker": "HRL",
+    "company": "Hormel Foods",
+    "short_name": "Hormel Foods",
+    "aliases": [
+      "hrl",
+      "hormel foods"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "HST",
+    "company": "Host Hotels & Resorts",
+    "short_name": "Host Hotels & Resorts",
+    "aliases": [
+      "hst",
+      "host hotels & resorts"
+    ],
+    "sector": "Real Estate",
+    "industry": "Hotel & Resort REITs"
+  },
+  {
+    "ticker": "HWM",
+    "company": "Howmet Aerospace",
+    "short_name": "Howmet Aerospace",
+    "aliases": [
+      "hwm",
+      "howmet aerospace"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "HPQ",
+    "company": "HP Inc.",
+    "short_name": "HP Inc.",
+    "aliases": [
+      "hpq",
+      "hp inc."
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+    "ticker": "HUBB",
+    "company": "Hubbell Incorporated",
+    "short_name": "Hubbell Incorporated",
+    "aliases": [
+      "hubb",
+      "hubbell incorporated"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "HUM",
+    "company": "Humana",
+    "short_name": "Humana",
+    "aliases": [
+      "hum",
+      "humana"
+    ],
+    "sector": "Health Care",
+    "industry": "Managed Health Care"
+  },
+  {
+    "ticker": "HBAN",
+    "company": "Huntington Bancshares",
+    "short_name": "Huntington Bancshares",
+    "aliases": [
+      "hban",
+      "huntington bancshares"
+    ],
+    "sector": "Financials",
+    "industry": "Regional Banks"
+  },
+  {
+    "ticker": "HII",
+    "company": "Huntington Ingalls Industries",
+    "short_name": "Huntington Ingalls Industries",
+    "aliases": [
+      "hii",
+      "huntington ingalls industries"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "IBM",
+    "company": "IBM",
+    "short_name": "IBM",
+    "aliases": [
+      "ibm",
+      "ibm"
+    ],
+    "sector": "Information Technology",
+    "industry": "IT Consulting & Other Services"
+  },
+  {
+    "ticker": "IEX",
+    "company": "IDEX Corporation",
+    "short_name": "IDEX Corporation",
+    "aliases": [
+      "iex",
+      "idex corporation"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "IDXX",
+    "company": "Idexx Laboratories",
+    "short_name": "Idexx Laboratories",
+    "aliases": [
+      "idxx",
+      "idexx laboratories"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "ITW",
+    "company": "Illinois Tool Works",
+    "short_name": "Illinois Tool Works",
+    "aliases": [
+      "itw",
+      "illinois tool works"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "INCY",
+    "company": "Incyte",
+    "short_name": "Incyte",
+    "aliases": [
+      "incy",
+      "incyte"
+    ],
+    "sector": "Health Care",
+    "industry": "Biotechnology"
+  },
+  {
+    "ticker": "IR",
+    "company": "Ingersoll Rand",
+    "short_name": "Ingersoll Rand",
+    "aliases": [
+      "ir",
+      "ingersoll rand"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "PODD",
+    "company": "Insulet Corporation",
+    "short_name": "Insulet Corporation",
+    "aliases": [
+      "podd",
+      "insulet corporation"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "INTC",
+    "company": "Intel",
+    "short_name": "Intel",
+    "aliases": [
+      "intc",
+      "intel"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "IBKR",
+    "company": "Interactive Brokers",
+    "short_name": "Interactive Brokers",
+    "aliases": [
+      "ibkr",
+      "interactive brokers"
+    ],
+    "sector": "Financials",
+    "industry": "Investment Banking & Brokerage"
+  },
+  {
+    "ticker": "ICE",
+    "company": "Intercontinental Exchange",
+    "short_name": "Intercontinental Exchange",
+    "aliases": [
+      "ice",
+      "intercontinental exchange"
+    ],
+    "sector": "Financials",
+    "industry": "Financial Exchanges & Data"
+  },
+  {
+    "ticker": "IFF",
+    "company": "International Flavors & Fragrances",
+    "short_name": "International Flavors & Fragrances",
+    "aliases": [
+      "iff",
+      "international flavors & fragrances"
+    ],
+    "sector": "Materials",
+    "industry": "Specialty Chemicals"
+  },
+  {
+    "ticker": "IP",
+    "company": "International Paper",
+    "short_name": "International Paper",
+    "aliases": [
+      "ip",
+      "international paper"
+    ],
+    "sector": "Materials",
+    "industry": "Paper & Plastic Packaging Products & Materials"
+  },
+  {
+    "ticker": "INTU",
+    "company": "Intuit",
+    "short_name": "Intuit",
+    "aliases": [
+      "intu",
+      "intuit"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "ISRG",
+    "company": "Intuitive Surgical",
+    "short_name": "Intuitive Surgical",
+    "aliases": [
+      "isrg",
+      "intuitive surgical"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "IVZ",
+    "company": "Invesco",
+    "short_name": "Invesco",
+    "aliases": [
+      "ivz",
+      "invesco"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "INVH",
+    "company": "Invitation Homes",
+    "short_name": "Invitation Homes",
+    "aliases": [
+      "invh",
+      "invitation homes"
+    ],
+    "sector": "Real Estate",
+    "industry": "Single-Family Residential REITs"
+  },
+  {
+    "ticker": "IQV",
+    "company": "IQVIA",
+    "short_name": "IQVIA",
+    "aliases": [
+      "iqv",
+      "iqvia"
+    ],
+    "sector": "Health Care",
+    "industry": "Life Sciences Tools & Services"
+  },
+  {
+    "ticker": "IRM",
+    "company": "Iron Mountain",
+    "short_name": "Iron Mountain",
+    "aliases": [
+      "irm",
+      "iron mountain"
+    ],
+    "sector": "Real Estate",
+    "industry": "Other Specialized REITs"
+  },
+  {
+    "ticker": "JBHT",
+    "company": "J.B. Hunt",
+    "short_name": "J.B. Hunt",
+    "aliases": [
+      "jbht",
+      "j.b. hunt"
+    ],
+    "sector": "Industrials",
+    "industry": "Cargo Ground Transportation"
+  },
+  {
+    "ticker": "JBL",
+    "company": "Jabil",
+    "short_name": "Jabil",
+    "aliases": [
+      "jbl",
+      "jabil"
+    ],
+    "sector": "Information Technology",
+    "industry": "Electronic Manufacturing Services"
+  },
+  {
+    "ticker": "JKHY",
+    "company": "Jack Henry & Associates",
+    "short_name": "Jack Henry & Associates",
+    "aliases": [
+      "jkhy",
+      "jack henry & associates"
+    ],
+    "sector": "Financials",
+    "industry": "Transaction & Payment Processing Services"
+  },
+  {
+    "ticker": "J",
+    "company": "Jacobs Solutions",
+    "short_name": "Jacobs Solutions",
+    "aliases": [
+      "j",
+      "jacobs solutions"
+    ],
+    "sector": "Industrials",
+    "industry": "Construction & Engineering"
+  },
+  {
+    "ticker": "JNJ",
+    "company": "Johnson & Johnson",
+    "short_name": "Johnson & Johnson",
+    "aliases": [
+      "jnj",
+      "johnson & johnson"
+    ],
+    "sector": "Health Care",
+    "industry": "Pharmaceuticals"
+  },
+  {
+    "ticker": "JCI",
+    "company": "Johnson Controls",
+    "short_name": "Johnson Controls",
+    "aliases": [
+      "jci",
+      "johnson controls"
+    ],
+    "sector": "Industrials",
+    "industry": "Building Products"
+  },
+  {
+    "ticker": "JPM",
+    "company": "JPMorgan Chase",
+    "short_name": "JPMorgan Chase",
+    "aliases": [
+      "jpm",
+      "jpmorgan chase"
+    ],
+    "sector": "Financials",
+    "industry": "Diversified Banks"
+  },
+  {
+    "ticker": "KVUE",
+    "company": "Kenvue",
+    "short_name": "Kenvue",
+    "aliases": [
+      "kvue",
+      "kenvue"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Personal Care Products"
+  },
+  {
+    "ticker": "KDP",
+    "company": "Keurig Dr Pepper",
+    "short_name": "Keurig Dr Pepper",
+    "aliases": [
+      "kdp",
+      "keurig dr pepper"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Soft Drinks & Non-alcoholic Beverages"
+  },
+  {
+    "ticker": "KEY",
+    "company": "KeyCorp",
+    "short_name": "KeyCorp",
+    "aliases": [
+      "key",
+      "keycorp"
+    ],
+    "sector": "Financials",
+    "industry": "Regional Banks"
+  },
+  {
+    "ticker": "KEYS",
+    "company": "Keysight Technologies",
+    "short_name": "Keysight Technologies",
+    "aliases": [
+      "keys",
+      "keysight technologies"
+    ],
+    "sector": "Information Technology",
+    "industry": "Electronic Equipment & Instruments"
+  },
+  {
+    "ticker": "KMB",
+    "company": "Kimberly-Clark",
+    "short_name": "Kimberly-Clark",
+    "aliases": [
+      "kmb",
+      "kimberly-clark"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Household Products"
+  },
+  {
+    "ticker": "KIM",
+    "company": "Kimco Realty",
+    "short_name": "Kimco Realty",
+    "aliases": [
+      "kim",
+      "kimco realty"
+    ],
+    "sector": "Real Estate",
+    "industry": "Retail REITs"
+  },
+  {
+    "ticker": "KMI",
+    "company": "Kinder Morgan",
+    "short_name": "Kinder Morgan",
+    "aliases": [
+      "kmi",
+      "kinder morgan"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Storage & Transportation"
+  },
+  {
+    "ticker": "KKR",
+    "company": "KKR & Co.",
+    "short_name": "KKR & Co.",
+    "aliases": [
+      "kkr",
+      "kkr & co."
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "KLAC",
+    "company": "KLA Corporation",
+    "short_name": "KLA Corporation",
+    "aliases": [
+      "klac",
+      "kla corporation"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductor Materials & Equipment"
+  },
+  {
+    "ticker": "KHC",
+    "company": "Kraft Heinz",
+    "short_name": "Kraft Heinz",
+    "aliases": [
+      "khc",
+      "kraft heinz"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "KR",
+    "company": "Kroger",
+    "short_name": "Kroger",
+    "aliases": [
+      "kr",
+      "kroger"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Food Retail"
+  },
+  {
+    "ticker": "LHX",
+    "company": "L3Harris",
+    "short_name": "L3Harris",
+    "aliases": [
+      "lhx",
+      "l3harris"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "LH",
+    "company": "Labcorp",
+    "short_name": "Labcorp",
+    "aliases": [
+      "lh",
+      "labcorp"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Services"
+  },
+  {
+    "ticker": "LRCX",
+    "company": "Lam Research",
+    "short_name": "Lam Research",
+    "aliases": [
+      "lrcx",
+      "lam research"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductor Materials & Equipment"
+  },
+  {
+    "ticker": "LVS",
+    "company": "Las Vegas Sands",
+    "short_name": "Las Vegas Sands",
+    "aliases": [
+      "lvs",
+      "las vegas sands"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Casinos & Gaming"
+  },
+  {
+    "ticker": "LDOS",
+    "company": "Leidos",
+    "short_name": "Leidos",
+    "aliases": [
+      "ldos",
+      "leidos"
+    ],
+    "sector": "Industrials",
+    "industry": "Diversified Support Services"
+  },
+  {
+    "ticker": "LEN",
+    "company": "Lennar",
+    "short_name": "Lennar",
+    "aliases": [
+      "len",
+      "lennar"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Homebuilding"
+  },
+  {
+    "ticker": "LII",
+    "company": "Lennox International",
+    "short_name": "Lennox International",
+    "aliases": [
+      "lii",
+      "lennox international"
+    ],
+    "sector": "Industrials",
+    "industry": "Building Products"
+  },
+  {
+    "ticker": "LLY",
+    "company": "Lilly (Eli)",
+    "short_name": "Lilly (Eli)",
+    "aliases": [
+      "lly",
+      "lilly (eli)"
+    ],
+    "sector": "Health Care",
+    "industry": "Pharmaceuticals"
+  },
+  {
+    "ticker": "LIN",
+    "company": "Linde plc",
+    "short_name": "Linde plc",
+    "aliases": [
+      "lin",
+      "linde plc"
+    ],
+    "sector": "Materials",
+    "industry": "Industrial Gases"
+  },
+  {
+    "ticker": "LYV",
+    "company": "Live Nation Entertainment",
+    "short_name": "Live Nation Entertainment",
+    "aliases": [
+      "lyv",
+      "live nation entertainment"
+    ],
+    "sector": "Communication Services",
+    "industry": "Movies & Entertainment"
+  },
+  {
+    "ticker": "LMT",
+    "company": "Lockheed Martin",
+    "short_name": "Lockheed Martin",
+    "aliases": [
+      "lmt",
+      "lockheed martin"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "L",
+    "company": "Loews Corporation",
+    "short_name": "Loews Corporation",
+    "aliases": [
+      "l",
+      "loews corporation"
+    ],
+    "sector": "Financials",
+    "industry": "Multi-line Insurance"
+  },
+  {
+    "ticker": "LOW",
+    "company": "Lowe's",
+    "short_name": "Lowe's",
+    "aliases": [
+      "low",
+      "lowe's"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Home Improvement Retail"
+  },
+  {
+    "ticker": "LULU",
+    "company": "Lululemon Athletica",
+    "short_name": "Lululemon Athletica",
+    "aliases": [
+      "lulu",
+      "lululemon athletica"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Apparel, Accessories & Luxury Goods"
+  },
+  {
+    "ticker": "LITE",
+    "company": "Lumentum",
+    "short_name": "Lumentum",
+    "aliases": [
+      "lite",
+      "lumentum"
+    ],
+    "sector": "Information Technology",
+    "industry": "Communications Equipment"
+  },
+  {
+    "ticker": "LYB",
+    "company": "LyondellBasell",
+    "short_name": "LyondellBasell",
+    "aliases": [
+      "lyb",
+      "lyondellbasell"
+    ],
+    "sector": "Materials",
+    "industry": "Specialty Chemicals"
+  },
+  {
+    "ticker": "MTB",
+    "company": "M&T Bank",
+    "short_name": "M&T Bank",
+    "aliases": [
+      "mtb",
+      "m&t bank"
+    ],
+    "sector": "Financials",
+    "industry": "Regional Banks"
+  },
+  {
+    "ticker": "MPC",
+    "company": "Marathon Petroleum",
+    "short_name": "Marathon Petroleum",
+    "aliases": [
+      "mpc",
+      "marathon petroleum"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing"
+  },
+  {
+    "ticker": "MAR",
+    "company": "Marriott International",
+    "short_name": "Marriott International",
+    "aliases": [
+      "mar",
+      "marriott international"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels, Resorts & Cruise Lines"
+  },
+  {
+    "ticker": "MRSH",
+    "company": "Marsh McLennan",
+    "short_name": "Marsh McLennan",
+    "aliases": [
+      "mrsh",
+      "marsh mclennan"
+    ],
+    "sector": "Financials",
+    "industry": "Insurance Brokers"
+  },
+  {
+    "ticker": "MLM",
+    "company": "Martin Marietta Materials",
+    "short_name": "Martin Marietta Materials",
+    "aliases": [
+      "mlm",
+      "martin marietta materials"
+    ],
+    "sector": "Materials",
+    "industry": "Construction Materials"
+  },
+  {
+    "ticker": "MAS",
+    "company": "Masco",
+    "short_name": "Masco",
+    "aliases": [
+      "mas",
+      "masco"
+    ],
+    "sector": "Industrials",
+    "industry": "Building Products"
+  },
+  {
+    "ticker": "MA",
+    "company": "Mastercard",
+    "short_name": "Mastercard",
+    "aliases": [
+      "ma",
+      "mastercard"
+    ],
+    "sector": "Financials",
+    "industry": "Transaction & Payment Processing Services"
+  },
+  {
+    "ticker": "MKC",
+    "company": "McCormick & Company",
+    "short_name": "McCormick & Company",
+    "aliases": [
+      "mkc",
+      "mccormick & company"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "MCD",
+    "company": "McDonald's",
+    "short_name": "McDonald's",
+    "aliases": [
+      "mcd",
+      "mcdonald's"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Restaurants"
+  },
+  {
+    "ticker": "MCK",
+    "company": "McKesson Corporation",
+    "short_name": "McKesson Corporation",
+    "aliases": [
+      "mck",
+      "mckesson corporation"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Distributors"
+  },
+  {
+    "ticker": "MDT",
+    "company": "Medtronic",
+    "short_name": "Medtronic",
+    "aliases": [
+      "mdt",
+      "medtronic"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "MRK",
+    "company": "Merck & Co.",
+    "short_name": "Merck & Co.",
+    "aliases": [
+      "mrk",
+      "merck & co."
+    ],
+    "sector": "Health Care",
+    "industry": "Pharmaceuticals"
+  },
+  {
+    "ticker": "META",
+    "company": "Meta Platforms",
+    "short_name": "Meta Platforms",
+    "aliases": [
+      "meta",
+      "meta platforms"
+    ],
+    "sector": "Communication Services",
+    "industry": "Interactive Media & Services"
+  },
+  {
+    "ticker": "MET",
+    "company": "MetLife",
+    "short_name": "MetLife",
+    "aliases": [
+      "met",
+      "metlife"
+    ],
+    "sector": "Financials",
+    "industry": "Life & Health Insurance"
+  },
+  {
+    "ticker": "MTD",
+    "company": "Mettler Toledo",
+    "short_name": "Mettler Toledo",
+    "aliases": [
+      "mtd",
+      "mettler toledo"
+    ],
+    "sector": "Health Care",
+    "industry": "Life Sciences Tools & Services"
+  },
+  {
+    "ticker": "MGM",
+    "company": "MGM Resorts",
+    "short_name": "MGM Resorts",
+    "aliases": [
+      "mgm",
+      "mgm resorts"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Casinos & Gaming"
+  },
+  {
+    "ticker": "MCHP",
+    "company": "Microchip Technology",
+    "short_name": "Microchip Technology",
+    "aliases": [
+      "mchp",
+      "microchip technology"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "MU",
+    "company": "Micron Technology",
+    "short_name": "Micron Technology",
+    "aliases": [
+      "mu",
+      "micron technology"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "short_name": "Microsoft",
+    "aliases": [
+      "msft",
+      "microsoft"
+    ],
+    "sector": "Information Technology",
+    "industry": "Systems Software"
+  },
+  {
+    "ticker": "MAA",
+    "company": "Mid-America Apartment Communities",
+    "short_name": "Mid-America Apartment Communities",
+    "aliases": [
+      "maa",
+      "mid-america apartment communities"
+    ],
+    "sector": "Real Estate",
+    "industry": "Multi-Family Residential REITs"
+  },
+  {
+    "ticker": "MRNA",
+    "company": "Moderna",
+    "short_name": "Moderna",
+    "aliases": [
+      "mrna",
+      "moderna"
+    ],
+    "sector": "Health Care",
+    "industry": "Biotechnology"
+  },
+  {
+    "ticker": "TAP",
+    "company": "Molson Coors Beverage Company",
+    "short_name": "Molson Coors Beverage Company",
+    "aliases": [
+      "tap",
+      "molson coors beverage company"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Brewers"
+  },
+  {
+    "ticker": "MDLZ",
+    "company": "Mondelez International",
+    "short_name": "Mondelez International",
+    "aliases": [
+      "mdlz",
+      "mondelez international"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "MPWR",
+    "company": "Monolithic Power Systems",
+    "short_name": "Monolithic Power Systems",
+    "aliases": [
+      "mpwr",
+      "monolithic power systems"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "MNST",
+    "company": "Monster Beverage",
+    "short_name": "Monster Beverage",
+    "aliases": [
+      "mnst",
+      "monster beverage"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Soft Drinks & Non-alcoholic Beverages"
+  },
+  {
+    "ticker": "MCO",
+    "company": "Moody's Corporation",
+    "short_name": "Moody's Corporation",
+    "aliases": [
+      "mco",
+      "moody's corporation"
+    ],
+    "sector": "Financials",
+    "industry": "Financial Exchanges & Data"
+  },
+  {
+    "ticker": "MS",
+    "company": "Morgan Stanley",
+    "short_name": "Morgan Stanley",
+    "aliases": [
+      "ms",
+      "morgan stanley"
+    ],
+    "sector": "Financials",
+    "industry": "Investment Banking & Brokerage"
+  },
+  {
+    "ticker": "MOS",
+    "company": "Mosaic Company (The)",
+    "short_name": "Mosaic Company (The)",
+    "aliases": [
+      "mos",
+      "mosaic company (the)"
+    ],
+    "sector": "Materials",
+    "industry": "Fertilizers & Agricultural Chemicals"
+  },
+  {
+    "ticker": "MSI",
+    "company": "Motorola Solutions",
+    "short_name": "Motorola Solutions",
+    "aliases": [
+      "msi",
+      "motorola solutions"
+    ],
+    "sector": "Information Technology",
+    "industry": "Communications Equipment"
+  },
+  {
+    "ticker": "MSCI",
+    "company": "MSCI Inc.",
+    "short_name": "MSCI Inc.",
+    "aliases": [
+      "msci",
+      "msci inc."
+    ],
+    "sector": "Financials",
+    "industry": "Financial Exchanges & Data"
+  },
+  {
+    "ticker": "NDAQ",
+    "company": "Nasdaq, Inc.",
+    "short_name": "Nasdaq, Inc.",
+    "aliases": [
+      "ndaq",
+      "nasdaq, inc."
+    ],
+    "sector": "Financials",
+    "industry": "Financial Exchanges & Data"
+  },
+  {
+    "ticker": "NTAP",
+    "company": "NetApp",
+    "short_name": "NetApp",
+    "aliases": [
+      "ntap",
+      "netapp"
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+    "ticker": "NFLX",
+    "company": "Netflix",
+    "short_name": "Netflix",
+    "aliases": [
+      "nflx",
+      "netflix"
+    ],
+    "sector": "Communication Services",
+    "industry": "Movies & Entertainment"
+  },
+  {
+    "ticker": "NEM",
+    "company": "Newmont",
+    "short_name": "Newmont",
+    "aliases": [
+      "nem",
+      "newmont"
+    ],
+    "sector": "Materials",
+    "industry": "Gold"
+  },
+  {
+    "ticker": "NWSA",
+    "company": "News Corp (Class A)",
+    "short_name": "News Corp (Class A)",
+    "aliases": [
+      "nwsa",
+      "news corp (class a)"
+    ],
+    "sector": "Communication Services",
+    "industry": "Publishing"
+  },
+  {
+    "ticker": "NWS",
+    "company": "News Corp (Class B)",
+    "short_name": "News Corp (Class B)",
+    "aliases": [
+      "nws",
+      "news corp (class b)"
+    ],
+    "sector": "Communication Services",
+    "industry": "Publishing"
+  },
+  {
+    "ticker": "NEE",
+    "company": "NextEra Energy",
+    "short_name": "NextEra Energy",
+    "aliases": [
+      "nee",
+      "nextera energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "NKE",
+    "company": "Nike, Inc.",
+    "short_name": "Nike, Inc.",
+    "aliases": [
+      "nke",
+      "nike, inc."
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Apparel, Accessories & Luxury Goods"
+  },
+  {
+    "ticker": "NI",
+    "company": "NiSource",
+    "short_name": "NiSource",
+    "aliases": [
+      "ni",
+      "nisource"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "NDSN",
+    "company": "Nordson Corporation",
+    "short_name": "Nordson Corporation",
+    "aliases": [
+      "ndsn",
+      "nordson corporation"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "NSC",
+    "company": "Norfolk Southern",
+    "short_name": "Norfolk Southern",
+    "aliases": [
+      "nsc",
+      "norfolk southern"
+    ],
+    "sector": "Industrials",
+    "industry": "Rail Transportation"
+  },
+  {
+    "ticker": "NTRS",
+    "company": "Northern Trust",
+    "short_name": "Northern Trust",
+    "aliases": [
+      "ntrs",
+      "northern trust"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "NOC",
+    "company": "Northrop Grumman",
+    "short_name": "Northrop Grumman",
+    "aliases": [
+      "noc",
+      "northrop grumman"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "NCLH",
+    "company": "Norwegian Cruise Line Holdings",
+    "short_name": "Norwegian Cruise Line Holdings",
+    "aliases": [
+      "nclh",
+      "norwegian cruise line holdings"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels, Resorts & Cruise Lines"
+  },
+  {
+    "ticker": "NRG",
+    "company": "NRG Energy",
+    "short_name": "NRG Energy",
+    "aliases": [
+      "nrg",
+      "nrg energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Independent Power Producers & Energy Traders"
+  },
+  {
+    "ticker": "NUE",
+    "company": "Nucor",
+    "short_name": "Nucor",
+    "aliases": [
+      "nue",
+      "nucor"
+    ],
+    "sector": "Materials",
+    "industry": "Steel"
+  },
+  {
+    "ticker": "NVDA",
+    "company": "Nvidia",
+    "short_name": "Nvidia",
+    "aliases": [
+      "nvda",
+      "nvidia"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "NVR",
+    "company": "NVR, Inc.",
+    "short_name": "NVR, Inc.",
+    "aliases": [
+      "nvr",
+      "nvr, inc."
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Homebuilding"
+  },
+  {
+    "ticker": "NXPI",
+    "company": "NXP Semiconductors",
+    "short_name": "NXP Semiconductors",
+    "aliases": [
+      "nxpi",
+      "nxp semiconductors"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "ORLY",
+    "company": "O’Reilly Automotive",
+    "short_name": "O’Reilly Automotive",
+    "aliases": [
+      "orly",
+      "o’reilly automotive"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Automotive Retail"
+  },
+  {
+    "ticker": "OXY",
+    "company": "Occidental Petroleum",
+    "short_name": "Occidental Petroleum",
+    "aliases": [
+      "oxy",
+      "occidental petroleum"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "ticker": "ODFL",
+    "company": "Old Dominion",
+    "short_name": "Old Dominion",
+    "aliases": [
+      "odfl",
+      "old dominion"
+    ],
+    "sector": "Industrials",
+    "industry": "Cargo Ground Transportation"
+  },
+  {
+    "ticker": "OMC",
+    "company": "Omnicom Group",
+    "short_name": "Omnicom Group",
+    "aliases": [
+      "omc",
+      "omnicom group"
+    ],
+    "sector": "Communication Services",
+    "industry": "Advertising"
+  },
+  {
+    "ticker": "ON",
+    "company": "ON Semiconductor",
+    "short_name": "ON Semiconductor",
+    "aliases": [
+      "on",
+      "on semiconductor"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "OKE",
+    "company": "Oneok",
+    "short_name": "Oneok",
+    "aliases": [
+      "oke",
+      "oneok"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Storage & Transportation"
+  },
+  {
+    "ticker": "ORCL",
+    "company": "Oracle Corporation",
+    "short_name": "Oracle Corporation",
+    "aliases": [
+      "orcl",
+      "oracle corporation"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "OTIS",
+    "company": "Otis Worldwide",
+    "short_name": "Otis Worldwide",
+    "aliases": [
+      "otis",
+      "otis worldwide"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "PCAR",
+    "company": "Paccar",
+    "short_name": "Paccar",
+    "aliases": [
+      "pcar",
+      "paccar"
+    ],
+    "sector": "Industrials",
+    "industry": "Construction Machinery & Heavy Transportation Equipment"
+  },
+  {
+    "ticker": "PKG",
+    "company": "Packaging Corporation of America",
+    "short_name": "Packaging Corporation of America",
+    "aliases": [
+      "pkg",
+      "packaging corporation of america"
+    ],
+    "sector": "Materials",
+    "industry": "Paper & Plastic Packaging Products & Materials"
+  },
+  {
+    "ticker": "PLTR",
+    "company": "Palantir Technologies",
+    "short_name": "Palantir Technologies",
+    "aliases": [
+      "pltr",
+      "palantir technologies"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "PANW",
+    "company": "Palo Alto Networks",
+    "short_name": "Palo Alto Networks",
+    "aliases": [
+      "panw",
+      "palo alto networks"
+    ],
+    "sector": "Information Technology",
+    "industry": "Systems Software"
+  },
+  {
+    "ticker": "PSKY",
+    "company": "Paramount Skydance Corporation",
+    "short_name": "Paramount Skydance Corporation",
+    "aliases": [
+      "psky",
+      "paramount skydance corporation"
+    ],
+    "sector": "Communication Services",
+    "industry": "Movies & Entertainment"
+  },
+  {
+    "ticker": "PH",
+    "company": "Parker Hannifin",
+    "short_name": "Parker Hannifin",
+    "aliases": [
+      "ph",
+      "parker hannifin"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "PAYX",
+    "company": "Paychex",
+    "short_name": "Paychex",
+    "aliases": [
+      "payx",
+      "paychex"
+    ],
+    "sector": "Industrials",
+    "industry": "Human Resource & Employment Services"
+  },
+  {
+    "ticker": "PYPL",
+    "company": "PayPal",
+    "short_name": "PayPal",
+    "aliases": [
+      "pypl",
+      "paypal"
+    ],
+    "sector": "Financials",
+    "industry": "Transaction & Payment Processing Services"
+  },
+  {
+    "ticker": "PNR",
+    "company": "Pentair",
+    "short_name": "Pentair",
+    "aliases": [
+      "pnr",
+      "pentair"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "PEP",
+    "company": "PepsiCo",
+    "short_name": "PepsiCo",
+    "aliases": [
+      "pep",
+      "pepsico"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Soft Drinks & Non-alcoholic Beverages"
+  },
+  {
+    "ticker": "PFE",
+    "company": "Pfizer",
+    "short_name": "Pfizer",
+    "aliases": [
+      "pfe",
+      "pfizer"
+    ],
+    "sector": "Health Care",
+    "industry": "Pharmaceuticals"
+  },
+  {
+    "ticker": "PCG",
+    "company": "PG&E Corporation",
+    "short_name": "PG&E Corporation",
+    "aliases": [
+      "pcg",
+      "pg&e corporation"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "PM",
+    "company": "Philip Morris International",
+    "short_name": "Philip Morris International",
+    "aliases": [
+      "pm",
+      "philip morris international"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Tobacco"
+  },
+  {
+    "ticker": "PSX",
+    "company": "Phillips 66",
+    "short_name": "Phillips 66",
+    "aliases": [
+      "psx",
+      "phillips 66"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing"
+  },
+  {
+    "ticker": "PNW",
+    "company": "Pinnacle West Capital",
+    "short_name": "Pinnacle West Capital",
+    "aliases": [
+      "pnw",
+      "pinnacle west capital"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "PNC",
+    "company": "PNC Financial Services",
+    "short_name": "PNC Financial Services",
+    "aliases": [
+      "pnc",
+      "pnc financial services"
+    ],
+    "sector": "Financials",
+    "industry": "Diversified Banks"
+  },
+  {
+    "ticker": "POOL",
+    "company": "Pool Corporation",
+    "short_name": "Pool Corporation",
+    "aliases": [
+      "pool",
+      "pool corporation"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Distributors"
+  },
+  {
+    "ticker": "PPG",
+    "company": "PPG Industries",
+    "short_name": "PPG Industries",
+    "aliases": [
+      "ppg",
+      "ppg industries"
+    ],
+    "sector": "Materials",
+    "industry": "Specialty Chemicals"
+  },
+  {
+    "ticker": "PPL",
+    "company": "PPL Corporation",
+    "short_name": "PPL Corporation",
+    "aliases": [
+      "ppl",
+      "ppl corporation"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "PFG",
+    "company": "Principal Financial Group",
+    "short_name": "Principal Financial Group",
+    "aliases": [
+      "pfg",
+      "principal financial group"
+    ],
+    "sector": "Financials",
+    "industry": "Life & Health Insurance"
+  },
+  {
+    "ticker": "PG",
+    "company": "Procter & Gamble",
+    "short_name": "Procter & Gamble",
+    "aliases": [
+      "pg",
+      "procter & gamble"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Personal Care Products"
+  },
+  {
+    "ticker": "PGR",
+    "company": "Progressive Corporation",
+    "short_name": "Progressive Corporation",
+    "aliases": [
+      "pgr",
+      "progressive corporation"
+    ],
+    "sector": "Financials",
+    "industry": "Property & Casualty Insurance"
+  },
+  {
+    "ticker": "PLD",
+    "company": "Prologis",
+    "short_name": "Prologis",
+    "aliases": [
+      "pld",
+      "prologis"
+    ],
+    "sector": "Real Estate",
+    "industry": "Industrial REITs"
+  },
+  {
+    "ticker": "PRU",
+    "company": "Prudential Financial",
+    "short_name": "Prudential Financial",
+    "aliases": [
+      "pru",
+      "prudential financial"
+    ],
+    "sector": "Financials",
+    "industry": "Life & Health Insurance"
+  },
+  {
+    "ticker": "PEG",
+    "company": "Public Service Enterprise Group",
+    "short_name": "Public Service Enterprise Group",
+    "aliases": [
+      "peg",
+      "public service enterprise group"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "PTC",
+    "company": "PTC Inc.",
+    "short_name": "PTC Inc.",
+    "aliases": [
+      "ptc",
+      "ptc inc."
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "PSA",
+    "company": "Public Storage",
+    "short_name": "Public Storage",
+    "aliases": [
+      "psa",
+      "public storage"
+    ],
+    "sector": "Real Estate",
+    "industry": "Self-Storage REITs"
+  },
+  {
+    "ticker": "PHM",
+    "company": "PulteGroup",
+    "short_name": "PulteGroup",
+    "aliases": [
+      "phm",
+      "pultegroup"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Homebuilding"
+  },
+  {
+    "ticker": "PWR",
+    "company": "Quanta Services",
+    "short_name": "Quanta Services",
+    "aliases": [
+      "pwr",
+      "quanta services"
+    ],
+    "sector": "Industrials",
+    "industry": "Construction & Engineering"
+  },
+  {
+    "ticker": "QCOM",
+    "company": "Qualcomm",
+    "short_name": "Qualcomm",
+    "aliases": [
+      "qcom",
+      "qualcomm"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "DGX",
+    "company": "Quest Diagnostics",
+    "short_name": "Quest Diagnostics",
+    "aliases": [
+      "dgx",
+      "quest diagnostics"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Services"
+  },
+  {
+    "ticker": "Q",
+    "company": "Qnity Electronics",
+    "short_name": "Qnity Electronics",
+    "aliases": [
+      "q",
+      "qnity electronics"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductor Materials & Equipment"
+  },
+  {
+    "ticker": "RL",
+    "company": "Ralph Lauren Corporation",
+    "short_name": "Ralph Lauren Corporation",
+    "aliases": [
+      "rl",
+      "ralph lauren corporation"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Apparel, Accessories & Luxury Goods"
+  },
+  {
+    "ticker": "RJF",
+    "company": "Raymond James Financial",
+    "short_name": "Raymond James Financial",
+    "aliases": [
+      "rjf",
+      "raymond james financial"
+    ],
+    "sector": "Financials",
+    "industry": "Investment Banking & Brokerage"
+  },
+  {
+    "ticker": "RTX",
+    "company": "RTX Corporation",
+    "short_name": "RTX Corporation",
+    "aliases": [
+      "rtx",
+      "rtx corporation"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "O",
+    "company": "Realty Income",
+    "short_name": "Realty Income",
+    "aliases": [
+      "o",
+      "realty income"
+    ],
+    "sector": "Real Estate",
+    "industry": "Retail REITs"
+  },
+  {
+    "ticker": "REG",
+    "company": "Regency Centers",
+    "short_name": "Regency Centers",
+    "aliases": [
+      "reg",
+      "regency centers"
+    ],
+    "sector": "Real Estate",
+    "industry": "Retail REITs"
+  },
+  {
+    "ticker": "REGN",
+    "company": "Regeneron Pharmaceuticals",
+    "short_name": "Regeneron Pharmaceuticals",
+    "aliases": [
+      "regn",
+      "regeneron pharmaceuticals"
+    ],
+    "sector": "Health Care",
+    "industry": "Biotechnology"
+  },
+  {
+    "ticker": "RF",
+    "company": "Regions Financial Corporation",
+    "short_name": "Regions Financial Corporation",
+    "aliases": [
+      "rf",
+      "regions financial corporation"
+    ],
+    "sector": "Financials",
+    "industry": "Regional Banks"
+  },
+  {
+    "ticker": "RSG",
+    "company": "Republic Services",
+    "short_name": "Republic Services",
+    "aliases": [
+      "rsg",
+      "republic services"
+    ],
+    "sector": "Industrials",
+    "industry": "Environmental & Facilities Services"
+  },
+  {
+    "ticker": "RMD",
+    "company": "ResMed",
+    "short_name": "ResMed",
+    "aliases": [
+      "rmd",
+      "resmed"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "RVTY",
+    "company": "Revvity",
+    "short_name": "Revvity",
+    "aliases": [
+      "rvty",
+      "revvity"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "HOOD",
+    "company": "Robinhood Markets",
+    "short_name": "Robinhood Markets",
+    "aliases": [
+      "hood",
+      "robinhood markets"
+    ],
+    "sector": "Financials",
+    "industry": "Investment Banking & Brokerage"
+  },
+  {
+    "ticker": "ROK",
+    "company": "Rockwell Automation",
+    "short_name": "Rockwell Automation",
+    "aliases": [
+      "rok",
+      "rockwell automation"
+    ],
+    "sector": "Industrials",
+    "industry": "Electrical Components & Equipment"
+  },
+  {
+    "ticker": "ROL",
+    "company": "Rollins, Inc.",
+    "short_name": "Rollins, Inc.",
+    "aliases": [
+      "rol",
+      "rollins, inc."
+    ],
+    "sector": "Industrials",
+    "industry": "Environmental & Facilities Services"
+  },
+  {
+    "ticker": "ROP",
+    "company": "Roper Technologies",
+    "short_name": "Roper Technologies",
+    "aliases": [
+      "rop",
+      "roper technologies"
+    ],
+    "sector": "Information Technology",
+    "industry": "Electronic Equipment & Instruments"
+  },
+  {
+    "ticker": "ROST",
+    "company": "Ross Stores",
+    "short_name": "Ross Stores",
+    "aliases": [
+      "rost",
+      "ross stores"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Apparel Retail"
+  },
+  {
+    "ticker": "RCL",
+    "company": "Royal Caribbean Group",
+    "short_name": "Royal Caribbean Group",
+    "aliases": [
+      "rcl",
+      "royal caribbean group"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Hotels, Resorts & Cruise Lines"
+  },
+  {
+    "ticker": "SPGI",
+    "company": "S&P Global",
+    "short_name": "S&P Global",
+    "aliases": [
+      "spgi",
+      "s&p global"
+    ],
+    "sector": "Financials",
+    "industry": "Financial Exchanges & Data"
+  },
+  {
+    "ticker": "CRM",
+    "company": "Salesforce",
+    "short_name": "Salesforce",
+    "aliases": [
+      "crm",
+      "salesforce"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "SNDK",
+    "company": "Sandisk",
+    "short_name": "Sandisk",
+    "aliases": [
+      "sndk",
+      "sandisk"
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+    "ticker": "SBAC",
+    "company": "SBA Communications",
+    "short_name": "SBA Communications",
+    "aliases": [
+      "sbac",
+      "sba communications"
+    ],
+    "sector": "Real Estate",
+    "industry": "Telecom Tower REITs"
+  },
+  {
+    "ticker": "SLB",
+    "company": "Schlumberger",
+    "short_name": "Schlumberger",
+    "aliases": [
+      "slb",
+      "schlumberger"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Equipment & Services"
+  },
+  {
+    "ticker": "STX",
+    "company": "Seagate Technology",
+    "short_name": "Seagate Technology",
+    "aliases": [
+      "stx",
+      "seagate technology"
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+    "ticker": "SRE",
+    "company": "Sempra",
+    "short_name": "Sempra",
+    "aliases": [
+      "sre",
+      "sempra"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "NOW",
+    "company": "ServiceNow",
+    "short_name": "ServiceNow",
+    "aliases": [
+      "now",
+      "servicenow"
+    ],
+    "sector": "Information Technology",
+    "industry": "Systems Software"
+  },
+  {
+    "ticker": "SHW",
+    "company": "Sherwin-Williams",
+    "short_name": "Sherwin-Williams",
+    "aliases": [
+      "shw",
+      "sherwin-williams"
+    ],
+    "sector": "Materials",
+    "industry": "Specialty Chemicals"
+  },
+  {
+    "ticker": "SPG",
+    "company": "Simon Property Group",
+    "short_name": "Simon Property Group",
+    "aliases": [
+      "spg",
+      "simon property group"
+    ],
+    "sector": "Real Estate",
+    "industry": "Retail REITs"
+  },
+  {
+    "ticker": "SWKS",
+    "company": "Skyworks Solutions",
+    "short_name": "Skyworks Solutions",
+    "aliases": [
+      "swks",
+      "skyworks solutions"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "SJM",
+    "company": "J.M. Smucker Company (The)",
+    "short_name": "J.M. Smucker Company (The)",
+    "aliases": [
+      "sjm",
+      "j.m. smucker company (the)"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "SW",
+    "company": "Smurfit Westrock",
+    "short_name": "Smurfit Westrock",
+    "aliases": [
+      "sw",
+      "smurfit westrock"
+    ],
+    "sector": "Materials",
+    "industry": "Paper & Plastic Packaging Products & Materials"
+  },
+  {
+    "ticker": "SNA",
+    "company": "Snap-on",
+    "short_name": "Snap-on",
+    "aliases": [
+      "sna",
+      "snap-on"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "SOLV",
+    "company": "Solventum",
+    "short_name": "Solventum",
+    "aliases": [
+      "solv",
+      "solventum"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Technology"
+  },
+  {
+    "ticker": "SO",
+    "company": "Southern Company",
+    "short_name": "Southern Company",
+    "aliases": [
+      "so",
+      "southern company"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "LUV",
+    "company": "Southwest Airlines",
+    "short_name": "Southwest Airlines",
+    "aliases": [
+      "luv",
+      "southwest airlines"
+    ],
+    "sector": "Industrials",
+    "industry": "Passenger Airlines"
+  },
+  {
+    "ticker": "SWK",
+    "company": "Stanley Black & Decker",
+    "short_name": "Stanley Black & Decker",
+    "aliases": [
+      "swk",
+      "stanley black & decker"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "SBUX",
+    "company": "Starbucks",
+    "short_name": "Starbucks",
+    "aliases": [
+      "sbux",
+      "starbucks"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Restaurants"
+  },
+  {
+    "ticker": "STT",
+    "company": "State Street Corporation",
+    "short_name": "State Street Corporation",
+    "aliases": [
+      "stt",
+      "state street corporation"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "STLD",
+    "company": "Steel Dynamics",
+    "short_name": "Steel Dynamics",
+    "aliases": [
+      "stld",
+      "steel dynamics"
+    ],
+    "sector": "Materials",
+    "industry": "Steel"
+  },
+  {
+    "ticker": "STE",
+    "company": "Steris",
+    "short_name": "Steris",
+    "aliases": [
+      "ste",
+      "steris"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "SYK",
+    "company": "Stryker Corporation",
+    "short_name": "Stryker Corporation",
+    "aliases": [
+      "syk",
+      "stryker corporation"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "SMCI",
+    "company": "Supermicro",
+    "short_name": "Supermicro",
+    "aliases": [
+      "smci",
+      "supermicro"
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+    "ticker": "SYF",
+    "company": "Synchrony Financial",
+    "short_name": "Synchrony Financial",
+    "aliases": [
+      "syf",
+      "synchrony financial"
+    ],
+    "sector": "Financials",
+    "industry": "Consumer Finance"
+  },
+  {
+    "ticker": "SNPS",
+    "company": "Synopsys",
+    "short_name": "Synopsys",
+    "aliases": [
+      "snps",
+      "synopsys"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "SYY",
+    "company": "Sysco",
+    "short_name": "Sysco",
+    "aliases": [
+      "syy",
+      "sysco"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Food Distributors"
+  },
+  {
+    "ticker": "TMUS",
+    "company": "T-Mobile US",
+    "short_name": "T-Mobile US",
+    "aliases": [
+      "tmus",
+      "t-mobile us"
+    ],
+    "sector": "Communication Services",
+    "industry": "Wireless Telecommunication Services"
+  },
+  {
+    "ticker": "TROW",
+    "company": "T. Rowe Price",
+    "short_name": "T. Rowe Price",
+    "aliases": [
+      "trow",
+      "t. rowe price"
+    ],
+    "sector": "Financials",
+    "industry": "Asset Management & Custody Banks"
+  },
+  {
+    "ticker": "TTWO",
+    "company": "Take-Two Interactive",
+    "short_name": "Take-Two Interactive",
+    "aliases": [
+      "ttwo",
+      "take-two interactive"
+    ],
+    "sector": "Communication Services",
+    "industry": "Interactive Home Entertainment"
+  },
+  {
+    "ticker": "TPR",
+    "company": "Tapestry, Inc.",
+    "short_name": "Tapestry, Inc.",
+    "aliases": [
+      "tpr",
+      "tapestry, inc."
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Apparel, Accessories & Luxury Goods"
+  },
+  {
+    "ticker": "TRGP",
+    "company": "Targa Resources",
+    "short_name": "Targa Resources",
+    "aliases": [
+      "trgp",
+      "targa resources"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Storage & Transportation"
+  },
+  {
+    "ticker": "TGT",
+    "company": "Target Corporation",
+    "short_name": "Target Corporation",
+    "aliases": [
+      "tgt",
+      "target corporation"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Consumer Staples Merchandise Retail"
+  },
+  {
+    "ticker": "TEL",
+    "company": "TE Connectivity",
+    "short_name": "TE Connectivity",
+    "aliases": [
+      "tel",
+      "te connectivity"
+    ],
+    "sector": "Information Technology",
+    "industry": "Electronic Manufacturing Services"
+  },
+  {
+    "ticker": "TDY",
+    "company": "Teledyne Technologies",
+    "short_name": "Teledyne Technologies",
+    "aliases": [
+      "tdy",
+      "teledyne technologies"
+    ],
+    "sector": "Information Technology",
+    "industry": "Electronic Equipment & Instruments"
+  },
+  {
+    "ticker": "TER",
+    "company": "Teradyne",
+    "short_name": "Teradyne",
+    "aliases": [
+      "ter",
+      "teradyne"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductor Materials & Equipment"
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "short_name": "Tesla, Inc.",
+    "aliases": [
+      "tsla",
+      "tesla, inc."
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Automobile Manufacturers"
+  },
+  {
+    "ticker": "TXN",
+    "company": "Texas Instruments",
+    "short_name": "Texas Instruments",
+    "aliases": [
+      "txn",
+      "texas instruments"
+    ],
+    "sector": "Information Technology",
+    "industry": "Semiconductors"
+  },
+  {
+    "ticker": "TPL",
+    "company": "Texas Pacific Land Corporation",
+    "short_name": "Texas Pacific Land Corporation",
+    "aliases": [
+      "tpl",
+      "texas pacific land corporation"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production"
+  },
+  {
+    "ticker": "TXT",
+    "company": "Textron",
+    "short_name": "Textron",
+    "aliases": [
+      "txt",
+      "textron"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "TMO",
+    "company": "Thermo Fisher Scientific",
+    "short_name": "Thermo Fisher Scientific",
+    "aliases": [
+      "tmo",
+      "thermo fisher scientific"
+    ],
+    "sector": "Health Care",
+    "industry": "Life Sciences Tools & Services"
+  },
+  {
+    "ticker": "TJX",
+    "company": "TJX Companies",
+    "short_name": "TJX Companies",
+    "aliases": [
+      "tjx",
+      "tjx companies"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Apparel Retail"
+  },
+  {
+    "ticker": "TKO",
+    "company": "TKO Group Holdings",
+    "short_name": "TKO Group Holdings",
+    "aliases": [
+      "tko",
+      "tko group holdings"
+    ],
+    "sector": "Communication Services",
+    "industry": "Movies & Entertainment"
+  },
+  {
+    "ticker": "TTD",
+    "company": "Trade Desk (The)",
+    "short_name": "Trade Desk (The)",
+    "aliases": [
+      "ttd",
+      "trade desk (the)"
+    ],
+    "sector": "Communication Services",
+    "industry": "Advertising"
+  },
+  {
+    "ticker": "TSCO",
+    "company": "Tractor Supply",
+    "short_name": "Tractor Supply",
+    "aliases": [
+      "tsco",
+      "tractor supply"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Other Specialty Retail"
+  },
+  {
+    "ticker": "TT",
+    "company": "Trane Technologies",
+    "short_name": "Trane Technologies",
+    "aliases": [
+      "tt",
+      "trane technologies"
+    ],
+    "sector": "Industrials",
+    "industry": "Building Products"
+  },
+  {
+    "ticker": "TDG",
+    "company": "TransDigm Group",
+    "short_name": "TransDigm Group",
+    "aliases": [
+      "tdg",
+      "transdigm group"
+    ],
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense"
+  },
+  {
+    "ticker": "TRV",
+    "company": "Travelers Companies (The)",
+    "short_name": "Travelers Companies (The)",
+    "aliases": [
+      "trv",
+      "travelers companies (the)"
+    ],
+    "sector": "Financials",
+    "industry": "Property & Casualty Insurance"
+  },
+  {
+    "ticker": "TRMB",
+    "company": "Trimble Inc.",
+    "short_name": "Trimble Inc.",
+    "aliases": [
+      "trmb",
+      "trimble inc."
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "TFC",
+    "company": "Truist Financial",
+    "short_name": "Truist Financial",
+    "aliases": [
+      "tfc",
+      "truist financial"
+    ],
+    "sector": "Financials",
+    "industry": "Diversified Banks"
+  },
+  {
+    "ticker": "TYL",
+    "company": "Tyler Technologies",
+    "short_name": "Tyler Technologies",
+    "aliases": [
+      "tyl",
+      "tyler technologies"
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "TSN",
+    "company": "Tyson Foods",
+    "short_name": "Tyson Foods",
+    "aliases": [
+      "tsn",
+      "tyson foods"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Packaged Foods & Meats"
+  },
+  {
+    "ticker": "USB",
+    "company": "U.S. Bancorp",
+    "short_name": "U.S. Bancorp",
+    "aliases": [
+      "usb",
+      "u.s. bancorp"
+    ],
+    "sector": "Financials",
+    "industry": "Diversified Banks"
+  },
+  {
+    "ticker": "UBER",
+    "company": "Uber",
+    "short_name": "Uber",
+    "aliases": [
+      "uber",
+      "uber"
+    ],
+    "sector": "Industrials",
+    "industry": "Passenger Ground Transportation"
+  },
+  {
+    "ticker": "UDR",
+    "company": "UDR, Inc.",
+    "short_name": "UDR, Inc.",
+    "aliases": [
+      "udr",
+      "udr, inc."
+    ],
+    "sector": "Real Estate",
+    "industry": "Multi-Family Residential REITs"
+  },
+  {
+    "ticker": "ULTA",
+    "company": "Ulta Beauty",
+    "short_name": "Ulta Beauty",
+    "aliases": [
+      "ulta",
+      "ulta beauty"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Other Specialty Retail"
+  },
+  {
+    "ticker": "UNP",
+    "company": "Union Pacific Corporation",
+    "short_name": "Union Pacific Corporation",
+    "aliases": [
+      "unp",
+      "union pacific corporation"
+    ],
+    "sector": "Industrials",
+    "industry": "Rail Transportation"
+  },
+  {
+    "ticker": "UAL",
+    "company": "United Airlines Holdings",
+    "short_name": "United Airlines Holdings",
+    "aliases": [
+      "ual",
+      "united airlines holdings"
+    ],
+    "sector": "Industrials",
+    "industry": "Passenger Airlines"
+  },
+  {
+    "ticker": "UPS",
+    "company": "United Parcel Service",
+    "short_name": "United Parcel Service",
+    "aliases": [
+      "ups",
+      "united parcel service"
+    ],
+    "sector": "Industrials",
+    "industry": "Air Freight & Logistics"
+  },
+  {
+    "ticker": "URI",
+    "company": "United Rentals",
+    "short_name": "United Rentals",
+    "aliases": [
+      "uri",
+      "united rentals"
+    ],
+    "sector": "Industrials",
+    "industry": "Trading Companies & Distributors"
+  },
+  {
+    "ticker": "UNH",
+    "company": "UnitedHealth Group",
+    "short_name": "UnitedHealth Group",
+    "aliases": [
+      "unh",
+      "unitedhealth group"
+    ],
+    "sector": "Health Care",
+    "industry": "Managed Health Care"
+  },
+  {
+    "ticker": "UHS",
+    "company": "Universal Health Services",
+    "short_name": "Universal Health Services",
+    "aliases": [
+      "uhs",
+      "universal health services"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Facilities"
+  },
+  {
+    "ticker": "VLO",
+    "company": "Valero Energy",
+    "short_name": "Valero Energy",
+    "aliases": [
+      "vlo",
+      "valero energy"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing"
+  },
+  {
+    "ticker": "VEEV",
+    "company": "Veeva Systems",
+    "short_name": "Veeva Systems",
+    "aliases": [
+      "veev",
+      "veeva systems"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Technology"
+  },
+  {
+    "ticker": "VTR",
+    "company": "Ventas",
+    "short_name": "Ventas",
+    "aliases": [
+      "vtr",
+      "ventas"
+    ],
+    "sector": "Real Estate",
+    "industry": "Health Care REITs"
+  },
+  {
+    "ticker": "VLTO",
+    "company": "Veralto",
+    "short_name": "Veralto",
+    "aliases": [
+      "vlto",
+      "veralto"
+    ],
+    "sector": "Industrials",
+    "industry": "Environmental & Facilities Services"
+  },
+  {
+    "ticker": "VRSN",
+    "company": "Verisign",
+    "short_name": "Verisign",
+    "aliases": [
+      "vrsn",
+      "verisign"
+    ],
+    "sector": "Information Technology",
+    "industry": "Internet Services & Infrastructure"
+  },
+  {
+    "ticker": "VRSK",
+    "company": "Verisk Analytics",
+    "short_name": "Verisk Analytics",
+    "aliases": [
+      "vrsk",
+      "verisk analytics"
+    ],
+    "sector": "Industrials",
+    "industry": "Research & Consulting Services"
+  },
+  {
+    "ticker": "VZ",
+    "company": "Verizon",
+    "short_name": "Verizon",
+    "aliases": [
+      "vz",
+      "verizon"
+    ],
+    "sector": "Communication Services",
+    "industry": "Integrated Telecommunication Services"
+  },
+  {
+    "ticker": "VRTX",
+    "company": "Vertex Pharmaceuticals",
+    "short_name": "Vertex Pharmaceuticals",
+    "aliases": [
+      "vrtx",
+      "vertex pharmaceuticals"
+    ],
+    "sector": "Health Care",
+    "industry": "Biotechnology"
+  },
+  {
+    "ticker": "VRT",
+    "company": "Vertiv",
+    "short_name": "Vertiv",
+    "aliases": [
+      "vrt",
+      "vertiv"
+    ],
+    "sector": "Industrials",
+    "industry": "Electrical Components & Equipment"
+  },
+  {
+    "ticker": "VTRS",
+    "company": "Viatris",
+    "short_name": "Viatris",
+    "aliases": [
+      "vtrs",
+      "viatris"
+    ],
+    "sector": "Health Care",
+    "industry": "Pharmaceuticals"
+  },
+  {
+    "ticker": "VICI",
+    "company": "Vici Properties",
+    "short_name": "Vici Properties",
+    "aliases": [
+      "vici",
+      "vici properties"
+    ],
+    "sector": "Real Estate",
+    "industry": "Hotel & Resort REITs"
+  },
+  {
+    "ticker": "V",
+    "company": "Visa Inc.",
+    "short_name": "Visa Inc.",
+    "aliases": [
+      "v",
+      "visa inc."
+    ],
+    "sector": "Financials",
+    "industry": "Transaction & Payment Processing Services"
+  },
+  {
+    "ticker": "VST",
+    "company": "Vistra Corp.",
+    "short_name": "Vistra Corp.",
+    "aliases": [
+      "vst",
+      "vistra corp."
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "VMC",
+    "company": "Vulcan Materials Company",
+    "short_name": "Vulcan Materials Company",
+    "aliases": [
+      "vmc",
+      "vulcan materials company"
+    ],
+    "sector": "Materials",
+    "industry": "Construction Materials"
+  },
+  {
+    "ticker": "WRB",
+    "company": "W. R. Berkley Corporation",
+    "short_name": "W. R. Berkley Corporation",
+    "aliases": [
+      "wrb",
+      "w. r. berkley corporation"
+    ],
+    "sector": "Financials",
+    "industry": "Property & Casualty Insurance"
+  },
+  {
+    "ticker": "GWW",
+    "company": "W. W. Grainger",
+    "short_name": "W. W. Grainger",
+    "aliases": [
+      "gww",
+      "w. w. grainger"
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "WAB",
+    "company": "Wabtec",
+    "short_name": "Wabtec",
+    "aliases": [
+      "wab",
+      "wabtec"
+    ],
+    "sector": "Industrials",
+    "industry": "Construction Machinery & Heavy Transportation Equipment"
+  },
+  {
+    "ticker": "WMT",
+    "company": "Walmart",
+    "short_name": "Walmart",
+    "aliases": [
+      "wmt",
+      "walmart"
+    ],
+    "sector": "Consumer Staples",
+    "industry": "Consumer Staples Merchandise Retail"
+  },
+  {
+    "ticker": "DIS",
+    "company": "Walt Disney Company (The)",
+    "short_name": "Walt Disney Company (The)",
+    "aliases": [
+      "dis",
+      "walt disney company (the)"
+    ],
+    "sector": "Communication Services",
+    "industry": "Movies & Entertainment"
+  },
+  {
+    "ticker": "WBD",
+    "company": "Warner Bros. Discovery",
+    "short_name": "Warner Bros. Discovery",
+    "aliases": [
+      "wbd",
+      "warner bros. discovery"
+    ],
+    "sector": "Communication Services",
+    "industry": "Broadcasting"
+  },
+  {
+    "ticker": "WM",
+    "company": "Waste Management",
+    "short_name": "Waste Management",
+    "aliases": [
+      "wm",
+      "waste management"
+    ],
+    "sector": "Industrials",
+    "industry": "Environmental & Facilities Services"
+  },
+  {
+    "ticker": "WAT",
+    "company": "Waters Corporation",
+    "short_name": "Waters Corporation",
+    "aliases": [
+      "wat",
+      "waters corporation"
+    ],
+    "sector": "Health Care",
+    "industry": "Life Sciences Tools & Services"
+  },
+  {
+    "ticker": "WEC",
+    "company": "WEC Energy Group",
+    "short_name": "WEC Energy Group",
+    "aliases": [
+      "wec",
+      "wec energy group"
+    ],
+    "sector": "Utilities",
+    "industry": "Electric Utilities"
+  },
+  {
+    "ticker": "WFC",
+    "company": "Wells Fargo",
+    "short_name": "Wells Fargo",
+    "aliases": [
+      "wfc",
+      "wells fargo"
+    ],
+    "sector": "Financials",
+    "industry": "Diversified Banks"
+  },
+  {
+    "ticker": "WELL",
+    "company": "Welltower",
+    "short_name": "Welltower",
+    "aliases": [
+      "well",
+      "welltower"
+    ],
+    "sector": "Real Estate",
+    "industry": "Health Care REITs"
+  },
+  {
+    "ticker": "WST",
+    "company": "West Pharmaceutical Services",
+    "short_name": "West Pharmaceutical Services",
+    "aliases": [
+      "wst",
+      "west pharmaceutical services"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Supplies"
+  },
+  {
+    "ticker": "WDC",
+    "company": "Western Digital",
+    "short_name": "Western Digital",
+    "aliases": [
+      "wdc",
+      "western digital"
+    ],
+    "sector": "Information Technology",
+    "industry": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+    "ticker": "WY",
+    "company": "Weyerhaeuser",
+    "short_name": "Weyerhaeuser",
+    "aliases": [
+      "wy",
+      "weyerhaeuser"
+    ],
+    "sector": "Real Estate",
+    "industry": "Timber REITs"
+  },
+  {
+    "ticker": "WSM",
+    "company": "Williams-Sonoma, Inc.",
+    "short_name": "Williams-Sonoma, Inc.",
+    "aliases": [
+      "wsm",
+      "williams-sonoma, inc."
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Homefurnishing Retail"
+  },
+  {
+    "ticker": "WMB",
+    "company": "Williams Companies",
+    "short_name": "Williams Companies",
+    "aliases": [
+      "wmb",
+      "williams companies"
+    ],
+    "sector": "Energy",
+    "industry": "Oil & Gas Storage & Transportation"
+  },
+  {
+    "ticker": "WTW",
+    "company": "Willis Towers Watson",
+    "short_name": "Willis Towers Watson",
+    "aliases": [
+      "wtw",
+      "willis towers watson"
+    ],
+    "sector": "Financials",
+    "industry": "Insurance Brokers"
+  },
+  {
+    "ticker": "WDAY",
+    "company": "Workday, Inc.",
+    "short_name": "Workday, Inc.",
+    "aliases": [
+      "wday",
+      "workday, inc."
+    ],
+    "sector": "Information Technology",
+    "industry": "Application Software"
+  },
+  {
+    "ticker": "WYNN",
+    "company": "Wynn Resorts",
+    "short_name": "Wynn Resorts",
+    "aliases": [
+      "wynn",
+      "wynn resorts"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Casinos & Gaming"
+  },
+  {
+    "ticker": "XEL",
+    "company": "Xcel Energy",
+    "short_name": "Xcel Energy",
+    "aliases": [
+      "xel",
+      "xcel energy"
+    ],
+    "sector": "Utilities",
+    "industry": "Multi-Utilities"
+  },
+  {
+    "ticker": "XYL",
+    "company": "Xylem Inc.",
+    "short_name": "Xylem Inc.",
+    "aliases": [
+      "xyl",
+      "xylem inc."
+    ],
+    "sector": "Industrials",
+    "industry": "Industrial Machinery & Supplies & Components"
+  },
+  {
+    "ticker": "YUM",
+    "company": "Yum! Brands",
+    "short_name": "Yum! Brands",
+    "aliases": [
+      "yum",
+      "yum! brands"
+    ],
+    "sector": "Consumer Discretionary",
+    "industry": "Restaurants"
+  },
+  {
+    "ticker": "ZBRA",
+    "company": "Zebra Technologies",
+    "short_name": "Zebra Technologies",
+    "aliases": [
+      "zbra",
+      "zebra technologies"
+    ],
+    "sector": "Information Technology",
+    "industry": "Electronic Equipment & Instruments"
+  },
+  {
+    "ticker": "ZBH",
+    "company": "Zimmer Biomet",
+    "short_name": "Zimmer Biomet",
+    "aliases": [
+      "zbh",
+      "zimmer biomet"
+    ],
+    "sector": "Health Care",
+    "industry": "Health Care Equipment"
+  },
+  {
+    "ticker": "ZTS",
+    "company": "Zoetis",
+    "short_name": "Zoetis",
+    "aliases": [
+      "zts",
+      "zoetis"
+    ],
+    "sector": "Health Care",
+    "industry": "Pharmaceuticals"
+  }
+]

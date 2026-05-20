@@ -1,0 +1,41 @@
+{
+  "ticker": "WELL",
+  "safe_ticker": "WELL",
+  "company": "Welltower",
+  "cik": "0000766704",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2026-02-12",
+  "report_date": "2025-12-31",
+  "accession": "0000766704-26-000010",
+  "primary_document": "well-20251231.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000010/well-20251231.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/WELL/filing.html",
+  "text_path": "data/filings_10k/WELL/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/WELL/sections/item_1_business.txt",
+      "characters": 180000
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/WELL/sections/item_1a_risk_factors.txt",
+      "characters": 239569
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/WELL/sections/item_7_mda.txt",
+      "characters": 353582
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:31:33.932791+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

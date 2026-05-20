@@ -1,0 +1,94 @@
+{
+  "ticker": "PSA",
+  "company": "Public Storage",
+  "cik": "0001393311",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393311.json",
+  "collected_at": "2026-05-20T10:05:52.087301+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393311.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3415824000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1953263000,
+      "total_assets": 17380908000,
+      "total_liabilities": 7957370000,
+      "operating_cash_flow": 2543555000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4182163000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4349147000,
+      "total_assets": 17552307000,
+      "total_liabilities": 7385506000,
+      "operating_cash_flow": 3117141000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4517690000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2148327000,
+      "total_assets": 19809216000,
+      "total_liabilities": 9702270000,
+      "operating_cash_flow": 3246648000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4695616000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2072011000,
+      "total_assets": 19754934000,
+      "total_liabilities": 9941282000,
+      "operating_cash_flow": 3128255000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4824113000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1784348000,
+      "total_assets": 20208604000,
+      "total_liabilities": 10866770000,
+      "operating_cash_flow": 3186449000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

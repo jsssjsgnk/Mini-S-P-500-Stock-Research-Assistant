@@ -1,0 +1,94 @@
+{
+  "ticker": "EA",
+  "company": "Electronic Arts",
+  "cik": "0000712515",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000712515.json",
+  "collected_at": "2026-05-20T10:03:19.206183+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000712515.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "revenue": 6991000000,
+      "gross_profit": 5132000000,
+      "operating_income": 1129000000,
+      "net_income": 789000000,
+      "total_assets": 13800000000,
+      "total_liabilities": 6175000000,
+      "operating_cash_flow": 1899000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7426000000,
+      "gross_profit": 5634000000,
+      "operating_income": 1332000000,
+      "net_income": 802000000,
+      "total_assets": 13459000000,
+      "total_liabilities": 6166000000,
+      "operating_cash_flow": 1550000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7562000000,
+      "gross_profit": 5852000000,
+      "operating_income": 1518000000,
+      "net_income": 1273000000,
+      "total_assets": 13420000000,
+      "total_liabilities": 5907000000,
+      "operating_cash_flow": 2315000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 7463000000,
+      "gross_profit": 5920000000,
+      "operating_income": 1520000000,
+      "net_income": 1121000000,
+      "total_assets": 12368000000,
+      "total_liabilities": 5982000000,
+      "operating_cash_flow": 2079000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": 7531000000,
+      "gross_profit": 5947000000,
+      "operating_income": 1162000000,
+      "net_income": 887000000,
+      "total_assets": 13131000000,
+      "total_liabilities": 6367000000,
+      "operating_cash_flow": 2553000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

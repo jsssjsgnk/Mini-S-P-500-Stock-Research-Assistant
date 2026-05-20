@@ -1,0 +1,94 @@
+{
+  "ticker": "EMR",
+  "company": "Emerson Electric",
+  "cik": "0000032604",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000032604.json",
+  "collected_at": "2026-05-20T10:03:21.148408+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000032604.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 4947000000,
+      "gross_profit": 1996000000,
+      "operating_income": null,
+      "net_income": 670000000,
+      "total_assets": 24715000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3575000000,
+      "capital_expenditure": 581000000,
+      "free_cash_flow": 2994000000,
+      "r_and_d_expense": 485000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5360000000,
+      "gross_profit": 2317000000,
+      "operating_income": null,
+      "net_income": 740000000,
+      "total_assets": 35672000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2922000000,
+      "capital_expenditure": 531000000,
+      "free_cash_flow": 2391000000,
+      "r_and_d_expense": 526000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4090000000,
+      "gross_profit": 2012000000,
+      "operating_income": null,
+      "net_income": 744000000,
+      "total_assets": 42746000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 637000000,
+      "capital_expenditure": 363000000,
+      "free_cash_flow": 274000000,
+      "r_and_d_expense": 523000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4619000000,
+      "gross_profit": 2371000000,
+      "operating_income": null,
+      "net_income": 996000000,
+      "total_assets": 44246000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3332000000,
+      "capital_expenditure": 419000000,
+      "free_cash_flow": 2913000000,
+      "r_and_d_expense": 781000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4855000000,
+      "gross_profit": 2520000000,
+      "operating_income": null,
+      "net_income": 637000000,
+      "total_assets": 41964000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3098000000,
+      "capital_expenditure": 431000000,
+      "free_cash_flow": 2667000000,
+      "r_and_d_expense": 771000000
+    }
+  ]
+}

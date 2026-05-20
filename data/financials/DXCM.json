@@ -1,0 +1,94 @@
+{
+  "ticker": "DXCM",
+  "company": "Dexcom",
+  "cik": "0001093557",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001093557.json",
+  "collected_at": "2026-05-20T10:03:04.035582+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001093557.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2448500000,
+      "gross_profit": 1680500000,
+      "operating_income": 265800000,
+      "net_income": 154700000,
+      "total_assets": 4863600000,
+      "total_liabilities": 2612100000,
+      "operating_cash_flow": 442500000,
+      "capital_expenditure": 389200000,
+      "free_cash_flow": 53300000,
+      "r_and_d_expense": 517100000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 2909800000,
+      "gross_profit": 1883100000,
+      "operating_income": 391200000,
+      "net_income": 341200000,
+      "total_assets": 5391700000,
+      "total_liabilities": 3259900000,
+      "operating_cash_flow": 669500000,
+      "capital_expenditure": 364800000,
+      "free_cash_flow": 304700000,
+      "r_and_d_expense": 484200000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3622300000,
+      "gross_profit": 2288900000,
+      "operating_income": 597700000,
+      "net_income": 541500000,
+      "total_assets": 6264500000,
+      "total_liabilities": 4195900000,
+      "operating_cash_flow": 748500000,
+      "capital_expenditure": 236600000,
+      "free_cash_flow": 511900000,
+      "r_and_d_expense": 505800000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4033000000,
+      "gross_profit": 2438200000,
+      "operating_income": 600000000,
+      "net_income": 576200000,
+      "total_assets": 6484500000,
+      "total_liabilities": 4381900000,
+      "operating_cash_flow": 989500000,
+      "capital_expenditure": 358800000,
+      "free_cash_flow": 630700000,
+      "r_and_d_expense": 552400000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4662000000,
+      "gross_profit": 2801900000,
+      "operating_income": 911800000,
+      "net_income": 836300000,
+      "total_assets": 6339900000,
+      "total_liabilities": 3593900000,
+      "operating_cash_flow": 1440700000,
+      "capital_expenditure": 363500000,
+      "free_cash_flow": 1077200000,
+      "r_and_d_expense": 599100000
+    }
+  ]
+}

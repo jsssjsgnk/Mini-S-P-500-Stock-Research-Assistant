@@ -1,0 +1,94 @@
+{
+  "ticker": "TT",
+  "company": "Trane Technologies",
+  "cik": "0001466258",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001466258.json",
+  "collected_at": "2026-05-20T10:06:40.193621+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001466258.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 14136400000,
+      "gross_profit": null,
+      "operating_income": 2023300000,
+      "net_income": 1423400000,
+      "total_assets": 18059800000,
+      "total_liabilities": 11786700000,
+      "operating_cash_flow": 1588300000,
+      "capital_expenditure": 223000000,
+      "free_cash_flow": 1365300000,
+      "r_and_d_expense": 193500000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 15991700000,
+      "gross_profit": null,
+      "operating_income": 2418900000,
+      "net_income": 1756500000,
+      "total_assets": 18081600000,
+      "total_liabilities": 11976400000,
+      "operating_cash_flow": 1504000000,
+      "capital_expenditure": 291800000,
+      "free_cash_flow": 1212200000,
+      "r_and_d_expense": 211200000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 17677600000,
+      "gross_profit": null,
+      "operating_income": 2894000000,
+      "net_income": 2023900000,
+      "total_assets": 19391900000,
+      "total_liabilities": 12374900000,
+      "operating_cash_flow": 2389600000,
+      "capital_expenditure": 300700000,
+      "free_cash_flow": 2088900000,
+      "r_and_d_expense": 252300000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 19838200000,
+      "gross_profit": null,
+      "operating_income": 3500100000,
+      "net_income": 2567900000,
+      "total_assets": 20146700000,
+      "total_liabilities": 12659800000,
+      "operating_cash_flow": 3145600000,
+      "capital_expenditure": 370600000,
+      "free_cash_flow": 2775000000,
+      "r_and_d_expense": 309600000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 21321900000,
+      "gross_profit": null,
+      "operating_income": 3967400000,
+      "net_income": 2918600000,
+      "total_assets": 21420700000,
+      "total_liabilities": 12819800000,
+      "operating_cash_flow": 3194500000,
+      "capital_expenditure": 383000000,
+      "free_cash_flow": 2811500000,
+      "r_and_d_expense": 347600000
+    }
+  ]
+}

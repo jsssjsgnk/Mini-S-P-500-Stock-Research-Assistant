@@ -1,0 +1,94 @@
+{
+  "ticker": "PNR",
+  "company": "Pentair",
+  "cik": "0000077360",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000077360.json",
+  "collected_at": "2026-05-20T10:05:38.979835+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000077360.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3764800000,
+      "gross_profit": 1319200000,
+      "operating_income": 636900000,
+      "net_income": 553000000,
+      "total_assets": 4753600000,
+      "total_liabilities": 2331700000,
+      "operating_cash_flow": 613200000,
+      "capital_expenditure": 60200000,
+      "free_cash_flow": 553000000,
+      "r_and_d_expense": 85900000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4121800000,
+      "gross_profit": 1364600000,
+      "operating_income": 595300000,
+      "net_income": 480900000,
+      "total_assets": 6447500000,
+      "total_liabilities": 3739400000,
+      "operating_cash_flow": 363300000,
+      "capital_expenditure": 85200000,
+      "free_cash_flow": 278100000,
+      "r_and_d_expense": 92200000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 4104500000,
+      "gross_profit": 1519200000,
+      "operating_income": 739200000,
+      "net_income": 622700000,
+      "total_assets": 6563300000,
+      "total_liabilities": 3346200000,
+      "operating_cash_flow": 619200000,
+      "capital_expenditure": 76000000,
+      "free_cash_flow": 543200000,
+      "r_and_d_expense": 99800000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 4082800000,
+      "gross_profit": 1598800000,
+      "operating_income": 803800000,
+      "net_income": 625400000,
+      "total_assets": 6446500000,
+      "total_liabilities": 2883600000,
+      "operating_cash_flow": 766700000,
+      "capital_expenditure": 74400000,
+      "free_cash_flow": 692300000,
+      "r_and_d_expense": 93600000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4176000000,
+      "gross_profit": 1690300000,
+      "operating_income": 857500000,
+      "net_income": 653800000,
+      "total_assets": 6868800000,
+      "total_liabilities": 2999600000,
+      "operating_cash_flow": 814800000,
+      "capital_expenditure": 68800000,
+      "free_cash_flow": 746000000,
+      "r_and_d_expense": 95900000
+    }
+  ]
+}

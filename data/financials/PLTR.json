@@ -1,0 +1,94 @@
+{
+  "ticker": "PLTR",
+  "company": "Palantir Technologies",
+  "cik": "0001321655",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json",
+  "collected_at": "2026-05-20T10:05:34.323410+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1541889000,
+      "gross_profit": 1202485000,
+      "operating_income": -411046000,
+      "net_income": -520379000,
+      "total_assets": 3247450000,
+      "total_liabilities": 956420000,
+      "operating_cash_flow": 333851000,
+      "capital_expenditure": 12627000,
+      "free_cash_flow": 321224000,
+      "r_and_d_expense": 387487000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1905871000,
+      "gross_profit": 1497322000,
+      "operating_income": -161201000,
+      "net_income": -373705000,
+      "total_assets": 3461239000,
+      "total_liabilities": 818802000,
+      "operating_cash_flow": 223737000,
+      "capital_expenditure": 40027000,
+      "free_cash_flow": 183710000,
+      "r_and_d_expense": 359679000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 2225012000,
+      "gross_profit": 1793907000,
+      "operating_income": 119966000,
+      "net_income": 209825000,
+      "total_assets": 4522425000,
+      "total_liabilities": 961460000,
+      "operating_cash_flow": 712183000,
+      "capital_expenditure": 15114000,
+      "free_cash_flow": 697069000,
+      "r_and_d_expense": 404624000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2865507000,
+      "gross_profit": 2299517000,
+      "operating_income": 310403000,
+      "net_income": 462190000,
+      "total_assets": 6340884000,
+      "total_liabilities": 1246477000,
+      "operating_cash_flow": 1153865000,
+      "capital_expenditure": 12634000,
+      "free_cash_flow": 1141231000,
+      "r_and_d_expense": 507878000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 4475446000,
+      "gross_profit": 3686269000,
+      "operating_income": 1414015000,
+      "net_income": 1625033000,
+      "total_assets": 8900392000,
+      "total_liabilities": 1412381000,
+      "operating_cash_flow": 2134473000,
+      "capital_expenditure": 33882000,
+      "free_cash_flow": 2100591000,
+      "r_and_d_expense": 557677000
+    }
+  ]
+}

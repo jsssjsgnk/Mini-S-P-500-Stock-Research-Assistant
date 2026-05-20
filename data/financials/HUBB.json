@@ -1,0 +1,94 @@
+{
+  "ticker": "HUBB",
+  "company": "Hubbell Incorporated",
+  "cik": "0000048898",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048898.json",
+  "collected_at": "2026-05-20T10:04:08.358952+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048898.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1100100000,
+      "gross_profit": 289900000,
+      "operating_income": 532300000,
+      "net_income": 399500000,
+      "total_assets": 5281500000,
+      "total_liabilities": 3040800000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 90200000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4947900000,
+      "gross_profit": 1471600000,
+      "operating_income": 709100000,
+      "net_income": 545900000,
+      "total_assets": 5402600000,
+      "total_liabilities": 3032000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 129300000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5372900000,
+      "gross_profit": 1888100000,
+      "operating_income": 1038500000,
+      "net_income": 759800000,
+      "total_assets": 6914000000,
+      "total_liabilities": 4024700000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 165700000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 5628500000,
+      "gross_profit": 1904100000,
+      "operating_income": 1091600000,
+      "net_income": 777800000,
+      "total_assets": 6679100000,
+      "total_liabilities": 3396400000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 180400000,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1492700000,
+      "gross_profit": 525100000,
+      "operating_income": 1208800000,
+      "net_income": 224200000,
+      "total_assets": 8228800000,
+      "total_liabilities": 4370900000,
+      "operating_cash_flow": 1029800000,
+      "capital_expenditure": 155100000,
+      "free_cash_flow": 874700000,
+      "r_and_d_expense": null
+    }
+  ]
+}

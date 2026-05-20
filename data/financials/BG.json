@@ -1,0 +1,66 @@
+{
+  "ticker": "BG",
+  "company": "Bunge Global",
+  "cik": "0001996862",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996862.json",
+  "collected_at": "2026-05-20T10:02:11.118284+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996862.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2023,
+      "revenue": 17831000000,
+      "gross_profit": 1254000000,
+      "operating_income": null,
+      "net_income": 616000000,
+      "total_assets": 25372000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3308000000,
+      "capital_expenditure": 1122000000,
+      "free_cash_flow": 2186000000,
+      "r_and_d_expense": 35000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 15550000000,
+      "gross_profit": 1081000000,
+      "operating_income": null,
+      "net_income": 602000000,
+      "total_assets": 24899000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1900000000,
+      "capital_expenditure": 1376000000,
+      "free_cash_flow": 524000000,
+      "r_and_d_expense": 30000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 16944000000,
+      "gross_profit": 1011000000,
+      "operating_income": null,
+      "net_income": 95000000,
+      "total_assets": 44528000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 844000000,
+      "capital_expenditure": 1723000000,
+      "free_cash_flow": -879000000,
+      "r_and_d_expense": 28000000
+    }
+  ]
+}

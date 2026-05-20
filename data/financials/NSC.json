@@ -1,0 +1,94 @@
+{
+  "ticker": "NSC",
+  "company": "Norfolk Southern",
+  "cik": "0000702165",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000702165.json",
+  "collected_at": "2026-05-20T10:05:20.885708+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000702165.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11142000000,
+      "gross_profit": null,
+      "operating_income": 4447000000,
+      "net_income": 3005000000,
+      "total_assets": 38493000000,
+      "total_liabilities": 24852000000,
+      "operating_cash_flow": 4255000000,
+      "capital_expenditure": 1470000000,
+      "free_cash_flow": 2785000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12745000000,
+      "gross_profit": null,
+      "operating_income": 4809000000,
+      "net_income": 3270000000,
+      "total_assets": 38885000000,
+      "total_liabilities": 26152000000,
+      "operating_cash_flow": 4222000000,
+      "capital_expenditure": 1948000000,
+      "free_cash_flow": 2274000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12156000000,
+      "gross_profit": null,
+      "operating_income": 2851000000,
+      "net_income": 1827000000,
+      "total_assets": 41652000000,
+      "total_liabilities": 28871000000,
+      "operating_cash_flow": 3179000000,
+      "capital_expenditure": 2349000000,
+      "free_cash_flow": 830000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 12123000000,
+      "gross_profit": null,
+      "operating_income": 4071000000,
+      "net_income": 2622000000,
+      "total_assets": 43682000000,
+      "total_liabilities": 29376000000,
+      "operating_cash_flow": 4052000000,
+      "capital_expenditure": 2381000000,
+      "free_cash_flow": 1671000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 12180000000,
+      "gross_profit": null,
+      "operating_income": 4356000000,
+      "net_income": 2873000000,
+      "total_assets": 45236000000,
+      "total_liabilities": 29689000000,
+      "operating_cash_flow": 4361000000,
+      "capital_expenditure": 2204000000,
+      "free_cash_flow": 2157000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

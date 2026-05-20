@@ -1,0 +1,41 @@
+{
+  "ticker": "PTC",
+  "safe_ticker": "PTC",
+  "company": "PTC Inc.",
+  "cik": "0000857005",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-11-21",
+  "report_date": "2025-09-30",
+  "accession": "0001193125-25-291326",
+  "primary_document": "ptc-20250930.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/857005/000119312525291326/ptc-20250930.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/PTC/filing.html",
+  "text_path": "data/filings_10k/PTC/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/PTC/sections/item_1_business.txt",
+      "characters": 92236
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/PTC/sections/item_1a_risk_factors.txt",
+      "characters": 177579
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/PTC/sections/item_7_mda.txt",
+      "characters": 48185
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:29:19.548468+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

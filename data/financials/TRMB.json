@@ -1,0 +1,94 @@
+{
+  "ticker": "TRMB",
+  "company": "Trimble Inc.",
+  "cik": "0000864749",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000864749.json",
+  "collected_at": "2026-05-20T10:06:42.137384+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000864749.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 3659100000,
+      "gross_profit": 2034700000,
+      "operating_income": 561000000,
+      "net_income": 492700000,
+      "total_assets": 7099600000,
+      "total_liabilities": 3154900000,
+      "operating_cash_flow": 750500000,
+      "capital_expenditure": 46100000,
+      "free_cash_flow": 704400000,
+      "r_and_d_expense": 536600000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3676300000,
+      "gross_profit": 2105600000,
+      "operating_income": 510900000,
+      "net_income": 449700000,
+      "total_assets": 7269000000,
+      "total_liabilities": 3218800000,
+      "operating_cash_flow": 391200000,
+      "capital_expenditure": 43200000,
+      "free_cash_flow": 348000000,
+      "r_and_d_expense": 542100000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3798700000,
+      "gross_profit": 2332800000,
+      "operating_income": 448800000,
+      "net_income": 311300000,
+      "total_assets": 9539300000,
+      "total_liabilities": 5039200000,
+      "operating_cash_flow": 597100000,
+      "capital_expenditure": 42000000,
+      "free_cash_flow": 555100000,
+      "r_and_d_expense": 664300000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 3683300000,
+      "gross_profit": 2396300000,
+      "operating_income": 460700000,
+      "net_income": 1504400000,
+      "total_assets": 9488300000,
+      "total_liabilities": 3743000000,
+      "operating_cash_flow": 531400000,
+      "capital_expenditure": 33600000,
+      "free_cash_flow": 497800000,
+      "r_and_d_expense": 662300000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3587300000,
+      "gross_profit": 2477900000,
+      "operating_income": 592000000,
+      "net_income": 424000000,
+      "total_assets": 9312000000,
+      "total_liabilities": 3475800000,
+      "operating_cash_flow": 386200000,
+      "capital_expenditure": 25300000,
+      "free_cash_flow": 360900000,
+      "r_and_d_expense": 630700000
+    }
+  ]
+}

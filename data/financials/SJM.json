@@ -1,0 +1,94 @@
+{
+  "ticker": "SJM",
+  "company": "J.M. Smucker Company (The)",
+  "cik": "0000091419",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000091419.json",
+  "collected_at": "2026-05-20T10:06:18.381028+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000091419.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": 3138700000,
+      "operating_income": 1386800000,
+      "net_income": 876300000,
+      "total_assets": 16284200000,
+      "total_liabilities": 8159400000,
+      "operating_cash_flow": 1565000000,
+      "capital_expenditure": 306700000,
+      "free_cash_flow": 1258300000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": 2700700000,
+      "operating_income": 1023800000,
+      "net_income": 631700000,
+      "total_assets": 16055000000,
+      "total_liabilities": 7914900000,
+      "operating_cash_flow": 1136300000,
+      "capital_expenditure": 417500000,
+      "free_cash_flow": 718800000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": 2801800000,
+      "operating_income": 157500000,
+      "net_income": -91300000,
+      "total_assets": 14991400000,
+      "total_liabilities": 7700600000,
+      "operating_cash_flow": 1194400000,
+      "capital_expenditure": 477400000,
+      "free_cash_flow": 717000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": 3115400000,
+      "operating_income": 1305800000,
+      "net_income": 744000000,
+      "total_assets": 20273700000,
+      "total_liabilities": 12579800000,
+      "operating_cash_flow": 1229400000,
+      "capital_expenditure": 586500000,
+      "free_cash_flow": 642900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": null,
+      "gross_profit": 3384700000,
+      "operating_income": -673900000,
+      "net_income": -1230800000,
+      "total_assets": 17563300000,
+      "total_liabilities": 11480700000,
+      "operating_cash_flow": 1210400000,
+      "capital_expenditure": 393800000,
+      "free_cash_flow": 816600000,
+      "r_and_d_expense": null
+    }
+  ]
+}

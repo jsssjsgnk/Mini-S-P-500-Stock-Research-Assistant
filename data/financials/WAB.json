@@ -1,0 +1,94 @@
+{
+  "ticker": "WAB",
+  "company": "Wabtec",
+  "cik": "0000943452",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000943452.json",
+  "collected_at": "2026-05-20T10:07:03.544953+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000943452.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7822000000,
+      "gross_profit": 2369000000,
+      "operating_income": 876000000,
+      "net_income": 558000000,
+      "total_assets": 18454000000,
+      "total_liabilities": 8215000000,
+      "operating_cash_flow": 1073000000,
+      "capital_expenditure": 130000000,
+      "free_cash_flow": 943000000,
+      "r_and_d_expense": 176000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 8362000000,
+      "gross_profit": 2540000000,
+      "operating_income": 1011000000,
+      "net_income": 633000000,
+      "total_assets": 18516000000,
+      "total_liabilities": 8369000000,
+      "operating_cash_flow": 1038000000,
+      "capital_expenditure": 149000000,
+      "free_cash_flow": 889000000,
+      "r_and_d_expense": 209000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9677000000,
+      "gross_profit": 2944000000,
+      "operating_income": 1266000000,
+      "net_income": 815000000,
+      "total_assets": 18988000000,
+      "total_liabilities": 8464000000,
+      "operating_cash_flow": 1201000000,
+      "capital_expenditure": 186000000,
+      "free_cash_flow": 1015000000,
+      "r_and_d_expense": 218000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 10387000000,
+      "gross_profit": 3366000000,
+      "operating_income": 1609000000,
+      "net_income": 1056000000,
+      "total_assets": 18702000000,
+      "total_liabilities": 8569000000,
+      "operating_cash_flow": 1834000000,
+      "capital_expenditure": 207000000,
+      "free_cash_flow": 1627000000,
+      "r_and_d_expense": 206000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 11167000000,
+      "gross_profit": 3806000000,
+      "operating_income": 1793000000,
+      "net_income": 1170000000,
+      "total_assets": 22069000000,
+      "total_liabilities": 10879000000,
+      "operating_cash_flow": 1759000000,
+      "capital_expenditure": 260000000,
+      "free_cash_flow": 1499000000,
+      "r_and_d_expense": 223000000
+    }
+  ]
+}

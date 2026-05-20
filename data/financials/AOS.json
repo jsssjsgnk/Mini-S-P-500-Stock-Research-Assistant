@@ -1,0 +1,94 @@
+{
+  "ticker": "AOS",
+  "company": "A. O. Smith",
+  "cik": "0000091142",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000091142.json",
+  "collected_at": "2026-05-20T10:01:17.053892+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000091142.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2020,
+      "revenue": 834500000,
+      "gross_profit": 324100000,
+      "operating_income": 503200000,
+      "net_income": 120000000,
+      "total_assets": 3160700000,
+      "total_liabilities": 1312400000,
+      "operating_cash_flow": 562100000,
+      "capital_expenditure": 56800000,
+      "free_cash_flow": 505300000,
+      "r_and_d_expense": 80700000
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue": 3538900000,
+      "gross_profit": 1310900000,
+      "operating_income": 682000000,
+      "net_income": 487100000,
+      "total_assets": 3474400000,
+      "total_liabilities": 1642200000,
+      "operating_cash_flow": 641100000,
+      "capital_expenditure": 75100000,
+      "free_cash_flow": 566000000,
+      "r_and_d_expense": 94200000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 3753900000,
+      "gross_profit": 1329600000,
+      "operating_income": 362000000,
+      "net_income": 235700000,
+      "total_assets": 3332300000,
+      "total_liabilities": 1584600000,
+      "operating_cash_flow": 391400000,
+      "capital_expenditure": 70300000,
+      "free_cash_flow": 321100000,
+      "r_and_d_expense": 89000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 3852800000,
+      "gross_profit": 1484800000,
+      "operating_income": 809600000,
+      "net_income": 556600000,
+      "total_assets": 3213900000,
+      "total_liabilities": 1369500000,
+      "operating_cash_flow": 670300000,
+      "capital_expenditure": 72600000,
+      "free_cash_flow": 597700000,
+      "r_and_d_expense": 97500000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 3830200000,
+      "gross_profit": 1487400000,
+      "operating_income": 728600000,
+      "net_income": 546200000,
+      "total_assets": 3142800000,
+      "total_liabilities": 1284800000,
+      "operating_cash_flow": 616800000,
+      "capital_expenditure": 70800000,
+      "free_cash_flow": 546000000,
+      "r_and_d_expense": 95000000
+    }
+  ]
+}

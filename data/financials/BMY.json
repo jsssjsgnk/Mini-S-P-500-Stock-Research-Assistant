@@ -1,0 +1,94 @@
+{
+  "ticker": "BMY",
+  "company": "Bristol Myers Squibb",
+  "cik": "0000014272",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000014272.json",
+  "collected_at": "2026-05-20T10:02:07.641020+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000014272.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 46385000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6994000000,
+      "total_assets": 109314000000,
+      "total_liabilities": 73308000000,
+      "operating_cash_flow": 16207000000,
+      "capital_expenditure": 973000000,
+      "free_cash_flow": 15234000000,
+      "r_and_d_expense": 11354000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 46159000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6327000000,
+      "total_assets": 96820000000,
+      "total_liabilities": 65702000000,
+      "operating_cash_flow": 13066000000,
+      "capital_expenditure": 1118000000,
+      "free_cash_flow": 11948000000,
+      "r_and_d_expense": 9509000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 45006000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 8025000000,
+      "total_assets": 95159000000,
+      "total_liabilities": 65674000000,
+      "operating_cash_flow": 13860000000,
+      "capital_expenditure": 1209000000,
+      "free_cash_flow": 12651000000,
+      "r_and_d_expense": 9299000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 48300000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": -8948000000,
+      "total_assets": 92603000000,
+      "total_liabilities": 76215000000,
+      "operating_cash_flow": 15190000000,
+      "capital_expenditure": 1248000000,
+      "free_cash_flow": 13942000000,
+      "r_and_d_expense": 11159000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 48194000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 7054000000,
+      "total_assets": 90038000000,
+      "total_liabilities": 71533000000,
+      "operating_cash_flow": 14156000000,
+      "capital_expenditure": 1311000000,
+      "free_cash_flow": 12845000000,
+      "r_and_d_expense": 9951000000
+    }
+  ]
+}

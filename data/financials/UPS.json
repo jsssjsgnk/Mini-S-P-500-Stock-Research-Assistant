@@ -1,0 +1,94 @@
+{
+  "ticker": "UPS",
+  "company": "United Parcel Service",
+  "cik": "0001090727",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090727.json",
+  "collected_at": "2026-05-20T10:06:49.885948+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090727.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 97287000000,
+      "gross_profit": null,
+      "operating_income": 12810000000,
+      "net_income": 12890000000,
+      "total_assets": 69405000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 15007000000,
+      "capital_expenditure": 4194000000,
+      "free_cash_flow": 10813000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 100338000000,
+      "gross_profit": null,
+      "operating_income": 13094000000,
+      "net_income": 11548000000,
+      "total_assets": 71124000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 14104000000,
+      "capital_expenditure": 4769000000,
+      "free_cash_flow": 9335000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 90958000000,
+      "gross_profit": null,
+      "operating_income": 9141000000,
+      "net_income": 6708000000,
+      "total_assets": 70857000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 10238000000,
+      "capital_expenditure": 5158000000,
+      "free_cash_flow": 5080000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 91070000000,
+      "gross_profit": null,
+      "operating_income": 8468000000,
+      "net_income": 5782000000,
+      "total_assets": 70070000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 10122000000,
+      "capital_expenditure": 3909000000,
+      "free_cash_flow": 6213000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 88661000000,
+      "gross_profit": null,
+      "operating_income": 7867000000,
+      "net_income": 5572000000,
+      "total_assets": 73090000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 8450000000,
+      "capital_expenditure": 3685000000,
+      "free_cash_flow": 4765000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

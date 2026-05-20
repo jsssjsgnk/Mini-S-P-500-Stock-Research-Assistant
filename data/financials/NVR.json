@@ -1,0 +1,94 @@
+{
+  "ticker": "NVR",
+  "company": "NVR, Inc.",
+  "cik": "0000906163",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000906163.json",
+  "collected_at": "2026-05-20T10:05:26.058666+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000906163.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 8951025000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1236719000,
+      "total_assets": 5834475000,
+      "total_liabilities": 2832097000,
+      "operating_cash_flow": 1242393000,
+      "capital_expenditure": 17875000,
+      "free_cash_flow": 1224518000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 10526434000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1725575000,
+      "total_assets": 5660973000,
+      "total_liabilities": 2154124000,
+      "operating_cash_flow": 1870101000,
+      "capital_expenditure": 18428000,
+      "free_cash_flow": 1851673000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9518202000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1591611000,
+      "total_assets": 6601757000,
+      "total_liabilities": 2237032000,
+      "operating_cash_flow": 1497993000,
+      "capital_expenditure": 24877000,
+      "free_cash_flow": 1473116000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 10524479000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1681928000,
+      "total_assets": 6380988000,
+      "total_liabilities": 2170916000,
+      "operating_cash_flow": 1374462000,
+      "capital_expenditure": 29212000,
+      "free_cash_flow": 1345250000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 10323959000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1339816000,
+      "total_assets": 5856930000,
+      "total_liabilities": 1992061000,
+      "operating_cash_flow": 1121320000,
+      "capital_expenditure": 24508000,
+      "free_cash_flow": 1096812000,
+      "r_and_d_expense": null
+    }
+  ]
+}

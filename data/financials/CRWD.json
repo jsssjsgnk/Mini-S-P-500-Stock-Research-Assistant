@@ -1,0 +1,94 @@
+{
+  "ticker": "CRWD",
+  "company": "CrowdStrike",
+  "cik": "0001535527",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001535527.json",
+  "collected_at": "2026-05-20T10:02:53.753496+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001535527.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": null,
+      "gross_profit": 644893000,
+      "operating_income": -92529000,
+      "net_income": -140077000,
+      "total_assets": 2732533000,
+      "total_liabilities": 1860659000,
+      "operating_cash_flow": 356566000,
+      "capital_expenditure": 52799000,
+      "free_cash_flow": 303767000,
+      "r_and_d_expense": 214670000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": null,
+      "gross_profit": 1640005000,
+      "operating_income": -190112000,
+      "net_income": -183245000,
+      "total_assets": 5026540000,
+      "total_liabilities": 3539106000,
+      "operating_cash_flow": 941007000,
+      "capital_expenditure": 235019000,
+      "free_cash_flow": 705988000,
+      "r_and_d_expense": 608364000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": null,
+      "gross_profit": 2299832000,
+      "operating_income": -1995000,
+      "net_income": 89327000,
+      "total_assets": 6646520000,
+      "total_liabilities": 4309431000,
+      "operating_cash_flow": 1166207000,
+      "capital_expenditure": 176529000,
+      "free_cash_flow": 989678000,
+      "r_and_d_expense": 768497000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": null,
+      "gross_profit": 2962143000,
+      "operating_income": -120430000,
+      "net_income": -19271000,
+      "total_assets": 8701578000,
+      "total_liabilities": 5382661000,
+      "operating_cash_flow": 1381727000,
+      "capital_expenditure": 254852000,
+      "free_cash_flow": 1126875000,
+      "r_and_d_expense": 1076901000
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": null,
+      "gross_profit": 3593076000,
+      "operating_income": -293292000,
+      "net_income": -162502000,
+      "total_assets": 11086684000,
+      "total_liabilities": 6614079000,
+      "operating_cash_flow": 1612349000,
+      "capital_expenditure": 302108000,
+      "free_cash_flow": 1310241000,
+      "r_and_d_expense": 1384770000
+    }
+  ]
+}

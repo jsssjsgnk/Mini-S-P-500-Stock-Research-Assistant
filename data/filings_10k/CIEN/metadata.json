@@ -1,0 +1,41 @@
+{
+  "ticker": "CIEN",
+  "safe_ticker": "CIEN",
+  "company": "Ciena",
+  "cik": "0000936395",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-12-12",
+  "report_date": "2025-11-01",
+  "accession": "0001628280-25-056698",
+  "primary_document": "cien-20251101.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828025056698/cien-20251101.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/CIEN/filing.html",
+  "text_path": "data/filings_10k/CIEN/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/CIEN/sections/item_1_business.txt",
+      "characters": 43214
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/CIEN/sections/item_1a_risk_factors.txt",
+      "characters": 41210
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/CIEN/sections/item_7_mda.txt",
+      "characters": 126115
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:23:46.187801+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

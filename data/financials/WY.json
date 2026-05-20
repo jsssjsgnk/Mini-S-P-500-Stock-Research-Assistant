@@ -1,0 +1,94 @@
+{
+  "ticker": "WY",
+  "company": "Weyerhaeuser",
+  "cik": "0000106535",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000106535.json",
+  "collected_at": "2026-05-20T10:07:11.499666+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000106535.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 10201000000,
+      "gross_profit": 4098000000,
+      "operating_income": 3643000000,
+      "net_income": 2607000000,
+      "total_assets": 17652000000,
+      "total_liabilities": 6885000000,
+      "operating_cash_flow": 3159000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 5000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 10184000000,
+      "gross_profit": 3620000000,
+      "operating_income": 3080000000,
+      "net_income": 1880000000,
+      "total_assets": 17340000000,
+      "total_liabilities": 6591000000,
+      "operating_cash_flow": 2832000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 6000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 7674000000,
+      "gross_profit": 1682000000,
+      "operating_income": 1186000000,
+      "net_income": 839000000,
+      "total_assets": 16983000000,
+      "total_liabilities": 6747000000,
+      "operating_cash_flow": 1433000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 7000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7124000000,
+      "gross_profit": 1313000000,
+      "operating_income": 685000000,
+      "net_income": 396000000,
+      "total_assets": 16536000000,
+      "total_liabilities": 6815000000,
+      "operating_cash_flow": 1008000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 7000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 6905000000,
+      "gross_profit": 1025000000,
+      "operating_income": 731000000,
+      "net_income": 324000000,
+      "total_assets": 16613000000,
+      "total_liabilities": 7187000000,
+      "operating_cash_flow": 562000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": 5000000
+    }
+  ]
+}

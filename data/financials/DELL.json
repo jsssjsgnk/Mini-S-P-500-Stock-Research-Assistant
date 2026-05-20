@@ -1,0 +1,94 @@
+{
+  "ticker": "DELL",
+  "company": "Dell Technologies",
+  "cik": "0001571996",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
+  "collected_at": "2026-05-20T10:03:02.060774+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "revenue": 27992000000,
+      "gross_profit": 5618000000,
+      "operating_income": 4659000000,
+      "net_income": 2000000,
+      "total_assets": 92735000000,
+      "total_liabilities": 94315000000,
+      "operating_cash_flow": 10307000000,
+      "capital_expenditure": 2796000000,
+      "free_cash_flow": 7511000000,
+      "r_and_d_expense": 2577000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 102301000000,
+      "gross_profit": 22686000000,
+      "operating_income": 5771000000,
+      "net_income": 2442000000,
+      "total_assets": 89611000000,
+      "total_liabilities": 92636000000,
+      "operating_cash_flow": 3565000000,
+      "capital_expenditure": 3003000000,
+      "free_cash_flow": 562000000,
+      "r_and_d_expense": 2779000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 88425000000,
+      "gross_profit": 20869000000,
+      "operating_income": 5211000000,
+      "net_income": 3211000000,
+      "total_assets": 82089000000,
+      "total_liabilities": 84398000000,
+      "operating_cash_flow": 8676000000,
+      "capital_expenditure": 2756000000,
+      "free_cash_flow": 5920000000,
+      "r_and_d_expense": 2801000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 23931000000,
+      "gross_profit": 5678000000,
+      "operating_income": 2159000000,
+      "net_income": 1533000000,
+      "total_assets": 79746000000,
+      "total_liabilities": 81133000000,
+      "operating_cash_flow": 4521000000,
+      "capital_expenditure": 2652000000,
+      "free_cash_flow": 1869000000,
+      "r_and_d_expense": 3061000000
+    },
+    {
+      "fiscal_year": 2026,
+      "revenue": 113538000000,
+      "gross_profit": 22707000000,
+      "operating_income": 8149000000,
+      "net_income": 5936000000,
+      "total_assets": 101286000000,
+      "total_liabilities": 103756000000,
+      "operating_cash_flow": 11185000000,
+      "capital_expenditure": 2633000000,
+      "free_cash_flow": 8552000000,
+      "r_and_d_expense": 3142000000
+    }
+  ]
+}

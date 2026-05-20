@@ -1,0 +1,94 @@
+{
+  "ticker": "ANET",
+  "company": "Arista Networks",
+  "cik": "0001596532",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001596532.json",
+  "collected_at": "2026-05-20T10:01:47.057352+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001596532.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 2948037000,
+      "gross_profit": 1880779000,
+      "operating_income": 924739000,
+      "net_income": 840854000,
+      "total_assets": 5734429000,
+      "total_liabilities": 1755829000,
+      "operating_cash_flow": 1015856000,
+      "capital_expenditure": 64736000,
+      "free_cash_flow": 951120000,
+      "r_and_d_expense": 586752000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 4381310000,
+      "gross_profit": 2675696000,
+      "operating_income": 1527106000,
+      "net_income": 1352446000,
+      "total_assets": 6775410000,
+      "total_liabilities": 1889590000,
+      "operating_cash_flow": 492813000,
+      "capital_expenditure": 44644000,
+      "free_cash_flow": 448169000,
+      "r_and_d_expense": 728394000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 5860168000,
+      "gross_profit": 3630281000,
+      "operating_income": 2257249000,
+      "net_income": 2087321000,
+      "total_assets": 9946806000,
+      "total_liabilities": 2727747000,
+      "operating_cash_flow": 2034014000,
+      "capital_expenditure": 34434000,
+      "free_cash_flow": 1999580000,
+      "r_and_d_expense": 854918000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 7003146000,
+      "gross_profit": 4491303000,
+      "operating_income": 2944616000,
+      "net_income": 2852054000,
+      "total_assets": 14043921000,
+      "total_liabilities": 4049114000,
+      "operating_cash_flow": 3708235000,
+      "capital_expenditure": 32032000,
+      "free_cash_flow": 3676203000,
+      "r_and_d_expense": 996717000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9005700000,
+      "gross_profit": 5768700000,
+      "operating_income": 3856100000,
+      "net_income": 3511400000,
+      "total_assets": 19448600000,
+      "total_liabilities": 7078100000,
+      "operating_cash_flow": 4371900000,
+      "capital_expenditure": 119500000,
+      "free_cash_flow": 4252400000,
+      "r_and_d_expense": 1237300000
+    }
+  ]
+}

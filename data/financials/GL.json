@@ -1,0 +1,94 @@
+{
+  "ticker": "GL",
+  "company": "Globe Life",
+  "cik": "0000320335",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320335.json",
+  "collected_at": "2026-05-20T10:03:56.671532+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320335.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5112869000,
+      "gross_profit": 853071000,
+      "operating_income": 864969000,
+      "net_income": 744959000,
+      "total_assets": 29768048000,
+      "total_liabilities": 21125242000,
+      "operating_cash_flow": 1437680000,
+      "capital_expenditure": 38244000,
+      "free_cash_flow": 1399436000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 5214906000,
+      "gross_profit": 982859000,
+      "operating_income": 990666000,
+      "net_income": 739704000,
+      "total_assets": 25537159000,
+      "total_liabilities": 20641298000,
+      "operating_cash_flow": 1422194000,
+      "capital_expenditure": 27929000,
+      "free_cash_flow": 1394265000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1415691000,
+      "gross_profit": 1259942000,
+      "operating_income": 1265012000,
+      "net_income": 274802000,
+      "total_assets": 28051499000,
+      "total_liabilities": 23564696000,
+      "operating_cash_flow": 1482425000,
+      "capital_expenditure": 49553000,
+      "free_cash_flow": 1432872000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 5778069000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1070762000,
+      "total_assets": 29076181000,
+      "total_liabilities": 23770661000,
+      "operating_cash_flow": 1402440000,
+      "capital_expenditure": 71045000,
+      "free_cash_flow": 1331395000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 5994318000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1161238000,
+      "total_assets": 30813692000,
+      "total_liabilities": 24839113000,
+      "operating_cash_flow": 1396391000,
+      "capital_expenditure": 142484000,
+      "free_cash_flow": 1253907000,
+      "r_and_d_expense": null
+    }
+  ]
+}

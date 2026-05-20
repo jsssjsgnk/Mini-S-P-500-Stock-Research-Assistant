@@ -1,0 +1,94 @@
+{
+  "ticker": "BIIB",
+  "company": "Biogen",
+  "cik": "0000875045",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000875045.json",
+  "collected_at": "2026-05-20T10:02:02.398178+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000875045.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 10981700000,
+      "gross_profit": null,
+      "operating_income": 2840700000,
+      "net_income": 1556100000,
+      "total_assets": 23877300000,
+      "total_liabilities": 12917600000,
+      "operating_cash_flow": 3639900000,
+      "capital_expenditure": 258100000,
+      "free_cash_flow": 3381800000,
+      "r_and_d_expense": 2501200000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 10173400000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3046900000,
+      "total_assets": 24554100000,
+      "total_liabilities": 11165700000,
+      "operating_cash_flow": 1384300000,
+      "capital_expenditure": 240300000,
+      "free_cash_flow": 1144000000,
+      "r_and_d_expense": 2231100000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 9835600000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1161100000,
+      "total_assets": 26844800000,
+      "total_liabilities": 12045400000,
+      "operating_cash_flow": 1547200000,
+      "capital_expenditure": 277000000,
+      "free_cash_flow": 1270200000,
+      "r_and_d_expense": 2462000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 9675900000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1632200000,
+      "total_assets": 28049300000,
+      "total_liabilities": 11333300000,
+      "operating_cash_flow": 2875500000,
+      "capital_expenditure": 153700000,
+      "free_cash_flow": 2721800000,
+      "r_and_d_expense": 2041800000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 9890600000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 1292900000,
+      "total_assets": 29439500000,
+      "total_liabilities": 11182700000,
+      "operating_cash_flow": 2204600000,
+      "capital_expenditure": 153800000,
+      "free_cash_flow": 2050800000,
+      "r_and_d_expense": 1778600000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "LIN",
+  "company": "Linde plc",
+  "cik": "0001707925",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001707925.json",
+  "collected_at": "2026-05-20T10:04:43.814180+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001707925.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 30793000000,
+      "gross_profit": null,
+      "operating_income": 4984000000,
+      "net_income": 3826000000,
+      "total_assets": 81605000000,
+      "total_liabilities": 36164000000,
+      "operating_cash_flow": null,
+      "capital_expenditure": 3086000000,
+      "free_cash_flow": null,
+      "r_and_d_expense": 143000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 33364000000,
+      "gross_profit": null,
+      "operating_income": 5369000000,
+      "net_income": 4147000000,
+      "total_assets": 79658000000,
+      "total_liabilities": 38271000000,
+      "operating_cash_flow": 8864000000,
+      "capital_expenditure": 3173000000,
+      "free_cash_flow": 5691000000,
+      "r_and_d_expense": 143000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 32854000000,
+      "gross_profit": null,
+      "operating_income": 8024000000,
+      "net_income": 6199000000,
+      "total_assets": 80811000000,
+      "total_liabilities": 39716000000,
+      "operating_cash_flow": 9305000000,
+      "capital_expenditure": 3787000000,
+      "free_cash_flow": 5518000000,
+      "r_and_d_expense": 146000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 33005000000,
+      "gross_profit": null,
+      "operating_income": 8635000000,
+      "net_income": 6565000000,
+      "total_assets": 80147000000,
+      "total_liabilities": 40659000000,
+      "operating_cash_flow": 9423000000,
+      "capital_expenditure": 4497000000,
+      "free_cash_flow": 4926000000,
+      "r_and_d_expense": 150000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 33986000000,
+      "gross_profit": null,
+      "operating_income": 8923000000,
+      "net_income": 6898000000,
+      "total_assets": 86817000000,
+      "total_liabilities": 47076000000,
+      "operating_cash_flow": 10350000000,
+      "capital_expenditure": 5261000000,
+      "free_cash_flow": 5089000000,
+      "r_and_d_expense": 147000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "MO",
+  "company": "Altria",
+  "cik": "0000764180",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764180.json",
+  "collected_at": "2026-05-20T10:01:31.193522+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764180.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 26013000000,
+      "gross_profit": 13992000000,
+      "operating_income": 11560000000,
+      "net_income": 2475000000,
+      "total_assets": 39523000000,
+      "total_liabilities": 41129000000,
+      "operating_cash_flow": 8405000000,
+      "capital_expenditure": 169000000,
+      "free_cash_flow": 8236000000,
+      "r_and_d_expense": 145000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 25096000000,
+      "gross_profit": 14246000000,
+      "operating_income": 11919000000,
+      "net_income": 5764000000,
+      "total_assets": 36954000000,
+      "total_liabilities": 40877000000,
+      "operating_cash_flow": 8256000000,
+      "capital_expenditure": 205000000,
+      "free_cash_flow": 8051000000,
+      "r_and_d_expense": 162000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 24483000000,
+      "gross_profit": 14284000000,
+      "operating_income": 11547000000,
+      "net_income": 8130000000,
+      "total_assets": 38570000000,
+      "total_liabilities": 42060000000,
+      "operating_cash_flow": 9287000000,
+      "capital_expenditure": 196000000,
+      "free_cash_flow": 9091000000,
+      "r_and_d_expense": 220000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 24018000000,
+      "gross_profit": 14367000000,
+      "operating_income": 11241000000,
+      "net_income": 11264000000,
+      "total_assets": 35177000000,
+      "total_liabilities": 37365000000,
+      "operating_cash_flow": 8753000000,
+      "capital_expenditure": 142000000,
+      "free_cash_flow": 8611000000,
+      "r_and_d_expense": 208000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 23279000000,
+      "gross_profit": 14542000000,
+      "operating_income": 9899000000,
+      "net_income": 6947000000,
+      "total_assets": 35017000000,
+      "total_liabilities": 38469000000,
+      "operating_cash_flow": 9290000000,
+      "capital_expenditure": 216000000,
+      "free_cash_flow": 9074000000,
+      "r_and_d_expense": 195000000
+    }
+  ]
+}

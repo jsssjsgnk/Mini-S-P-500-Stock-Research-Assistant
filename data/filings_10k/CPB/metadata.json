@@ -1,0 +1,41 @@
+{
+  "ticker": "CPB",
+  "safe_ticker": "CPB",
+  "company": "Campbell's Company (The)",
+  "cik": "0000016732",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-09-18",
+  "report_date": "2025-08-03",
+  "accession": "0000016732-25-000112",
+  "primary_document": "cpb-20250803.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673225000112/cpb-20250803.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/CPB/filing.html",
+  "text_path": "data/filings_10k/CPB/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/CPB/sections/item_1_business.txt",
+      "characters": 17192
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/CPB/sections/item_1a_risk_factors.txt",
+      "characters": 49197
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/CPB/sections/item_7_mda.txt",
+      "characters": 159632
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:23:20.732972+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

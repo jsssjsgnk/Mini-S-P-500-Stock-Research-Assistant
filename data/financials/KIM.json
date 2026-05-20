@@ -1,0 +1,94 @@
+{
+  "ticker": "KIM",
+  "company": "Kimco Realty",
+  "cik": "0000879101",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000879101.json",
+  "collected_at": "2026-05-20T10:04:33.063596+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000879101.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 1364585000,
+      "gross_profit": null,
+      "operating_income": 424286000,
+      "net_income": 844059000,
+      "total_assets": 18459199000,
+      "total_liabilities": 8335537000,
+      "operating_cash_flow": 618875000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 1727684000,
+      "gross_profit": null,
+      "operating_income": 565464000,
+      "net_income": 125976000,
+      "total_assets": 17826122000,
+      "total_liabilities": 8086280000,
+      "operating_cash_flow": 861114000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 1783400000,
+      "gross_profit": null,
+      "operating_income": 638777000,
+      "net_income": 654273000,
+      "total_assets": 18274022000,
+      "total_liabilities": 8548287000,
+      "operating_cash_flow": 1071607000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 2037014000,
+      "gross_profit": null,
+      "operating_income": 629088000,
+      "net_income": 410785000,
+      "total_assets": 20309896000,
+      "total_liabilities": 9464107000,
+      "operating_cash_flow": 1005621000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 2140116000,
+      "gross_profit": null,
+      "operating_income": 770823000,
+      "net_income": 584741000,
+      "total_assets": 19688250000,
+      "total_liabilities": 9120372000,
+      "operating_cash_flow": 1120015000,
+      "capital_expenditure": 18400000,
+      "free_cash_flow": 1101615000,
+      "r_and_d_expense": null
+    }
+  ]
+}

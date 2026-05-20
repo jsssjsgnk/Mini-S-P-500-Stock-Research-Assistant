@@ -1,0 +1,94 @@
+{
+  "ticker": "IFF",
+  "company": "International Flavors & Fragrances",
+  "cik": "0000051253",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051253.json",
+  "collected_at": "2026-05-20T10:04:19.040545+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051253.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 11656000000,
+      "gross_profit": 3735000000,
+      "operating_income": 585000000,
+      "net_income": 279000000,
+      "total_assets": 39658000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1437000000,
+      "capital_expenditure": 393000000,
+      "free_cash_flow": 1044000000,
+      "r_and_d_expense": 629000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12440000000,
+      "gross_profit": 4151000000,
+      "operating_income": -1326000000,
+      "net_income": -1864000000,
+      "total_assets": 35407000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 397000000,
+      "capital_expenditure": 504000000,
+      "free_cash_flow": -107000000,
+      "r_and_d_expense": 603000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 11479000000,
+      "gross_profit": 3681000000,
+      "operating_income": -2110000000,
+      "net_income": -2563000000,
+      "total_assets": 30978000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1439000000,
+      "capital_expenditure": 503000000,
+      "free_cash_flow": 936000000,
+      "r_and_d_expense": 636000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11484000000,
+      "gross_profit": 4124000000,
+      "operating_income": 766000000,
+      "net_income": 247000000,
+      "total_assets": 28667000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1070000000,
+      "capital_expenditure": 463000000,
+      "free_cash_flow": 607000000,
+      "r_and_d_expense": 671000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 10890000000,
+      "gross_profit": 3938000000,
+      "operating_income": -382000000,
+      "net_income": -359000000,
+      "total_assets": 25539000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 850000000,
+      "capital_expenditure": 594000000,
+      "free_cash_flow": 256000000,
+      "r_and_d_expense": 694000000
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ticker": "MLM",
+  "company": "Martin Marietta Materials",
+  "cik": "0000916076",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000916076.json",
+  "collected_at": "2026-05-20T10:04:53.501906+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000916076.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 5414000000,
+      "gross_profit": 1348400000,
+      "operating_income": 973800000,
+      "net_income": 702500000,
+      "total_assets": 14393000000,
+      "total_liabilities": 7855400000,
+      "operating_cash_flow": 1137700000,
+      "capital_expenditure": 423100000,
+      "free_cash_flow": 714600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 6160700000,
+      "gross_profit": 1423300000,
+      "operating_income": 1206700000,
+      "net_income": 866800000,
+      "total_assets": 14993600000,
+      "total_liabilities": 7820800000,
+      "operating_cash_flow": 991200000,
+      "capital_expenditure": 481800000,
+      "free_cash_flow": 509400000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 6777200000,
+      "gross_profit": 2022600000,
+      "operating_income": 1596000000,
+      "net_income": 1168900000,
+      "total_assets": 15124900000,
+      "total_liabilities": 7089300000,
+      "operating_cash_flow": 1528400000,
+      "capital_expenditure": 650300000,
+      "free_cash_flow": 878100000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 6536000000,
+      "gross_profit": 1878000000,
+      "operating_income": 2707000000,
+      "net_income": 1995000000,
+      "total_assets": 18170000000,
+      "total_liabilities": 8714000000,
+      "operating_cash_flow": 1459000000,
+      "capital_expenditure": 855000000,
+      "free_cash_flow": 604000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 1534000000,
+      "gross_profit": 468000000,
+      "operating_income": 1437000000,
+      "net_income": 279000000,
+      "total_assets": 18711000000,
+      "total_liabilities": 8677000000,
+      "operating_cash_flow": 1785000000,
+      "capital_expenditure": 807000000,
+      "free_cash_flow": 978000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

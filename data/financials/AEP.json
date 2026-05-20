@@ -1,0 +1,94 @@
+{
+  "ticker": "AEP",
+  "company": "American Electric Power",
+  "cik": "0000004904",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004904.json",
+  "collected_at": "2026-05-20T10:01:34.300052+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004904.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 16792000000,
+      "gross_profit": null,
+      "operating_income": 3411300000,
+      "net_income": 2488100000,
+      "total_assets": 87668700000,
+      "total_liabilities": 64945200000,
+      "operating_cash_flow": 3839900000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 19639500000,
+      "gross_profit": null,
+      "operating_income": 3482700000,
+      "net_income": 2305600000,
+      "total_assets": 93469400000,
+      "total_liabilities": 69301100000,
+      "operating_cash_flow": 5288000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 18982300000,
+      "gross_profit": null,
+      "operating_income": 3556200000,
+      "net_income": 2212600000,
+      "total_assets": 96684000000,
+      "total_liabilities": 71355600000,
+      "operating_cash_flow": 5012200000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 19969700000,
+      "gross_profit": null,
+      "operating_income": 4303600000,
+      "net_income": 2975800000,
+      "total_assets": 103078000000,
+      "total_liabilities": 76054100000,
+      "operating_cash_flow": 6804300000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 21702000000,
+      "gross_profit": null,
+      "operating_income": 5319000000,
+      "net_income": 3696000000,
+      "total_assets": 114460000000,
+      "total_liabilities": 82204000000,
+      "operating_cash_flow": 6944000000,
+      "capital_expenditure": 3453000000,
+      "free_cash_flow": 3491000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

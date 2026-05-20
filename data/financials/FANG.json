@@ -1,0 +1,94 @@
+{
+  "ticker": "FANG",
+  "company": "Diamondback Energy",
+  "cik": "0001539838",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001539838.json",
+  "collected_at": "2026-05-20T10:03:04.708065+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001539838.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 6747000000,
+      "gross_profit": null,
+      "operating_income": 4001000000,
+      "net_income": 2182000000,
+      "total_assets": 22898000000,
+      "total_liabilities": 9653000000,
+      "operating_cash_flow": 3944000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 9566000000,
+      "gross_profit": null,
+      "operating_income": 6508000000,
+      "net_income": 4386000000,
+      "total_assets": 26209000000,
+      "total_liabilities": 10519000000,
+      "operating_cash_flow": 6325000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 8412000000,
+      "gross_profit": null,
+      "operating_income": 4570000000,
+      "net_income": 3143000000,
+      "total_assets": 29001000000,
+      "total_liabilities": 11571000000,
+      "operating_cash_flow": 5920000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 11066000000,
+      "gross_profit": null,
+      "operating_income": 4396000000,
+      "net_income": 3338000000,
+      "total_assets": 67292000000,
+      "total_liabilities": 27430000000,
+      "operating_cash_flow": 6413000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 15026000000,
+      "gross_profit": null,
+      "operating_income": 1266000000,
+      "net_income": 1664000000,
+      "total_assets": 71059000000,
+      "total_liabilities": 28092000000,
+      "operating_cash_flow": 8758000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

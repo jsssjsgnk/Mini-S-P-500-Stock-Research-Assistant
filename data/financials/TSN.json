@@ -1,0 +1,94 @@
+{
+  "ticker": "TSN",
+  "company": "Tyson Foods",
+  "cik": "0000100493",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100493.json",
+  "collected_at": "2026-05-20T10:06:44.595865+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100493.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 47049000000,
+      "gross_profit": 6526000000,
+      "operating_income": 4396000000,
+      "net_income": 3047000000,
+      "total_assets": 36309000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3840000000,
+      "capital_expenditure": 1209000000,
+      "free_cash_flow": 2631000000,
+      "r_and_d_expense": 114000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 53282000000,
+      "gross_profit": 6668000000,
+      "operating_income": 4410000000,
+      "net_income": 3238000000,
+      "total_assets": 36821000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2687000000,
+      "capital_expenditure": 1887000000,
+      "free_cash_flow": 800000000,
+      "r_and_d_expense": 108000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 52881000000,
+      "gross_profit": 2631000000,
+      "operating_income": -395000000,
+      "net_income": -648000000,
+      "total_assets": 36251000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 1752000000,
+      "capital_expenditure": 1939000000,
+      "free_cash_flow": -187000000,
+      "r_and_d_expense": 114000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 53309000000,
+      "gross_profit": 3627000000,
+      "operating_income": 1409000000,
+      "net_income": 800000000,
+      "total_assets": 37100000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2590000000,
+      "capital_expenditure": 1132000000,
+      "free_cash_flow": 1458000000,
+      "r_and_d_expense": 106000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 54441000000,
+      "gross_profit": 3562000000,
+      "operating_income": 1098000000,
+      "net_income": 474000000,
+      "total_assets": 36658000000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2155000000,
+      "capital_expenditure": 978000000,
+      "free_cash_flow": 1177000000,
+      "r_and_d_expense": 126000000
+    }
+  ]
+}

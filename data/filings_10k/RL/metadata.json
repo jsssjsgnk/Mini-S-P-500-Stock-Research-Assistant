@@ -1,0 +1,41 @@
+{
+  "ticker": "RL",
+  "safe_ticker": "RL",
+  "company": "Ralph Lauren Corporation",
+  "cik": "0001037038",
+  "form": "10-K",
+  "filing_year": 2025,
+  "filing_date": "2025-05-22",
+  "report_date": "2025-03-29",
+  "accession": "0001037038-25-000011",
+  "primary_document": "rl-20250329.htm",
+  "source_type": "SEC EDGAR latest available Form 10-K",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1037038/000103703825000011/rl-20250329.htm",
+  "status": "collected",
+  "cache_hit": false,
+  "raw_html_path": "data/filings_10k/RL/filing.html",
+  "text_path": "data/filings_10k/RL/filing.txt",
+  "sections": {
+    "item_1_business": {
+      "label": "Item 1. Business",
+      "available": true,
+      "path": "data/filings_10k/RL/sections/item_1_business.txt",
+      "characters": 76996
+    },
+    "item_1a_risk_factors": {
+      "label": "Item 1A. Risk Factors",
+      "available": true,
+      "path": "data/filings_10k/RL/sections/item_1a_risk_factors.txt",
+      "characters": 64722
+    },
+    "item_7_mda": {
+      "label": "Item 7. Management's Discussion and Analysis",
+      "available": true,
+      "path": "data/filings_10k/RL/sections/item_7_mda.txt",
+      "characters": 282385
+    }
+  },
+  "raw_filing_only": false,
+  "collected_at": "2026-05-20T18:29:25.619140+00:00",
+  "source_note": "Collected directly from SEC EDGAR. If fiscal year 2025 is unavailable, the latest available Form 10-K is used and filing_year/filing_date are recorded."
+}

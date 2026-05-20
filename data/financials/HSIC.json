@@ -1,0 +1,94 @@
+{
+  "ticker": "HSIC",
+  "company": "Henry Schein",
+  "cik": "0001000228",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000228.json",
+  "collected_at": "2026-05-20T10:04:01.798540+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000228.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 12401021000,
+      "gross_profit": 3672251000,
+      "operating_income": 851656000,
+      "net_income": 631232000,
+      "total_assets": 8481091000,
+      "total_liabilities": 3804587000,
+      "operating_cash_flow": 709580000,
+      "capital_expenditure": 79015000,
+      "free_cash_flow": 630565000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12647000000,
+      "gross_profit": 3831000000,
+      "operating_income": 747000000,
+      "net_income": 538000000,
+      "total_assets": 8607000000,
+      "total_liabilities": 3936000000,
+      "operating_cash_flow": 602000000,
+      "capital_expenditure": 96000000,
+      "free_cash_flow": 506000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12339000000,
+      "gross_profit": 3861000000,
+      "operating_income": 615000000,
+      "net_income": 416000000,
+      "total_assets": 10573000000,
+      "total_liabilities": 5420000000,
+      "operating_cash_flow": 500000000,
+      "capital_expenditure": 147000000,
+      "free_cash_flow": 353000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 12673000000,
+      "gross_profit": 4016000000,
+      "operating_income": 621000000,
+      "net_income": 390000000,
+      "total_assets": 10218000000,
+      "total_liabilities": 5381000000,
+      "operating_cash_flow": 848000000,
+      "capital_expenditure": 148000000,
+      "free_cash_flow": 700000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 13184000000,
+      "gross_profit": 4105000000,
+      "operating_income": 653000000,
+      "net_income": 398000000,
+      "total_assets": 11215000000,
+      "total_liabilities": 6421000000,
+      "operating_cash_flow": 712000000,
+      "capital_expenditure": 139000000,
+      "free_cash_flow": 573000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

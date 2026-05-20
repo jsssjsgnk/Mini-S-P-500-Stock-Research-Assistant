@@ -1,0 +1,80 @@
+{
+  "ticker": "CEG",
+  "company": "Constellation Energy",
+  "cik": "0001868275",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868275.json",
+  "collected_at": "2026-05-20T10:02:47.326863+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868275.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "revenue": 24440000000,
+      "gross_profit": null,
+      "operating_income": 495000000,
+      "net_income": -160000000,
+      "total_assets": 46909000000,
+      "total_liabilities": 35537000000,
+      "operating_cash_flow": -2353000000,
+      "capital_expenditure": 1689000000,
+      "free_cash_flow": -4042000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 20841000000,
+      "gross_profit": null,
+      "operating_income": 1610000000,
+      "net_income": 1623000000,
+      "total_assets": 50758000000,
+      "total_liabilities": 39472000000,
+      "operating_cash_flow": -5301000000,
+      "capital_expenditure": 2422000000,
+      "free_cash_flow": -7723000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 18964000000,
+      "gross_profit": null,
+      "operating_income": 4352000000,
+      "net_income": 3749000000,
+      "total_assets": 52926000000,
+      "total_liabilities": 39387000000,
+      "operating_cash_flow": -2464000000,
+      "capital_expenditure": 2565000000,
+      "free_cash_flow": -5029000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 22663000000,
+      "gross_profit": null,
+      "operating_income": 3086000000,
+      "net_income": 2319000000,
+      "total_assets": 57249000000,
+      "total_liabilities": 42396000000,
+      "operating_cash_flow": 4237000000,
+      "capital_expenditure": 2949000000,
+      "free_cash_flow": 1288000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

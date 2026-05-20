@@ -1,0 +1,94 @@
+{
+  "ticker": "DHI",
+  "company": "D. R. Horton",
+  "cik": "0000882184",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882184.json",
+  "collected_at": "2026-05-20T10:03:11.572544+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882184.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 27774200000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4175800000,
+      "total_assets": 24015900000,
+      "total_liabilities": 8799700000,
+      "operating_cash_flow": 534400000,
+      "capital_expenditure": 93500000,
+      "free_cash_flow": 440900000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 33480000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 5857500000,
+      "total_assets": 30351100000,
+      "total_liabilities": 10565500000,
+      "operating_cash_flow": 561800000,
+      "capital_expenditure": 148200000,
+      "free_cash_flow": 413600000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 35460400000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4745700000,
+      "total_assets": 32582400000,
+      "total_liabilities": 9444500000,
+      "operating_cash_flow": 4304100000,
+      "capital_expenditure": 148600000,
+      "free_cash_flow": 4155500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 36801400000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4756400000,
+      "total_assets": 36104300000,
+      "total_liabilities": 10279900000,
+      "operating_cash_flow": 2189800000,
+      "capital_expenditure": 165300000,
+      "free_cash_flow": 2024500000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 34250400000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3585200000,
+      "total_assets": 35471200000,
+      "total_liabilities": 10729000000,
+      "operating_cash_flow": 3420900000,
+      "capital_expenditure": 137400000,
+      "free_cash_flow": 3283500000,
+      "r_and_d_expense": null
+    }
+  ]
+}

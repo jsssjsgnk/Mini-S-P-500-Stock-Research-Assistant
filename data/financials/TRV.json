@@ -1,0 +1,94 @@
+{
+  "ticker": "TRV",
+  "company": "Travelers Companies (The)",
+  "cik": "0000086312",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+  "collected_at": "2026-05-20T10:06:41.462502+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 34816000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 3662000000,
+      "total_assets": 120466000000,
+      "total_liabilities": 91579000000,
+      "operating_cash_flow": 7274000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 36884000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2842000000,
+      "total_assets": 115717000000,
+      "total_liabilities": 94157000000,
+      "operating_cash_flow": 6465000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 41364000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 2991000000,
+      "total_assets": 125978000000,
+      "total_liabilities": 101057000000,
+      "operating_cash_flow": 7711000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 46423000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 4999000000,
+      "total_assets": 133189000000,
+      "total_liabilities": 105325000000,
+      "operating_cash_flow": 9074000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 48828000000,
+      "gross_profit": null,
+      "operating_income": null,
+      "net_income": 6288000000,
+      "total_assets": 143708000000,
+      "total_liabilities": 110814000000,
+      "operating_cash_flow": 10606000000,
+      "capital_expenditure": null,
+      "free_cash_flow": null,
+      "r_and_d_expense": null
+    }
+  ]
+}

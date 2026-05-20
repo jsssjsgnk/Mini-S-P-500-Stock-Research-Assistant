@@ -1,0 +1,94 @@
+{
+  "ticker": "ADI",
+  "company": "Analog Devices",
+  "cik": "0000006281",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006281.json",
+  "collected_at": "2026-05-20T10:01:40.231230+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006281.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 7318286000,
+      "gross_profit": 4525012000,
+      "operating_income": 1692201000,
+      "net_income": 1390422000,
+      "total_assets": 52322071000,
+      "total_liabilities": null,
+      "operating_cash_flow": 2735069000,
+      "capital_expenditure": 343676000,
+      "free_cash_flow": 2391393000,
+      "r_and_d_expense": 1296126000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 12013953000,
+      "gross_profit": 7532474000,
+      "operating_income": 3278700000,
+      "net_income": 2748561000,
+      "total_assets": 50302350000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4475402000,
+      "capital_expenditure": 699308000,
+      "free_cash_flow": 3776094000,
+      "r_and_d_expense": 1700518000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 12305539000,
+      "gross_profit": 7877218000,
+      "operating_income": 3823112000,
+      "net_income": 3314579000,
+      "total_assets": 48794478000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4817634000,
+      "capital_expenditure": 1261463000,
+      "free_cash_flow": 3556171000,
+      "r_and_d_expense": 1660194000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 9427157000,
+      "gross_profit": 5381343000,
+      "operating_income": 2032798000,
+      "net_income": 1635273000,
+      "total_assets": 48228277000,
+      "total_liabilities": null,
+      "operating_cash_flow": 3852529000,
+      "capital_expenditure": 730463000,
+      "free_cash_flow": 3122066000,
+      "r_and_d_expense": 1487863000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 11019707000,
+      "gross_profit": 6773478000,
+      "operating_income": 2932496000,
+      "net_income": 2267342000,
+      "total_assets": 47992712000,
+      "total_liabilities": null,
+      "operating_cash_flow": 4812202000,
+      "capital_expenditure": 533552000,
+      "free_cash_flow": 4278650000,
+      "r_and_d_expense": 1766001000
+    }
+  ]
+}

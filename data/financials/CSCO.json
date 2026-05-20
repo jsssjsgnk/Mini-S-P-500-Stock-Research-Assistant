@@ -1,0 +1,94 @@
+{
+  "ticker": "CSCO",
+  "company": "Cisco",
+  "cik": "0000858877",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000858877.json",
+  "collected_at": "2026-05-20T10:02:33.605453+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000858877.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 49818000000,
+      "gross_profit": 31894000000,
+      "operating_income": 12833000000,
+      "net_income": 10591000000,
+      "total_assets": 97497000000,
+      "total_liabilities": 56222000000,
+      "operating_cash_flow": 15454000000,
+      "capital_expenditure": 692000000,
+      "free_cash_flow": 14762000000,
+      "r_and_d_expense": 6549000000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 51557000000,
+      "gross_profit": 32248000000,
+      "operating_income": 13969000000,
+      "net_income": 11812000000,
+      "total_assets": 94002000000,
+      "total_liabilities": 54229000000,
+      "operating_cash_flow": 13226000000,
+      "capital_expenditure": 477000000,
+      "free_cash_flow": 12749000000,
+      "r_and_d_expense": 6774000000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 56998000000,
+      "gross_profit": 35753000000,
+      "operating_income": 15031000000,
+      "net_income": 12613000000,
+      "total_assets": 101852000000,
+      "total_liabilities": 57499000000,
+      "operating_cash_flow": 19886000000,
+      "capital_expenditure": 849000000,
+      "free_cash_flow": 19037000000,
+      "r_and_d_expense": 7551000000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 53803000000,
+      "gross_profit": 34828000000,
+      "operating_income": 12181000000,
+      "net_income": 10320000000,
+      "total_assets": 124413000000,
+      "total_liabilities": 78956000000,
+      "operating_cash_flow": 10880000000,
+      "capital_expenditure": 670000000,
+      "free_cash_flow": 10210000000,
+      "r_and_d_expense": 7983000000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 56654000000,
+      "gross_profit": 36790000000,
+      "operating_income": 11760000000,
+      "net_income": 10180000000,
+      "total_assets": 122291000000,
+      "total_liabilities": 75448000000,
+      "operating_cash_flow": 14193000000,
+      "capital_expenditure": 905000000,
+      "free_cash_flow": 13288000000,
+      "r_and_d_expense": 9300000000
+    }
+  ]
+}

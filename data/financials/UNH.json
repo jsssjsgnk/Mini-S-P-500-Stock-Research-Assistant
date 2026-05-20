@@ -1,0 +1,94 @@
+{
+  "ticker": "UNH",
+  "company": "UnitedHealth Group",
+  "cik": "0000731766",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json",
+  "collected_at": "2026-05-20T10:06:51.131867+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 287597000000,
+      "gross_profit": null,
+      "operating_income": 23970000000,
+      "net_income": 17285000000,
+      "total_assets": 212206000000,
+      "total_liabilities": 135727000000,
+      "operating_cash_flow": 22343000000,
+      "capital_expenditure": 2454000000,
+      "free_cash_flow": 19889000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 324162000000,
+      "gross_profit": null,
+      "operating_income": 28435000000,
+      "net_income": 20120000000,
+      "total_assets": 245705000000,
+      "total_liabilities": 159358000000,
+      "operating_cash_flow": 26206000000,
+      "capital_expenditure": 2802000000,
+      "free_cash_flow": 23404000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 371622000000,
+      "gross_profit": null,
+      "operating_income": 32358000000,
+      "net_income": 22381000000,
+      "total_assets": 273720000000,
+      "total_liabilities": 174801000000,
+      "operating_cash_flow": 29068000000,
+      "capital_expenditure": 3386000000,
+      "free_cash_flow": 25682000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 400278000000,
+      "gross_profit": null,
+      "operating_income": 32287000000,
+      "net_income": 14405000000,
+      "total_assets": 298278000000,
+      "total_liabilities": 195687000000,
+      "operating_cash_flow": 24204000000,
+      "capital_expenditure": 3499000000,
+      "free_cash_flow": 20705000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 447567000000,
+      "gross_profit": null,
+      "operating_income": 18964000000,
+      "net_income": 12056000000,
+      "total_assets": 309581000000,
+      "total_liabilities": 207883000000,
+      "operating_cash_flow": 19697000000,
+      "capital_expenditure": 3622000000,
+      "free_cash_flow": 16075000000,
+      "r_and_d_expense": null
+    }
+  ]
+}

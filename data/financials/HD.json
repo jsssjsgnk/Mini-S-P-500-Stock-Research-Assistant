@@ -1,0 +1,94 @@
+{
+  "ticker": "HD",
+  "company": "Home Depot (The)",
+  "cik": "0000354950",
+  "currency": "USD",
+  "unit": "raw_usd",
+  "source_type": "SEC EDGAR Company Facts API",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+  "collected_at": "2026-05-20T10:04:04.388904+00:00",
+  "source_note": "Collected from SEC EDGAR Company Facts API. Missing or ambiguous fields are null; no values were fabricated.",
+  "fields_note": "Values are simplified annual 10-K US-GAAP facts when available. Tag selection may require human review for final accuracy. Free cash flow is computed only when operating cash flow and capital expenditure facts are both available.",
+  "data_sources": [
+    {
+      "type": "sec_companyfacts",
+      "name": "SEC EDGAR Company Facts API",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+      "note": "Official public SEC XBRL data. Missing or ambiguous fields remain null.",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "years": [
+    {
+      "fiscal_year": 2021,
+      "revenue": 151157000000,
+      "gross_profit": 50832000000,
+      "operating_income": 23040000000,
+      "net_income": 16433000000,
+      "total_assets": 71876000000,
+      "total_liabilities": 73572000000,
+      "operating_cash_flow": 16571000000,
+      "capital_expenditure": 2566000000,
+      "free_cash_flow": 14005000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 157403000000,
+      "gross_profit": 52778000000,
+      "operating_income": 24039000000,
+      "net_income": 17105000000,
+      "total_assets": 76445000000,
+      "total_liabilities": 74883000000,
+      "operating_cash_flow": 14615000000,
+      "capital_expenditure": 3119000000,
+      "free_cash_flow": 11496000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 152669000000,
+      "gross_profit": 50960000000,
+      "operating_income": 21689000000,
+      "net_income": 15143000000,
+      "total_assets": 76530000000,
+      "total_liabilities": 75486000000,
+      "operating_cash_flow": 21172000000,
+      "capital_expenditure": 3226000000,
+      "free_cash_flow": 17946000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 159514000000,
+      "gross_profit": 53308000000,
+      "operating_income": 21526000000,
+      "net_income": 14806000000,
+      "total_assets": 96119000000,
+      "total_liabilities": 89479000000,
+      "operating_cash_flow": 19810000000,
+      "capital_expenditure": 3485000000,
+      "free_cash_flow": 16325000000,
+      "r_and_d_expense": null
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 164683000000,
+      "gross_profit": 54865000000,
+      "operating_income": 20890000000,
+      "net_income": 14156000000,
+      "total_assets": 105095000000,
+      "total_liabilities": 92282000000,
+      "operating_cash_flow": 16325000000,
+      "capital_expenditure": 3679000000,
+      "free_cash_flow": 12646000000,
+      "r_and_d_expense": null
+    }
+  ]
+}
